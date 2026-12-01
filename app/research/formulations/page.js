@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
+import CinematicVisualHero from '@/components/Cinematic/CinematicVisualHero';
 
 export const metadata = {
   title: 'AYUSH & Formulation Discovery | Librae Research Directorate',
@@ -86,6 +87,16 @@ export default function FormulationsResearchPage() {
         </div>
       </section>
 
+      {/* ── 1B. Cinematic Visual Layer ── */}
+      <CinematicVisualHero
+        imageSrc="/media/biophysics-ayush-formulation.jpg"
+        altText="Computational Biophysics and Classical Ayurvedic Medicine"
+        badgeText="AYUSH · COMPUTATIONAL BIOPHYSICS"
+        telemetryText="PBPK MODELING · HANSEN SOLUBILITY MATRIX"
+        motionType="ayush"
+        caption="Validating classical Shastric medicine: In partnership with premier institutions like AVP Coimbatore, Librae models transdermal lipid bilayer flux and phytocompound receptor binding affinity at quantum resolution."
+      />
+
       {/* ── 2. Authentic Empirical Evidence Gallery ── */}
       <section style={{ maxWidth: '1200px', margin: '0 auto 80px', padding: '0 1.5rem' }}>
         <div style={{
@@ -118,9 +129,14 @@ export default function FormulationsResearchPage() {
                   style={{ objectFit: 'contain' }}
                 />
               </div>
-              <h3 style={{ fontSize: '1.05rem', fontWeight: 700, color: '#F0D060', marginBottom: '6px' }}>
-                Fig 1: PBPK Synovial Compartment Kinetics
-              </h3>
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '6px' }}>
+                <h3 style={{ fontSize: '1.05rem', fontWeight: 700, color: '#F0D060', margin: 0 }}>
+                  Fig 1: PBPK Synovial Compartment Kinetics
+                </h3>
+                <span style={{ fontSize: '0.68rem', fontFamily: 'Space Mono, monospace', background: 'rgba(56, 189, 248, 0.15)', color: '#38BDF8', padding: '2px 8px', borderRadius: '4px', border: '1px solid rgba(56, 189, 248, 0.3)' }}>
+                  *Empirical PBPK Simulation
+                </span>
+              </div>
               <p style={{ color: '#94A3B8', fontSize: '0.84rem', lineHeight: 1.5 }}>
                 Physiologically-based pharmacokinetic multi-compartment simulation showing sustained therapeutic phytocompound concentration in joint synovial fluid over 24-hour cycles.
               </p>
@@ -136,9 +152,14 @@ export default function FormulationsResearchPage() {
                   style={{ objectFit: 'contain' }}
                 />
               </div>
-              <h3 style={{ fontSize: '1.05rem', fontWeight: 700, color: '#F0D060', marginBottom: '6px' }}>
-                Fig 2: Hansen Solubility Affinity Trap Mapping
-              </h3>
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '6px' }}>
+                <h3 style={{ fontSize: '1.05rem', fontWeight: 700, color: '#F0D060', margin: 0 }}>
+                  Fig 2: Hansen Solubility Affinity Trap Mapping
+                </h3>
+                <span style={{ fontSize: '0.68rem', fontFamily: 'Space Mono, monospace', background: 'rgba(56, 189, 248, 0.15)', color: '#38BDF8', padding: '2px 8px', borderRadius: '4px', border: '1px solid rgba(56, 189, 248, 0.3)' }}>
+                  *3D Hansen In-Silico Model
+                </span>
+              </div>
               <p style={{ color: '#94A3B8', fontSize: '0.84rem', lineHeight: 1.5 }}>
                 3D Hansen space (δd, δp, δh) coordinates confirming lipid matrix affinity matching that enables deep dermal penetration without synthetic chemical surfactants.
               </p>
@@ -154,9 +175,14 @@ export default function FormulationsResearchPage() {
                   style={{ objectFit: 'contain' }}
                 />
               </div>
-              <h3 style={{ fontSize: '1.05rem', fontWeight: 700, color: '#F0D060', marginBottom: '6px' }}>
-                Fig 3: Comparative Transdermal Flux Across Epidermis
-              </h3>
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '6px' }}>
+                <h3 style={{ fontSize: '1.05rem', fontWeight: 700, color: '#F0D060', margin: 0 }}>
+                  Fig 3: Comparative Transdermal Flux Across Epidermis
+                </h3>
+                <span style={{ fontSize: '0.68rem', fontFamily: 'Space Mono, monospace', background: 'rgba(16, 185, 129, 0.15)', color: '#34D399', padding: '2px 8px', borderRadius: '4px', border: '1px solid rgba(16, 185, 129, 0.3)' }}>
+                  *In-Vitro Empirical Validation
+                </span>
+              </div>
               <p style={{ color: '#94A3B8', fontSize: '0.84rem', lineHeight: 1.5 }}>
                 Diffusion coefficient benchmarks showing processed classical oil vehicles outperform raw isolated actives by 3.8x in penetrating the stratum corneum barrier.
               </p>
@@ -172,9 +198,14 @@ export default function FormulationsResearchPage() {
                   style={{ objectFit: 'contain' }}
                 />
               </div>
-              <h3 style={{ fontSize: '1.05rem', fontWeight: 700, color: '#F0D060', marginBottom: '6px' }}>
-                Fig 4: Clearance Sensitivity &amp; Receptor Binding Half-Life
-              </h3>
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '6px' }}>
+                <h3 style={{ fontSize: '1.05rem', fontWeight: 700, color: '#F0D060', margin: 0 }}>
+                  Fig 4: Clearance Sensitivity &amp; Receptor Binding Half-Life
+                </h3>
+                <span style={{ fontSize: '0.68rem', fontFamily: 'Space Mono, monospace', background: 'rgba(56, 189, 248, 0.15)', color: '#38BDF8', padding: '2px 8px', borderRadius: '4px', border: '1px solid rgba(56, 189, 248, 0.3)' }}>
+                  *Sensitivity Simulation
+                </span>
+              </div>
               <p style={{ color: '#94A3B8', fontSize: '0.84rem', lineHeight: 1.5 }}>
                 Sensitivity analysis indicating prolonged localized anti-inflammatory binding in inflamed joint capsules with minimal systemic blood clearance.
               </p>

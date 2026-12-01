@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import CinematicVisualHero from '@/components/Cinematic/CinematicVisualHero';
 
 export const metadata = {
   title: 'KATHIR | Sovereign Indian Agricultural Intelligence & Soil Radar',
@@ -16,19 +17,22 @@ export default function KathirPage() {
         textAlign: 'center',
       }}>
         <div style={{
-          display: 'inline-block',
-          padding: '6px 16px',
+          display: 'inline-flex',
+          alignItems: 'center',
+          gap: '8px',
+          padding: '6px 18px',
           borderRadius: '100px',
           background: 'rgba(245, 158, 11, 0.12)',
           border: '1px solid rgba(245, 158, 11, 0.35)',
           color: '#FBBF24',
-          fontSize: '0.8rem',
+          fontSize: '0.78rem',
           fontWeight: 700,
           letterSpacing: '1px',
           textTransform: 'uppercase',
           marginBottom: '1.5rem',
         }}>
-          KATHIR · Sovereign Indian Agronomy Engine
+          <span style={{ width: '8px', height: '8px', borderRadius: '50%', background: '#F59E0B' }} />
+          KATHIR · Sovereign Indian Agronomy · In Deployment Preparation
         </div>
 
         <h1 style={{
@@ -84,6 +88,16 @@ export default function KathirPage() {
           </Link>
         </div>
       </section>
+
+      {/* ── 1B. Cinematic Visual Layer ── */}
+      <CinematicVisualHero
+        imageSrc="/media/kathir-india-agronomy.jpg"
+        altText="KATHIR Sovereign Indian Agronomy and Radar Sensing"
+        badgeText="KATHIR · SOVEREIGN INDIAN AGRONOMY"
+        telemetryText="ICAR SOIL ZONES · 12 REGIONAL LANGUAGES"
+        motionType="cahaya"
+        caption="Sovereign Indian agrarian intelligence: Tailored for Indian agro-climatic zones, monsoon patterns, and smallholder farmer empowerment in native regional languages."
+      />
 
       {/* ── 2. Editorial Content Section ── */}
       <section style={{ background: '#F8FAFC', color: '#0F172A', padding: '100px 1.5rem' }}>

@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import MerkleVisualizer from '@/components/Blockchain/MerkleVisualizer';
+import CinematicVisualHero from '@/components/Cinematic/CinematicVisualHero';
 
 export const metadata = {
   title: 'TARA | Sovereign Cryptographic Proof & Immutable Settlement',
@@ -85,6 +86,16 @@ export default function TaraPage() {
           </a>
         </div>
       </section>
+
+      {/* ── 1B. Cinematic Visual Layer ── */}
+      <CinematicVisualHero
+        imageSrc="/media/tara-coastal-drone.jpg"
+        altText="TARA Coastal Drone and Cryptographic Settlement Network"
+        badgeText="TARA · MARITIME & CRYPTOGRAPHIC TELEMETRY"
+        telemetryText="MERKLE PROOF: ZERO-KNOWLEDGE SEALED · ALL-WEATHER"
+        motionType="tara"
+        caption="Sovereign border, coastal, and trade auditing: TARA binds coastal patrol radar telemetry and shipping bills of lading into permanent zero-knowledge cryptographic proofs."
+      />
 
       {/* ── 2. Interactive Demonstration ── */}
       <section style={{ maxWidth: '1100px', margin: '0 auto 90px', padding: '0 1.5rem' }}>

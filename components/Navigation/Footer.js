@@ -154,7 +154,7 @@ export default function Footer() {
               <li><Link href="/tara" style={{ color: '#94A3B8', textDecoration: 'none', transition: 'color 0.2s' }}>TARA (Cryptographic Rails)</Link></li>
               <li><Link href="/cahaya" style={{ color: '#94A3B8', textDecoration: 'none', transition: 'color 0.2s' }}>CAHAYA (Sovereign Earth Obs)</Link></li>
               <li><Link href="/energy" style={{ color: '#94A3B8', textDecoration: 'none', transition: 'color 0.2s' }}>Librae Energy (Solid-State)</Link></li>
-              <li><Link href="/lato" style={{ color: '#94A3B8', textDecoration: 'none', transition: 'color 0.2s' }}>LATO (Threat Intelligence)</Link></li>
+              <li><Link href="/lato" style={{ color: '#94A3B8', textDecoration: 'none', transition: 'color 0.2s' }}>LATO (Cyber Threat Observatory)</Link></li>
             </ul>
           </div>
 

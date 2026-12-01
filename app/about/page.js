@@ -7,27 +7,6 @@ export const metadata = {
 };
 
 export default function AboutPage() {
-  const leadership = [
-    {
-      name: 'Theenesan VK Kunjaayappan',
-      role: 'Founder & Principal Systems Architect',
-      entity: 'Librae AI Labs Sdn. Bhd. (Malaysia)',
-      bio: 'Born in Batu Gajah, Perak. Systems architect specializing in deterministic non-drifting machine intelligence, 1.58-bit ternary edge kernels, and spatial physics simulations. Winner of the Fluxx Regional Leadership in AI Award and nominee at NIA AIMspire (Okada Manila).',
-      image: '/founder.png',
-      linkedin: 'https://www.linkedin.com/in/theenesan-kunjaayappan-6bb064270/',
-      badge: 'Fluxx AI Leadership Winner',
-    },
-    {
-      name: 'Sree Balaji Sampath',
-      role: 'Managing Director',
-      entity: 'Librae AI Labs Pvt Ltd (India)',
-      bio: 'Leading sovereign technology transfer, DPIIT startup recognition, Make In India manufacturing alignments, and biophysical Shastric formulation validation with heritage partners including The Arya Vaidya Pharmacy (AVP Coimbatore).',
-      image: '/media/leadership_sree_balaji.png', // authentic portrait slot
-      linkedin: 'https://sreebalajisampath.librae.work',
-      badge: 'DPIIT & Sovereign Transfer Lead',
-    },
-  ];
-
   const institutionalMilestones = [
     {
       badge: '🇲🇾 Malaysian Origin',
@@ -36,8 +15,8 @@ export default function AboutPage() {
     },
     {
       badge: '🇮🇳 India Sovereign Entity',
-      title: 'Librae AI Labs Pvt Ltd (Coimbatore, Tamil Nadu)',
-      desc: 'Registered under DPIIT (Department for Promotion of Industry and Internal Trade) Startup India, driving localized agronomic intelligence (KATHIR) and transdermal PBPK biophysical research.',
+      title: 'Librae AI Labs Pvt Ltd (DPIIT Certified)',
+      desc: 'Registered under DPIIT (Department for Promotion of Industry and Internal Trade) Startup India (DIPP196884), driving localized agronomic intelligence (KATHIR) and transdermal PBPK biophysical research.',
     },
     {
       badge: '🏆 International Recognition',
@@ -48,7 +27,7 @@ export default function AboutPage() {
 
   return (
     <div style={{ background: '#020611', color: '#F8FAFC', minHeight: '100vh', paddingTop: '80px' }}>
-      {/* ── 1. Hero Section (First Screen Rule: Headline + max 2 short sentences) ── */}
+      {/* ── 1. Hero Section ── */}
       <section style={{
         padding: '90px 1.5rem 70px',
         maxWidth: '1200px',
@@ -125,92 +104,196 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* ── 2. Leadership Section ── */}
-      <section style={{ maxWidth: '1200px', margin: '0 auto 90px', padding: '0 1.5rem' }}>
-        <div style={{ textAlign: 'center', marginBottom: '3.5rem' }}>
+      {/* ── 2. Founder & Principal Systems Architect Spotlight ── */}
+      <section style={{ maxWidth: '1100px', margin: '0 auto 90px', padding: '0 1.5rem' }}>
+        <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
           <span style={{ fontSize: '0.8rem', color: '#D4AF37', textTransform: 'uppercase', letterSpacing: '1.5px', fontWeight: 700 }}>
-            Executive Directorate
+            Leadership Directorate
           </span>
           <h2 style={{ fontSize: '2.4rem', fontWeight: 900, marginTop: '8px' }}>
-            Principals Driving Sovereign Technology
+            Systems Architect &amp; Founder
           </h2>
         </div>
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(340px, 1fr))', gap: '2.5rem' }}>
-          {leadership.map((l) => (
+        <div
+          style={{
+            background: 'linear-gradient(145deg, rgba(11, 20, 42, 0.8) 0%, rgba(5, 10, 24, 0.95) 100%)',
+            border: '1px solid rgba(212, 175, 55, 0.3)',
+            borderRadius: '24px',
+            overflow: 'hidden',
+            display: 'grid',
+            gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
+            gap: '2.5rem',
+            alignItems: 'center',
+            padding: '2.5rem',
+            boxShadow: '0 20px 50px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.1)',
+          }}
+        >
+          {/* Authentic Portrait Framing */}
+          <div style={{ display: 'flex', justifyContent: 'center' }}>
             <div
-              key={l.name}
               style={{
-                background: 'rgba(255, 255, 255, 0.03)',
-                border: '1px solid rgba(255, 255, 255, 0.1)',
-                borderRadius: '16px',
+                position: 'relative',
+                width: '100%',
+                maxWidth: '360px',
+                aspectRatio: '3/4',
+                borderRadius: '18px',
                 overflow: 'hidden',
-                display: 'flex',
-                flexDirection: 'column',
+                border: '2px solid rgba(212, 175, 55, 0.4)',
+                boxShadow: '0 12px 30px rgba(0, 0, 0, 0.6), 0 0 25px rgba(212, 175, 55, 0.15)',
+                background: '#0B132B',
               }}
             >
-              {/* Portrait Slot */}
-              <div style={{ position: 'relative', height: '320px', width: '100%', background: '#0B132B' }}>
-                <Image
-                  src={l.image}
-                  alt={l.name}
-                  fill
-                  style={{ objectFit: 'cover', objectPosition: 'center top' }}
-                />
-                <div style={{
+              <Image
+                src="/media/theenesan.png"
+                alt="Theenesan VK Kunjaayappan - Founder & Principal Systems Architect"
+                fill
+                sizes="(max-width: 768px) 100vw, 360px"
+                style={{ objectFit: 'cover', objectPosition: 'center 15%' }}
+                priority
+              />
+              <div
+                style={{
                   position: 'absolute',
-                  top: '1rem',
-                  right: '1rem',
-                  background: 'rgba(0, 0, 0, 0.7)',
-                  color: '#D4AF37',
-                  border: '1px solid rgba(212, 175, 55, 0.4)',
-                  padding: '4px 12px',
-                  borderRadius: '100px',
-                  fontSize: '0.72rem',
-                  fontWeight: 700,
-                }}>
-                  {l.badge}
-                </div>
-              </div>
-
-              {/* Bio & Details */}
-              <div style={{ padding: '2rem', flex: 1, display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
-                <div>
-                  <h3 style={{ fontSize: '1.4rem', fontWeight: 800, margin: '0 0 4px', color: '#F8FAFC' }}>
-                    {l.name}
-                  </h3>
-                  <div style={{ fontSize: '0.88rem', color: '#D4AF37', fontWeight: 700, marginBottom: '2px' }}>
-                    {l.role}
-                  </div>
-                  <div style={{ fontSize: '0.75rem', color: '#94A3B8', marginBottom: '1rem' }}>
-                    {l.entity}
-                  </div>
-                  <p style={{ fontSize: '0.92rem', color: '#CBD5E1', lineHeight: 1.6, margin: 0 }}>
-                    {l.bio}
-                  </p>
-                </div>
-
-                <div style={{ marginTop: '1.5rem', paddingTop: '1rem', borderTop: '1px solid rgba(255, 255, 255, 0.08)' }}>
-                  <a
-                    href={l.linkedin}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    style={{
-                      display: 'inline-flex',
-                      alignItems: 'center',
-                      gap: '6px',
-                      color: '#38BDF8',
-                      fontSize: '0.85rem',
-                      fontWeight: 700,
-                      textDecoration: 'none',
-                    }}
-                  >
-                    View Executive Profile ↗
-                  </a>
-                </div>
+                  bottom: '12px',
+                  left: '12px',
+                  right: '12px',
+                  background: 'rgba(2, 6, 17, 0.85)',
+                  backdropFilter: 'blur(8px)',
+                  border: '1px solid rgba(212, 175, 55, 0.3)',
+                  padding: '8px 14px',
+                  borderRadius: '10px',
+                  display: 'flex',
+                  justifyContent: 'space-between',
+                  alignItems: 'center',
+                }}
+              >
+                <span style={{ fontSize: '0.75rem', color: '#D4AF37', fontWeight: 700 }}>
+                  🇲🇾 Founder &amp; Architect
+                </span>
+                <span style={{ fontSize: '0.7rem', color: '#94A3B8', fontFamily: 'Space Mono, monospace' }}>
+                  Batu Gajah, Perak
+                </span>
               </div>
             </div>
-          ))}
+          </div>
+
+          {/* Biography & Engineering Pedigree */}
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
+            <div>
+              <div style={{
+                display: 'inline-block',
+                background: 'rgba(212, 175, 55, 0.15)',
+                color: '#F0D060',
+                border: '1px solid rgba(212, 175, 55, 0.4)',
+                padding: '4px 12px',
+                borderRadius: '100px',
+                fontSize: '0.75rem',
+                fontWeight: 700,
+                marginBottom: '1rem',
+              }}>
+                Fluxx AI Leadership Winner · NIA AIMspire Nominee
+              </div>
+              <h3 style={{ fontSize: '2.2rem', fontWeight: 900, margin: '0 0 6px', color: '#F8FAFC', letterSpacing: '-0.5px' }}>
+                Theenesan VK Kunjaayappan
+              </h3>
+              <div style={{ fontSize: '1.05rem', color: '#D4AF37', fontWeight: 700 }}>
+                Founder &amp; Principal Systems Architect
+              </div>
+              <div style={{ fontSize: '0.85rem', color: '#94A3B8', marginTop: '2px' }}>
+                Librae AI Labs Sdn. Bhd. (Co. Reg. No. 202601025362 · 1687459-T)
+              </div>
+            </div>
+
+            <p style={{ fontSize: '0.98rem', color: '#CBD5E1', lineHeight: 1.7, margin: 0 }}>
+              Born in Batu Gajah, Perak. Systems architect specializing in deterministic non-drifting machine intelligence, 1.58-bit ternary edge kernels, cellular compute-in-memory SRAM architectures, and spatial physics simulations. Under his technical direction, Librae has advanced breakthroughs in zero-water sovereign computing, air-gapped satellite Earth observation, and biophysical formulation modeling.
+            </p>
+
+            <div style={{
+              display: 'flex',
+              gap: '1rem',
+              flexWrap: 'wrap',
+              paddingTop: '1rem',
+              borderTop: '1px solid rgba(255, 255, 255, 0.08)',
+              marginTop: '0.5rem',
+            }}>
+              <a
+                href="https://www.linkedin.com/in/theenesan-kunjaayappan-6bb064270/"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '6px',
+                  background: 'rgba(56, 189, 248, 0.1)',
+                  color: '#38BDF8',
+                  border: '1px solid rgba(56, 189, 248, 0.3)',
+                  padding: '10px 18px',
+                  borderRadius: '8px',
+                  fontSize: '0.85rem',
+                  fontWeight: 700,
+                  textDecoration: 'none',
+                }}
+              >
+                LinkedIn Profile ↗
+              </a>
+              <a
+                href="mailto:theenesanvk@librae.work"
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '6px',
+                  background: 'rgba(212, 175, 55, 0.1)',
+                  color: '#F0D060',
+                  border: '1px solid rgba(212, 175, 55, 0.3)',
+                  padding: '10px 18px',
+                  borderRadius: '8px',
+                  fontSize: '0.85rem',
+                  fontWeight: 700,
+                  textDecoration: 'none',
+                }}
+              >
+                theenesanvk@librae.work ✉
+              </a>
+            </div>
+
+            {/* Subcontinent Gateway Note */}
+            <div style={{
+              background: 'rgba(0, 20, 50, 0.5)',
+              border: '1px solid rgba(16, 185, 129, 0.25)',
+              borderRadius: '12px',
+              padding: '14px 18px',
+              marginTop: '0.5rem',
+              display: 'flex',
+              justifyContent: 'space-between',
+              alignItems: 'center',
+              flexWrap: 'wrap',
+              gap: '10px',
+            }}>
+              <div>
+                <div style={{ fontSize: '0.75rem', color: '#10B981', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '1px' }}>
+                  🇮🇳 Indian Sovereign Operations
+                </div>
+                <div style={{ fontSize: '0.85rem', color: '#94A3B8', marginTop: '2px' }}>
+                  Librae AI Labs Pvt Ltd is led by Managing Director Sree Balaji Sampath (DPIIT Certified).
+                </div>
+              </div>
+              <Link
+                href="/india"
+                style={{
+                  color: '#34D399',
+                  fontSize: '0.85rem',
+                  fontWeight: 700,
+                  textDecoration: 'none',
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '4px',
+                }}
+              >
+                Explore India Hub →
+              </Link>
+            </div>
+          </div>
         </div>
       </section>
 

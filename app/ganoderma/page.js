@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import UpgradedGanodermaPlantationDemo from '@/components/Interactive/UpgradedGanodermaPlantationDemo';
+import CinematicVisualHero from '@/components/Cinematic/CinematicVisualHero';
 
 export const metadata = {
   title: 'Dr. Ganoderma | Multispectral Basal Stem Rot Early Detection',
@@ -87,6 +88,16 @@ export default function GanodermaPage() {
           </Link>
         </div>
       </section>
+
+      {/* ── 1B. Cinematic Visual Layer ── */}
+      <CinematicVisualHero
+        imageSrc="/media/dr-ganoderma-palm.jpg"
+        altText="Dr. Ganoderma Hyperspectral Palm Plantation Scanning"
+        badgeText="DR. GANODERMA · HYPERSPECTRAL DIAGNOSTICS"
+        telemetryText="EARLY DETECTION: 12 MONTHS · RED-EDGE NDVI"
+        motionType="ganoderma"
+        caption="Protecting Southeast Asian agriculture: Dr. Ganoderma isolates Basal Stem Rot (BSR) fungal infections up to 12 months before canopy visual collapse, preventing concession-wide devastation."
+      />
 
       {/* ── 2. Interactive Demonstration ── */}
       <section style={{ maxWidth: '1100px', margin: '0 auto 90px', padding: '0 1.5rem' }}>

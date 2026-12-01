@@ -85,6 +85,21 @@ function generateBayuFallbackReply(query) {
     return `Librae AI Labs ("Born in Malaysia. Built for the world.") is an international advanced technology company founded by Principal Systems Architect Theenesan VK Kunjaayappan.\n\nWith dual operations in Malaysia (Librae AI Labs Sdn Bhd, Batu Gajah/Kuala Lumpur) and India (Librae AI Labs Pvt Ltd, DPIIT Certified), Librae builds sovereign computational silicon, deterministic AI security (LIA), edge robotics intelligence (LEI), Earth observation (CAHAYA/LENUDA), and computational science.\n\nLearn more about our mission, verified awards (CRADLE, NCER, Okada Manila), and leadership at /about.`;
   }
 
+  // Cryptocurrency / Token / Coin Speculation Misconception
+  if (q.includes('crypto') || q.includes('token') || q.includes('coin') || q.includes('ico') || q.includes('nft') || q.includes('airdrop') || q.includes('buy librae')) {
+    return `Librae AI Labs is not a cryptocurrency, token project, or speculative token issuer.\n\nWe are a deep-tech research and engineering laboratory building sovereign hardware architectures, deterministic security silicon (LIA), satellite Earth observation platforms (CAHAYA), and biophysical discovery systems. Where we utilize cryptographic hashing or immutable ledgers (as in LENUDA dMRV or TARA sovereign settlement), they function strictly as mathematical verification instruments, never as speculative tokens.\n\nFor enterprise infrastructure or sovereign deployment discussions, please contact theenesanvk@librae.work.`;
+  }
+
+  // IT Agency / Web Outsourcing Misconception
+  if (q.includes('outsourcing') || q.includes('agency') || q.includes('build my website') || q.includes('wordpress') || q.includes('freelance') || q.includes('it services') || q.includes('app development')) {
+    return `Librae AI Labs is not an IT agency, freelance development shop, or software outsourcing consultancy.\n\nWe engineer original proprietary deep technology—including cellular in-memory SRAM architectures, 1.58-bit ternary edge reasoning engines (LEI), and planetary satellite analytics systems (CAHAYA). While we partner with enterprises and sovereign governments to deploy our platforms, we do not undertake routine software outsourcing or contract app development.\n\nTo explore technology transfer, hardware licensing, or executive briefings, please reach out to Theenesan VK Kunjaayappan at theenesanvk@librae.work.`;
+  }
+
+  // Casual / Off-topic / Non-technical queries
+  if (q.includes('weather') || q.includes('joke') || q.includes('poem') || q.includes('who won') || q.includes('recipe') || q.includes('movie')) {
+    return `I am BAYU, the dedicated intelligence and briefing agent for Librae AI Labs.\n\nMy focus is strictly on our core deep-tech engineering and computational research—including deterministic AI security (LIA), edge spatial robotics (LEI), decentralized drone swarms (Synapse), in-memory silicon (Librae Computer), sovereign Earth observation (CAHAYA), and botanical science.\n\nHow can I help you explore Librae's technologies or schedule an executive briefing with our leadership?`;
+  }
+
   // Default general overview
   return `I am BAYU — Librae AI Labs' autonomous intelligence agent. At Librae, we build advanced technologies across six core pillars:\n\n• LIA & LATO: Deterministic AI action security and threat intelligence\n• LEI & Synapse: Edge spatial reasoning (<1.8ms, <1.5W) and decentralized drone swarm coordination\n• Librae Computer & Energy: Cellular in-memory silicon and solid-state earth-abundant energy storage\n• CAHAYA & KATHIR: Sovereign satellite Earth observation for Southeast Asia and India\n• LENUDA & Dr. Ganoderma: Planetary land compliance (EUDR) and oil palm disease detection\n• Scientific Discovery & AYUSH: Computational molecular modeling and classical botanical formulation science\n\nWhich technology or application would you like to explore? You can also request an executive briefing by emailing theenesanvk@librae.work.`;
 }

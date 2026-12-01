@@ -173,9 +173,9 @@ export default function UpgradedSynapseDroneDemo() {
             </div>
           </div>
           <div style={{ background: 'rgba(255, 255, 255, 0.03)', padding: '1rem', borderRadius: '8px', border: '1px solid rgba(255, 255, 255, 0.06)' }}>
-            <span style={{ fontSize: '0.72rem', color: '#94A3B8', textTransform: 'uppercase' }}>Radio Telemetry Bandwidth</span>
+            <span style={{ fontSize: '0.72rem', color: '#94A3B8', textTransform: 'uppercase' }}>Radio Telemetry Bandwidth <span style={{ color: '#10B981', fontSize: '0.65rem' }}>*RF Swarm Simulation</span></span>
             <div style={{ fontSize: '1.1rem', fontWeight: 800, color: mode === 'synapse' ? '#10B981' : '#F59E0B', marginTop: '4px' }}>
-              {mode === 'synapse' ? '78% Less Radio Noise' : 'Congested Radio Channels'}
+              {mode === 'synapse' ? '78% Less Radio Noise (*Simulation Model)' : 'Congested Radio Channels'}
             </div>
           </div>
           <div style={{ background: 'rgba(255, 255, 255, 0.03)', padding: '1rem', borderRadius: '8px', border: '1px solid rgba(255, 255, 255, 0.06)' }}>

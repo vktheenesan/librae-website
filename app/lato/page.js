@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import UpgradedLatoIntelligenceDemo from '@/components/Interactive/UpgradedLatoIntelligenceDemo';
+import CinematicVisualHero from '@/components/Cinematic/CinematicVisualHero';
 
 export const metadata = {
   title: 'LATO | Automated Cyber Intelligence & Attack Surface Reconnaissance',
@@ -87,6 +88,16 @@ export default function LatoPage() {
           </Link>
         </div>
       </section>
+
+      {/* ── 1B. Cinematic Visual Experience ── */}
+      <CinematicVisualHero
+        imageSrc="/media/lato-threat-observatory.png"
+        altText="LATO Cyber Threat Command Center"
+        badgeText="LATO · CYBER OBSERVATORY"
+        telemetryText="PACKET INTERDICTION: ACTIVE · 0.04ms"
+        motionType="lato"
+        caption="Autonomous attack surface reconnaissance: LATO continuously monitors dark web repositories, exposed DNS perimeters, and compromised credentials before adversaries strike."
+      />
 
       {/* ── 2. Interactive Demonstration ── */}
       <section style={{ maxWidth: '1100px', margin: '0 auto 90px', padding: '0 1.5rem' }}>

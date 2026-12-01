@@ -1,11 +1,25 @@
 'use client';
 import { useState, useEffect, useRef } from 'react';
 
-const interests = ['EUDR Compliance', 'Carbon Credit Generation', 'Sentinel Monitoring', 'Swarm Deployment', 'CAHAYA Licensing', 'Partnership Inquiry'];
+const interests = [
+  'Librae Sovereign Computer & Silicon',
+  'LIA Deterministic Interdiction',
+  'LEI Edge Spatial Reasoning',
+  'Librae Synapse Drone Swarms',
+  'CAHAYA & KATHIR Sovereign Earth Obs',
+  'Librae Energy Solid-State Chemistry',
+  'LATO Cyber Threat Observatory',
+  'TARA Cryptographic Rails',
+  'AYUSH & Biophysical Formulations',
+  'Scientific Discovery & Molecular Screening',
+  'Technology Transfer & Licensing',
+  'Sovereign Government Partnership',
+  'General Inquiry'
+];
 const regions = ['SE Asia', 'India', 'Americas', 'Europe', 'Middle East & Africa', 'Others'];
 
 export default function ContactPage() {
-  const [showForm, setShowForm] = useState(false);
+  const [showForm, setShowForm] = useState(true);
   // Contact Form State
   const [form, setForm] = useState({ name:'', email:'', entity:'', interest:'', region:'', message:'' });
   const [hashProgress, setHashProgress] = useState(0);

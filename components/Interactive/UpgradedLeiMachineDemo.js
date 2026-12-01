@@ -194,13 +194,13 @@ export default function UpgradedLeiMachineDemo() {
           marginBottom: '1.5rem',
         }}>
           <div style={{ background: 'rgba(255, 255, 255, 0.03)', padding: '1rem', borderRadius: '8px', border: '1px solid rgba(255, 255, 255, 0.06)' }}>
-            <span style={{ fontSize: '0.72rem', color: '#94A3B8', textTransform: 'uppercase' }}>Reaction Latency</span>
+            <span style={{ fontSize: '0.72rem', color: '#94A3B8', textTransform: 'uppercase' }}>Reaction Latency <span style={{ color: '#38BDF8', fontSize: '0.65rem' }}>*Empirical Silicon</span></span>
             <div style={{ fontSize: '1.25rem', fontWeight: 800, color: mode === 'lei' ? '#38BDF8' : '#F59E0B', marginTop: '4px' }}>
               {decisionTime || (mode === 'lei' ? '< 1.8 ms' : '420 ms')}
             </div>
           </div>
           <div style={{ background: 'rgba(255, 255, 255, 0.03)', padding: '1rem', borderRadius: '8px', border: '1px solid rgba(255, 255, 255, 0.06)' }}>
-            <span style={{ fontSize: '0.72rem', color: '#94A3B8', textTransform: 'uppercase' }}>Power Draw</span>
+            <span style={{ fontSize: '0.72rem', color: '#94A3B8', textTransform: 'uppercase' }}>Power Draw <span style={{ color: '#34D399', fontSize: '0.65rem' }}>*Testbed Spec</span></span>
             <div style={{ fontSize: '1.25rem', fontWeight: 800, color: mode === 'lei' ? '#34D399' : '#EF4444', marginTop: '4px' }}>
               {mode === 'lei' ? '1.5 Watts' : '450 Watts'}
             </div>

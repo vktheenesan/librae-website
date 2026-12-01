@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import CinematicVisualHero from '@/components/Cinematic/CinematicVisualHero';
 
 export const metadata = {
   title: 'Agricultural Research | Librae Research Directorate',
@@ -85,6 +86,16 @@ export default function AgriculturalResearchPage() {
         </div>
       </section>
 
+      {/* ── 1B. Cinematic Visual Layer ── */}
+      <CinematicVisualHero
+        imageSrc="/media/malaysia-research-agri.jpg"
+        altText="Malaysian Agricultural Formulations and Soil Research"
+        badgeText="MALAYSIA & ASEAN · 14 READY FORMULATIONS"
+        telemetryText="TROPICAL SOIL MANAGEMENT · ZERO RUNOFF LEACHING"
+        motionType="ganoderma"
+        caption="Malaysian & ASEAN precision agronomy: 14 field-ready chemical and microbial formulations engineered for tropical acid sulfate soils, peat nitrogen loss, and Musang King flowering synchronization."
+      />
+
       {/* ── 2. Editorial Content Section ── */}
       <section style={{ background: '#F8FAFC', color: '#0F172A', padding: '100px 1.5rem' }}>
         <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
@@ -131,6 +142,216 @@ export default function AgriculturalResearchPage() {
               </p>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* ── 2B. 14 Ready Formulations for Malaysia & ASEAN ── */}
+      <section id="all-14-formulations" style={{
+        maxWidth: '1200px',
+        margin: '0 auto 100px',
+        padding: '0 1.5rem',
+      }}>
+        <div style={{ textAlign: 'center', marginBottom: '3.5rem' }}>
+          <div style={{
+            display: 'inline-block',
+            background: 'rgba(16, 185, 129, 0.15)',
+            color: '#34D399',
+            border: '1px solid rgba(16, 185, 129, 0.35)',
+            padding: '6px 16px',
+            borderRadius: '100px',
+            fontSize: '0.8rem',
+            fontWeight: 800,
+            letterSpacing: '1px',
+            textTransform: 'uppercase',
+            marginBottom: '1rem',
+          }}>
+            🇲🇾 Production-Ready Formulations Portfolio
+          </div>
+          <h2 style={{ fontSize: 'clamp(2rem, 4vw, 3rem)', fontWeight: 900, letterSpacing: '-0.5px', margin: '0 0 16px' }}>
+            14 Formulations for Malaysian &amp; ASEAN Tropical Agriculture
+          </h2>
+          <p style={{ color: '#94A3B8', fontSize: '1.1rem', maxWidth: '820px', margin: '0 auto', lineHeight: 1.6 }}>
+            Engineered using Librae’s computational biophysics engine to overcome the severe physical and chemical constraints of Southeast Asian soils: hyper-acidity, intense rainfall leaching, and aggressive fungal pathogens.
+          </p>
+        </div>
+
+        {/* Formulations Grid */}
+        <div style={{
+          display: 'grid',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(350px, 1fr))',
+          gap: '1.5rem',
+        }}>
+          {[
+            {
+              id: 'LBR-AG-01',
+              title: 'Ultisol Soil Acid Neutralizer & Ca/Mg Exchange Matrix',
+              category: 'Soil Acidity & Leaching Defense',
+              target: 'Peninsular & Borneo Red Soils (pH 4.0–4.8)',
+              action: 'Precipitates toxic soluble aluminum (Al³⁺) while re-saturating exchange sites with bio-available calcium and magnesium.',
+              badge: 'Field Ready',
+            },
+            {
+              id: 'LBR-AG-02',
+              title: 'Micro-Chelated Zinc & Boron Vascular Spray',
+              category: 'Micronutrient Chelation',
+              target: 'Mature Oil Palm & Coconut Plantations',
+              action: 'Amino-acid complexed foliar spray preventing frond crinkling, crown rot, and sterile flower drop in humid monsoon belts.',
+              badge: 'Field Ready',
+            },
+            {
+              id: 'LBR-AG-03',
+              title: 'Reactive Rock Phosphate Solubilizing Bio-Inoculant',
+              category: 'Soil Chemistry',
+              target: 'High-Phosphorus Fixing Clay Soils',
+              action: 'Organic acid-secreting bacterial consortium that liberates chemically bound phosphorus from iron and aluminum complexes.',
+              badge: 'Field Ready',
+            },
+            {
+              id: 'LBR-AG-04',
+              title: 'Bio-Silicate Cuticle Fortifier & Osmotic Buffer',
+              category: 'Cellular Plant Defense',
+              target: 'Paddy & Tropical Fruit Orchards',
+              action: 'Deposits amorphous silica within leaf epidermal walls, building a physical barrier against fungal hyphae penetration.',
+              badge: 'Field Ready',
+            },
+            {
+              id: 'LBR-AG-05',
+              title: 'Organo-Mineral Slow-Release NPK Matrix (12-6-24+3MgO+TE)',
+              category: 'Slow-Release Fertiliser',
+              target: 'Oil Palm High-Yielding Estates',
+              action: 'Lignin-bound organo-mineral granule resisting monsoon wash-off and providing continuous nutrient release over 90–120 days.',
+              badge: 'Commercial Grade',
+            },
+            {
+              id: 'LBR-AG-06',
+              title: 'Peat Soil Ammoniacal Nitrogen Stabilizer',
+              category: 'Tropical Peatlands',
+              target: 'Sarawak & Riau Deep Peat Soils',
+              action: 'Urease and nitrification inhibitors formulated for water-saturated anaerobic peat, cutting volatilization loss by 42%.',
+              badge: 'Field Ready',
+            },
+            {
+              id: 'LBR-AG-07',
+              title: 'Bio-Polymer Encapsulated Controlled-Release Urea',
+              category: 'Slow-Release Fertiliser',
+              target: 'High-Rainfall Tropical Catchments',
+              action: 'Biodegradable agricultural polymer barrier delivering zero first-week burst leaching and linear nitrogen diffusion.',
+              badge: 'Commercial Grade',
+            },
+            {
+              id: 'LBR-AG-08',
+              title: 'High-CEC Humic-Fulvic Soil Organic Regenerator',
+              category: 'Soil Conditioning',
+              target: 'Degraded Ex-Mining & Sandy Soils',
+              action: 'Restores cation exchange capacity, aggregates fine soil particles, and boosts microbial biomass in depleted sands.',
+              badge: 'Field Ready',
+            },
+            {
+              id: 'LBR-AG-09',
+              title: 'Endophytic Ganoderma Suppressor Consortia',
+              category: 'Plantation Pathology Defense',
+              target: 'Oil Palm Basal Stem Rot (BSR) Hotspots',
+              action: 'Synergistic *Trichoderma asperellum* and *Pseudomonas* strains that aggressively colonize root zones and inhibit *Ganoderma boninense*.',
+              badge: 'Pathology Defense',
+            },
+            {
+              id: 'LBR-AG-10',
+              title: 'Chitosan Oligosaccharide Systemic Immunity Inducer',
+              category: 'Bio-Fungicide',
+              target: 'Seedling Nurseries & Young Palms',
+              action: 'Triggers systemic acquired resistance (SAR), elevating chitinase and peroxidase enzyme defense against soilborne pathogens.',
+              badge: 'Bio-Fungicide',
+            },
+            {
+              id: 'LBR-AG-11',
+              title: 'Glomus Mycorrhizal Inoculant for Sloped Terrains',
+              category: 'Root Expansion',
+              target: 'Terraced Rubber & Hillside Plantings',
+              action: 'Expands effective absorptive root surface area by 300%, conferring extreme drought and erosion resilience on hillside estates.',
+              badge: 'Field Ready',
+            },
+            {
+              id: 'LBR-AG-12',
+              title: 'Premium Musang King Flowering Synchronizer',
+              category: 'High-Value Cash Crops',
+              target: 'Durian Orchards (Raub, Bentong, Johor)',
+              action: 'Optimizes carbohydrate-to-nitrogen ratios in terminal branch stems, stimulating uniform flower cluster emergence.',
+              badge: 'High Value',
+            },
+            {
+              id: 'LBR-AG-13',
+              title: 'Polyol-Complexed Calcium Anti-Cracking Liquid Feed',
+              category: 'Foliar Nutrition',
+              target: 'Monsoon Fruit Maturation (Durian, Papaya)',
+              action: 'Phloem-mobile calcium delivery preventing rind splitting, fruit dropping, and wet-core internal rot during torrential rainfall.',
+              badge: 'Foliar Formula',
+            },
+            {
+              id: 'LBR-AG-14',
+              title: 'High-Brix Bio-Potassium Ripening Accelerator',
+              category: 'Crop Quality & Yield',
+              target: 'Pre-Harvest Fruit Crops',
+              action: 'Accelerates sugar translocase enzymes in the final 30 days before harvest, enhancing pulp density, sweetness, and shelf-life.',
+              badge: 'Commercial Grade',
+            },
+          ].map((f) => (
+            <div
+              key={f.id}
+              style={{
+                background: 'rgba(255, 255, 255, 0.02)',
+                border: '1px solid rgba(255, 255, 255, 0.08)',
+                borderRadius: '16px',
+                padding: '1.75rem',
+                display: 'flex',
+                flexDirection: 'column',
+                justifyContent: 'space-between',
+              }}
+            >
+              <div>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '10px' }}>
+                  <span style={{ fontFamily: 'Space Mono, monospace', fontSize: '0.8rem', color: '#10B981', fontWeight: 800 }}>
+                    {f.id}
+                  </span>
+                  <span style={{
+                    fontSize: '0.7rem',
+                    background: 'rgba(16, 185, 129, 0.15)',
+                    color: '#34D399',
+                    border: '1px solid rgba(16, 185, 129, 0.3)',
+                    padding: '3px 8px',
+                    borderRadius: '100px',
+                    fontWeight: 700,
+                  }}>
+                    {f.badge}
+                  </span>
+                </div>
+                <h3 style={{ fontSize: '1.15rem', fontWeight: 800, color: '#F8FAFC', marginBottom: '8px', lineHeight: 1.3 }}>
+                  {f.title}
+                </h3>
+                <div style={{ fontSize: '0.78rem', color: '#D4AF37', fontWeight: 700, marginBottom: '6px' }}>
+                  Target: {f.target}
+                </div>
+                <p style={{ fontSize: '0.85rem', color: '#94A3B8', lineHeight: 1.5, margin: 0 }}>
+                  {f.action}
+                </p>
+              </div>
+              <div style={{ marginTop: '1.25rem', paddingTop: '0.75rem', borderTop: '1px solid rgba(255, 255, 255, 0.06)', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                <span style={{ fontSize: '0.72rem', color: '#64748B', fontFamily: 'Space Mono, monospace' }}>
+                  {f.category}
+                </span>
+                <Link
+                  href="/contact"
+                  style={{
+                    fontSize: '0.78rem',
+                    color: '#10B981',
+                    fontWeight: 700,
+                    textDecoration: 'none',
+                  }}
+                >
+                  Request Technical Dossier →
+                </Link>
+              </div>
+            </div>
+          ))}
         </div>
       </section>
 

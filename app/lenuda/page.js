@@ -1,6 +1,7 @@
 'use client';
 import { useState } from 'react';
 import Link from 'next/link';
+import CinematicVisualHero from '@/components/Cinematic/CinematicVisualHero';
 
 export default function LenudaPage() {
   const [hectares, setHectares] = useState(5000);
@@ -56,6 +57,16 @@ export default function LenudaPage() {
           </div>
         </div>
       </section>
+
+      {/* ── 1B. Cinematic Visual Layer ── */}
+      <CinematicVisualHero
+        imageSrc="/media/lenuda-subsea-rov.jpg"
+        altText="LENUDA Environmental and Deep Ocean Observatory"
+        badgeText="LENUDA · PLANETARY OBSERVATORY"
+        telemetryText="CANOPY & SUBSEA TELEMETRY · SHA-256 SEALED"
+        motionType="lenuda"
+        caption="From tropical rainforest canopies to deep abyssal sea floors: LENUDA verifies ecological health and carbon capture with audit-grade mathematical certainty."
+      />
 
       {/* Product Details */}
       <section className="section-padding" style={{ background: '#000A1A' }}>

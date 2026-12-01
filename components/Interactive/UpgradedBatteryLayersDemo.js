@@ -59,7 +59,7 @@ export default function UpgradedBatteryLayersDemo() {
         </div>
 
         <div style={{ fontSize: '0.8rem', color: '#6EE7B7', fontWeight: 600, background: 'rgba(16, 185, 129, 0.1)', padding: '4px 12px', borderRadius: '100px', border: '1px solid rgba(16, 185, 129, 0.3)' }}>
-          100% Solid-State · Zero Open-Pit Cobalt
+          100% Solid-State Architecture · *Cell Prototype Specification
         </div>
       </div>
 

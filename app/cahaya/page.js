@@ -2,6 +2,7 @@
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
+import CinematicVisualHero from '@/components/Cinematic/CinematicVisualHero';
 
 export default function CahayaPage() {
   const [trialForm, setTrialForm] = useState({ name: '', email: '', entity: '' });
@@ -164,6 +165,16 @@ export default function CahayaPage() {
           </div>
         </div>
       </section>
+
+      {/* ── 1B. Cinematic Visual Layer ── */}
+      <CinematicVisualHero
+        imageSrc="/media/cahaya-satellite-earth.jpg"
+        altText="CAHAYA Orbital Earth Observation and Spatial Intelligence"
+        badgeText="CAHAYA · ORBITAL INTELLIGENCE"
+        telemetryText="SWATH WIDTH: 250 KM · ALL-WEATHER SAR"
+        motionType="cahaya"
+        caption="Air-gapped desktop spatial intelligence: CAHAYA transforms orbital radar sweeps and multispectral bands into zero-egress territory diagnostics on local silicon."
+      />
 
       {/* How CAHAYA Works — Authentic Desktop Workspace Showcase */}
       <section className="section-padding" style={{ background: '#000A1A' }}>

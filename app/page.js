@@ -8,6 +8,7 @@ import LibraeComputerVisualizer from '@/components/Interactive/LibraeComputerVis
 import EnergyStorageVisualizer from '@/components/Interactive/EnergyStorageVisualizer';
 import GanodermaScanner from '@/components/Interactive/GanodermaScanner';
 import MerkleVisualizer from '@/components/Blockchain/MerkleVisualizer';
+import CinematicVisualHero from '@/components/Cinematic/CinematicVisualHero';
 
 export default function HomePage() {
   return (
@@ -131,6 +132,18 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* ── 1B. Global Horizon Cinematic Layer ── */}
+      <div style={{ padding: '20px 0 60px' }}>
+        <CinematicVisualHero
+          imageSrc="/media/global-hero-horizon.png"
+          altText="Librae Global Sovereign Deeptech Horizon"
+          badgeText="GLOBAL HORIZON · SOVEREIGN COMPUTE & INTELLIGENCE"
+          telemetryText="KUALA LUMPUR HQ · CHENNAI & BENGALURU LABS"
+          motionType="sunrise"
+          caption="A sovereign technological frontier spanning Southeast Asia and India: Librae engineers physical silicon, autonomous robotics, zero-water supercomputing, and space-based earth observation."
+        />
+      </div>
 
       {/* ──────── 2. CORPORATE PHILOSOPHY & PILLARS ──────── */}
       <section style={{
@@ -268,10 +281,10 @@ export default function HomePage() {
                 </a>
               </div>
               <h3 style={{ fontSize: 'clamp(1.8rem, 3vw, 2.4rem)', fontWeight: 800, marginBottom: '1rem' }}>
-                WHEN SECONDS COUNT, INTELLIGENCE MUST BE INSTANT.
+                SEE YOUR SECURITY WEAKNESSES BEFORE ATTACKERS DO.
               </h3>
               <p style={{ fontSize: '1.05rem', color: '#CBD5E1', lineHeight: 1.7, maxWidth: '800px', marginBottom: '1.5rem' }}>
-                LATO watches for danger before it arrives. By analyzing radar signals and tracking movement patterns in real time, it helps protect critical infrastructure, airspace, and maritime operations.
+                LATO is Librae's sovereign cyber threat observatory. It continuously monitors the open web, deep web, and dark web for leaked corporate credentials, exposed cloud servers, and forgotten vulnerabilities—translating threat telemetry into clear executive action before harm occurs.
               </p>
               <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
                 <Link
@@ -288,10 +301,10 @@ export default function HomePage() {
                     textDecoration: 'none',
                   }}
                 >
-                  Explore LATO Technology →
+                  Explore LATO Cyber Observatory →
                 </Link>
                 <a
-                  href="mailto:theenesanvk@librae.work?subject=LATO%20Airspace%20Evaluation"
+                  href="mailto:theenesanvk@librae.work?subject=LATO%20Cyber%20Threat%20Evaluation"
                   style={{
                     color: '#A0B0CC',
                     padding: '10px 16px',
@@ -300,7 +313,7 @@ export default function HomePage() {
                     textDecoration: 'underline',
                   }}
                 >
-                  Request Briefing ✉
+                  Request Threat Briefing ✉
                 </a>
               </div>
             </div>

@@ -8,30 +8,48 @@ export const metadata = {
 export default function ResearchPage() {
   const researchPillars = [
     {
+      title: 'Malaysia & ASEAN Agri Formulations',
+      subtitle: '14 Production-Ready Fertiliser & Soil Solutions',
+      description: 'Engineered specifically for Southeast Asian tropical soils (ultisols/oxisols), oil palm, durian, and cash crops. Field-proven bio-stimulants, slow-release NPK matrices, and Ganoderma soil suppressors ready for commercial licensing.',
+      href: '/research/agricultural#malaysia-asean-formulations',
+      tag: '🇲🇾 Ready Formulations',
+      color: '#10B981',
+      icon: '🌱',
+    },
+    {
       title: 'Agricultural Research',
       subtitle: 'Crop Nutrition & Blast Resistance',
-      description: 'Satellite and drone multi-spectral sensing to detect root diseases, optimize soil micronutrients, and protect national food security.',
+      description: 'Satellite and drone multi-spectral sensing to detect root diseases, optimize soil micronutrients, and protect national food security across Southeast Asia and India.',
       href: '/research/agricultural',
-      tag: 'Agriculture',
-      color: '#10B981',
+      tag: 'Remote Agronomy',
+      color: '#34D399',
       icon: '🌾',
     },
     {
       title: 'AYUSH & Formulation Discovery',
       subtitle: 'Computational Biophysics & Shastric Medicine',
-      description: 'Physiologically-based pharmacokinetic (PBPK) simulations and Hansen solubility modeling to validate classical botanical formulations.',
+      description: 'Physiologically-based pharmacokinetic (PBPK) simulations and Hansen solubility modeling to validate classical botanical formulations with institutional partners like AVP Coimbatore.',
       href: '/research/formulations',
       tag: 'Biophysics',
       color: '#D4AF37',
       icon: '🌿',
     },
     {
+      title: 'Universal Computational Engine',
+      subtitle: 'Cross-Domain Simulation for Any Scientific Field',
+      description: 'Our world-class computational engine is domain-agnostic. From transdermal drug delivery and battery chemistry to enzyme kinetics and soil microbiology, we screen physical reality before synthesis.',
+      href: '/research#universal-engine',
+      tag: 'Cross-Domain AI',
+      color: '#38BDF8',
+      icon: '⚡',
+    },
+    {
       title: 'Technology Transfer',
       subtitle: 'Make In India & Sovereign Manufacturing',
       description: 'Bridging fundamental scientific discovery into sovereign industrial manufacturing, pharmaceutical validation, and commercial licensing.',
       href: '/research/transfer',
-      tag: 'Technology Transfer',
-      color: '#38BDF8',
+      tag: 'Tech Transfer',
+      color: '#A855F7',
       icon: '🏭',
     },
     {
@@ -181,6 +199,191 @@ export default function ResearchPage() {
               </div>
             </Link>
           ))}
+        </div>
+      </section>
+
+      {/* ── 2B. Malaysia & ASEAN Agri Formulations Portfolio (14 Ready Formulations) ── */}
+      <section id="malaysia-asean-formulations" style={{
+        maxWidth: '1200px',
+        margin: '0 auto 90px',
+        padding: '0 1.5rem',
+      }}>
+        <div style={{
+          background: 'linear-gradient(135deg, rgba(6, 78, 59, 0.25) 0%, rgba(2, 6, 23, 0.8) 100%)',
+          border: '1px solid rgba(16, 185, 129, 0.3)',
+          borderRadius: '24px',
+          padding: '3rem 2.5rem',
+          boxShadow: '0 20px 50px rgba(0,0,0,0.5)',
+        }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '1.5rem', marginBottom: '2.5rem' }}>
+            <div style={{ maxWidth: '720px' }}>
+              <div style={{
+                display: 'inline-block',
+                background: 'rgba(16, 185, 129, 0.2)',
+                color: '#34D399',
+                border: '1px solid rgba(16, 185, 129, 0.4)',
+                padding: '4px 14px',
+                borderRadius: '100px',
+                fontSize: '0.78rem',
+                fontWeight: 800,
+                letterSpacing: '1px',
+                textTransform: 'uppercase',
+                marginBottom: '1rem',
+              }}>
+                🇲🇾 Malaysian &amp; ASEAN Agricultural Formulations Portfolio
+              </div>
+              <h2 style={{ fontSize: 'clamp(1.8rem, 3.5vw, 2.6rem)', fontWeight: 900, lineHeight: 1.2, margin: '0 0 12px', color: '#F8FAFC' }}>
+                14 Production-Ready Formulations for Tropical Soils &amp; Cash Crops.
+              </h2>
+              <p style={{ fontSize: '1rem', color: '#94A3B8', lineHeight: 1.6, margin: 0 }}>
+                Developed and computationally simulated for Southeast Asian tropical red soils (ultisols and oxisols). Ready for commercial toll manufacturing, estate field deployment, and distribution licensing across Malaysia, Indonesia, Thailand, and Vietnam.
+              </p>
+            </div>
+            <Link
+              href="/research/agricultural#all-14-formulations"
+              style={{
+                background: '#10B981',
+                color: '#020611',
+                fontWeight: 800,
+                fontSize: '0.9rem',
+                padding: '12px 22px',
+                borderRadius: '8px',
+                textDecoration: 'none',
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '6px',
+                alignSelf: 'center',
+              }}
+            >
+              View All 14 Formulations Specification →
+            </Link>
+          </div>
+
+          <div style={{
+            display: 'grid',
+            gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
+            gap: '1.5rem',
+          }}>
+            <div style={{ background: 'rgba(0, 30, 20, 0.5)', border: '1px solid rgba(16, 185, 129, 0.25)', borderRadius: '16px', padding: '1.5rem' }}>
+              <div style={{ fontSize: '0.75rem', color: '#34D399', fontWeight: 800, fontFamily: 'Space Mono, monospace', marginBottom: '6px' }}>
+                CATEGORY 01 · 4 FORMULATIONS
+              </div>
+              <h3 style={{ fontSize: '1.15rem', fontWeight: 800, color: '#F8FAFC', marginBottom: '8px' }}>
+                Acidic Soil Conditioners &amp; Micronutrient Chelates
+              </h3>
+              <p style={{ fontSize: '0.85rem', color: '#94A3B8', lineHeight: 1.5, margin: 0 }}>
+                Engineered to neutralize aluminum toxicity, solubilize locked phosphorus, and stabilize zinc/boron uptake in hyper-acidic Peninsular &amp; Borneo ultisols.
+              </p>
+            </div>
+
+            <div style={{ background: 'rgba(0, 30, 20, 0.5)', border: '1px solid rgba(16, 185, 129, 0.25)', borderRadius: '16px', padding: '1.5rem' }}>
+              <div style={{ fontSize: '0.75rem', color: '#34D399', fontWeight: 800, fontFamily: 'Space Mono, monospace', marginBottom: '6px' }}>
+                CATEGORY 02 · 4 FORMULATIONS
+              </div>
+              <h3 style={{ fontSize: '1.15rem', fontWeight: 800, color: '#F8FAFC', marginBottom: '8px' }}>
+                Slow-Release Organo-Mineral NPK Matrices
+              </h3>
+              <p style={{ fontSize: '0.85rem', color: '#94A3B8', lineHeight: 1.5, margin: 0 }}>
+                Bio-polymer encapsulated matrices preventing high-monsoon nitrogen leaching while maintaining sustained root-zone feeding over 90–120 days.
+              </p>
+            </div>
+
+            <div style={{ background: 'rgba(0, 30, 20, 0.5)', border: '1px solid rgba(16, 185, 129, 0.25)', borderRadius: '16px', padding: '1.5rem' }}>
+              <div style={{ fontSize: '0.75rem', color: '#34D399', fontWeight: 800, fontFamily: 'Space Mono, monospace', marginBottom: '6px' }}>
+                CATEGORY 03 · 3 FORMULATIONS
+              </div>
+              <h3 style={{ fontSize: '1.15rem', fontWeight: 800, color: '#F8FAFC', marginBottom: '8px' }}>
+                Ganoderma Soil Antagonists &amp; Bio-Suppressors
+              </h3>
+              <p style={{ fontSize: '0.85rem', color: '#94A3B8', lineHeight: 1.5, margin: 0 }}>
+                Endophytic bacterial and fungal consortiums delivering competitive exclusion against *Ganoderma boninense* basal stem rot in oil palm plantations.
+              </p>
+            </div>
+
+            <div style={{ background: 'rgba(0, 30, 20, 0.5)', border: '1px solid rgba(16, 185, 129, 0.25)', borderRadius: '16px', padding: '1.5rem' }}>
+              <div style={{ fontSize: '0.75rem', color: '#34D399', fontWeight: 800, fontFamily: 'Space Mono, monospace', marginBottom: '6px' }}>
+                CATEGORY 04 · 3 FORMULATIONS
+              </div>
+              <h3 style={{ fontSize: '1.15rem', fontWeight: 800, color: '#F8FAFC', marginBottom: '8px' }}>
+                Durian, Cash Crop &amp; Foliar Bio-Stimulants
+              </h3>
+              <p style={{ fontSize: '0.85rem', color: '#94A3B8', lineHeight: 1.5, margin: 0 }}>
+                Phyto-hormone precursors and amino acid complexes targeted for flowering synchrony, fruit set retention, and premium brix development in Musang King and Black Thorn estates.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ── 2C. Universal Computational Engine (Cross-Domain Science) ── */}
+      <section id="universal-engine" style={{
+        maxWidth: '1200px',
+        margin: '0 auto 90px',
+        padding: '0 1.5rem',
+      }}>
+        <div style={{
+          background: 'linear-gradient(135deg, rgba(14, 116, 144, 0.2) 0%, rgba(2, 6, 23, 0.8) 100%)',
+          border: '1px solid rgba(56, 189, 248, 0.3)',
+          borderRadius: '24px',
+          padding: '3rem 2.5rem',
+        }}>
+          <div style={{ maxWidth: '820px', marginBottom: '2rem' }}>
+            <div style={{
+              display: 'inline-block',
+              background: 'rgba(56, 189, 248, 0.15)',
+              color: '#38BDF8',
+              border: '1px solid rgba(56, 189, 248, 0.3)',
+              padding: '4px 14px',
+              borderRadius: '100px',
+              fontSize: '0.78rem',
+              fontWeight: 800,
+              letterSpacing: '1px',
+              textTransform: 'uppercase',
+              marginBottom: '1rem',
+            }}>
+              Cross-Domain Computational Discovery Engine
+            </div>
+            <h2 style={{ fontSize: 'clamp(1.8rem, 3.5vw, 2.6rem)', fontWeight: 900, lineHeight: 1.2, margin: '0 0 12px', color: '#F8FAFC' }}>
+              Any scientific domain. Any physical material. Simulated before synthesis.
+            </h2>
+            <p style={{ fontSize: '1.05rem', color: '#94A3B8', lineHeight: 1.7, margin: 0 }}>
+              Librae’s world-class computational engine is not restricted to a single vertical. We operate across Malaysia, India, ASEAN, and international research consortiums—deploying high-dimensional physical solvers to discover, screen, and optimize chemical, biological, and material compounds.
+            </p>
+          </div>
+
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '1.25rem' }}>
+            <div style={{ background: 'rgba(0, 15, 30, 0.6)', border: '1px solid rgba(255, 255, 255, 0.08)', borderRadius: '12px', padding: '1.25rem' }}>
+              <div style={{ fontSize: '1.5rem', marginBottom: '8px' }}>💊</div>
+              <h4 style={{ fontSize: '1.05rem', fontWeight: 800, color: '#F8FAFC', margin: '0 0 4px' }}>Pharmaceuticals &amp; AYUSH</h4>
+              <p style={{ fontSize: '0.82rem', color: '#94A3B8', margin: 0, lineHeight: 1.5 }}>
+                Molecular docking, Hansen solubility parameters, and PBPK transdermal kinetic simulations.
+              </p>
+            </div>
+
+            <div style={{ background: 'rgba(0, 15, 30, 0.6)', border: '1px solid rgba(255, 255, 255, 0.08)', borderRadius: '12px', padding: '1.25rem' }}>
+              <div style={{ fontSize: '1.5rem', marginBottom: '8px' }}>🌾</div>
+              <h4 style={{ fontSize: '1.05rem', fontWeight: 800, color: '#F8FAFC', margin: '0 0 4px' }}>Agronomy &amp; Soil Chemistry</h4>
+              <p style={{ fontSize: '0.82rem', color: '#94A3B8', margin: 0, lineHeight: 1.5 }}>
+                Macro/micronutrient chelation kinetics, microbial consortia stability, and tropical bio-fertilizers.
+              </p>
+            </div>
+
+            <div style={{ background: 'rgba(0, 15, 30, 0.6)', border: '1px solid rgba(255, 255, 255, 0.08)', borderRadius: '12px', padding: '1.25rem' }}>
+              <div style={{ fontSize: '1.5rem', marginBottom: '8px' }}>🔋</div>
+              <h4 style={{ fontSize: '1.05rem', fontWeight: 800, color: '#F8FAFC', margin: '0 0 4px' }}>Energy &amp; Solid Electrolytes</h4>
+              <p style={{ fontSize: '0.82rem', color: '#94A3B8', margin: 0, lineHeight: 1.5 }}>
+                Dendrite suppression modeling, ionic conductivity barriers, and multi-layer cell simulations.
+              </p>
+            </div>
+
+            <div style={{ background: 'rgba(0, 15, 30, 0.6)', border: '1px solid rgba(255, 255, 255, 0.08)', borderRadius: '12px', padding: '1.25rem' }}>
+              <div style={{ fontSize: '1.5rem', marginBottom: '8px' }}>🛰️</div>
+              <h4 style={{ fontSize: '1.05rem', fontWeight: 800, color: '#F8FAFC', margin: '0 0 4px' }}>Earth Sensor Physics</h4>
+              <p style={{ fontSize: '0.82rem', color: '#94A3B8', margin: 0, lineHeight: 1.5 }}>
+                Synthetic aperture radar polarimetry, hyperspectral reflectance, and vegetative index modeling.
+              </p>
+            </div>
+          </div>
         </div>
       </section>
 

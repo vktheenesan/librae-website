@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import UpgradedComputerChipDemo from '@/components/Interactive/UpgradedComputerChipDemo';
+import CinematicVisualHero from '@/components/Cinematic/CinematicVisualHero';
 
 export const metadata = {
   title: 'Librae Sovereign Computer | In-Memory Supercomputing & Zero-Water Silicon',
@@ -87,6 +88,16 @@ export default function ComputerPage() {
         </div>
       </section>
 
+      {/* ── 1B. Cinematic Visual Layer ── */}
+      <CinematicVisualHero
+        imageSrc="/media/librae-computer-datacenter.jpg"
+        altText="Librae In-Memory Computing Supercomputer Center"
+        badgeText="SOVEREIGN SILICON · IN-MEMORY CHIPSET"
+        telemetryText="WATER LOSS: 0.00L · POWER REDUCTION: -88%"
+        motionType="computer"
+        caption="Solving the AI datacenter resource crisis: Direct in-memory computational execution dissolves the von Neumann memory bottleneck without requiring millions of gallons of evaporative cooling water."
+      />
+
       {/* ── 2. Interactive Demonstration ── */}
       <section style={{ maxWidth: '1100px', margin: '0 auto 90px', padding: '0 1.5rem' }}>
         <UpgradedComputerChipDemo />
@@ -124,9 +135,14 @@ export default function ComputerPage() {
                   style={{ objectFit: 'contain' }}
                 />
               </div>
-              <h3 style={{ fontSize: '1.05rem', fontWeight: 700, color: '#F0D060', marginBottom: '6px' }}>
-                Librae Cellular ASIC Block Diagram
-              </h3>
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '6px' }}>
+                <h3 style={{ fontSize: '1.05rem', fontWeight: 700, color: '#F0D060', margin: 0 }}>
+                  Librae Cellular ASIC Block Diagram
+                </h3>
+                <span style={{ fontSize: '0.68rem', fontFamily: 'Space Mono, monospace', background: 'rgba(56, 189, 248, 0.15)', color: '#38BDF8', padding: '2px 8px', borderRadius: '4px', border: '1px solid rgba(56, 189, 248, 0.3)' }}>
+                  *Synthesized RTL Simulation
+                </span>
+              </div>
               <p style={{ color: '#94A3B8', fontSize: '0.84rem', lineHeight: 1.5 }}>
                 Cellular compute-in-memory array topology displaying direct SRAM storage cell coupling to localized ALUs, eliminating the 768-wire Von Neumann interconnect bottleneck.
               </p>
@@ -142,9 +158,14 @@ export default function ComputerPage() {
                   style={{ objectFit: 'contain' }}
                 />
               </div>
-              <h3 style={{ fontSize: '1.05rem', fontWeight: 700, color: '#F0D060', marginBottom: '6px' }}>
-                Multi-Tile PCB Hardware Bringup Topology
-              </h3>
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '6px' }}>
+                <h3 style={{ fontSize: '1.05rem', fontWeight: 700, color: '#F0D060', margin: 0 }}>
+                  Multi-Tile PCB Hardware Bringup Topology
+                </h3>
+                <span style={{ fontSize: '0.68rem', fontFamily: 'Space Mono, monospace', background: 'rgba(16, 185, 129, 0.15)', color: '#34D399', padding: '2px 8px', borderRadius: '4px', border: '1px solid rgba(16, 185, 129, 0.3)' }}>
+                  *Physical Benchtop Bringup Spec
+                </span>
+              </div>
               <p style={{ color: '#94A3B8', fontSize: '0.84rem', lineHeight: 1.5 }}>
                 Scalable board-level routing for tile interconnection, power distribution rails, and high-speed low-voltage differential signaling for modular data center expansion.
               </p>

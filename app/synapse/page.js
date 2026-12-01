@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import UpgradedSynapseDroneDemo from '@/components/Interactive/UpgradedSynapseDroneDemo';
+import CinematicVisualHero from '@/components/Cinematic/CinematicVisualHero';
 
 export const metadata = {
   title: 'Librae Synapse | Autonomous Swarm Coordination & Mesh Telemetry',
@@ -85,6 +86,16 @@ export default function SynapsePage() {
           </a>
         </div>
       </section>
+
+      {/* ── 1B. Cinematic Visual Layer ── */}
+      <CinematicVisualHero
+        imageSrc="/media/lei-drone.jpg"
+        altText="Librae Synapse Autonomous Swarm Coordination"
+        badgeText="SYNAPSE · DECENTRALIZED SWARM MESH"
+        telemetryText="NODE MESH: 9 VEHICLES · ZERO-CENTRAL TOWER"
+        motionType="lia"
+        caption="Swarm collective intelligence: Synapse enables distributed robotic platforms to maintain peer-to-peer consensus, spatial flight vectors, and synchronized mission execution without GPS or cloud relays."
+      />
 
       {/* ── 2. Interactive Demonstration ── */}
       <section style={{ maxWidth: '1100px', margin: '0 auto 90px', padding: '0 1.5rem' }}>

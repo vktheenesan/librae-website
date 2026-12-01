@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import UpgradedBatteryLayersDemo from '@/components/Interactive/UpgradedBatteryLayersDemo';
+import CinematicVisualHero from '@/components/Cinematic/CinematicVisualHero';
 
 export const metadata = {
   title: 'Librae Energy | Non-Flammable Earth-Abundant Solid-State Battery Storage',
@@ -85,6 +86,16 @@ export default function EnergyPage() {
           </a>
         </div>
       </section>
+
+      {/* ── 1B. Cinematic Visual Layer ── */}
+      <CinematicVisualHero
+        imageSrc="/media/librae-energy-battery.jpg"
+        altText="Librae Energy Solid-State Battery Storage"
+        badgeText="LIBRAE ENERGY · SOLID-STATE SILICON"
+        telemetryText="COBALT CONTENT: 0.0% · FLAMMABILITY: ZERO RISK"
+        motionType="battery"
+        caption="Clean energy without geopolitical toxicity: Earth-abundant ceramic solid electrolytes conduct lithium ions with zero dendrite penetration, eliminating thermal runaway risk."
+      />
 
       {/* ── 2. Interactive Demonstration ── */}
       <section style={{ maxWidth: '1100px', margin: '0 auto 90px', padding: '0 1.5rem' }}>

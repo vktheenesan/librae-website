@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import UpgradedLeiMachineDemo from '@/components/Interactive/UpgradedLeiMachineDemo';
+import CinematicVisualHero from '@/components/Cinematic/CinematicVisualHero';
 
 export const metadata = {
   title: 'LEI — 1.58-Bit Ternary Edge AI, Drone & Robotics Intelligence | Librae AI Labs',
@@ -51,6 +52,16 @@ export default function LEIPage() {
           }}>
             LEI allows drones and autonomous machines to perceive and react to their physical surroundings in milliseconds without connecting to the cloud. By replacing heavy computing calculations with ultra-fast ternary logic, it runs on minimal battery power without overheating.
           </p>
+
+          {/* ── 1B. Cinematic Visual Layer ── */}
+          <CinematicVisualHero
+            imageSrc="/media/lei-spatial-reasoning.jpg"
+            altText="LEI Spatial Reasoning and Autonomous Navigation"
+            badgeText="LEI · PHYSICAL REASONING"
+            telemetryText="FUSION LATENCY: 0.0564s · TERNARY KERNEL"
+            motionType="lei"
+            caption="Physical intelligence on silicon: LEI unifies LiDAR, radar, and optical streams into a 3D predictive spatial mesh in 0.0564s while consuming only 4.2W."
+          />
 
           {/* Interactive Simulation Hero */}
           <div style={{ margin: '2rem 0 3rem' }}>

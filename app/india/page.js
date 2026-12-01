@@ -1,5 +1,6 @@
 'use client';
 import Link from 'next/link';
+import CinematicVisualHero from '@/components/Cinematic/CinematicVisualHero';
 
 export default function IndiaPage() {
   return (
@@ -120,6 +121,18 @@ export default function IndiaPage() {
         </div>
       </section>
 
+      {/* ── 1B. Cinematic Visual Layer ── */}
+      <div style={{ paddingTop: '50px' }}>
+        <CinematicVisualHero
+          imageSrc="/media/india-research-lab.jpg"
+          altText="Librae AI Labs India Sovereign Deeptech Research Facility"
+          badgeText="LIBRAE INDIA · DPIIT PRIVATE LIMITED"
+          telemetryText="CERT: DIPP196884 · SOVEREIGN RESEARCH LAB"
+          motionType="ayush"
+          caption="Sovereign Indian deeptech operations: Librae AI Labs Private Limited anchors advanced computing, biophysical formulation validation, and space-based agriculture across the subcontinent."
+        />
+      </div>
+
       {/* ──────── 2. CORPORATE IDENTITY & LEADERSHIP SECTION ──────── */}
       <section style={{ padding: '60px 0', borderBottom: '1px solid rgba(255, 255, 255, 0.08)', background: 'rgba(0, 15, 38, 0.5)' }}>
         <div className="container">
@@ -154,24 +167,44 @@ export default function IndiaPage() {
               <div style={{ fontSize: '0.72rem', color: '#10B981', fontFamily: 'Space Mono, monospace', marginBottom: '6px' }}>
                 INDIAN MANAGING DIRECTOR
               </div>
-              <h4 style={{ fontSize: '1.2rem', color: '#F0F4FF', marginBottom: '6px' }}>Sree Balaji Sampath</h4>
-              <p style={{ fontSize: '0.85rem', color: '#A0B0CC', lineHeight: 1.5, marginBottom: '10px' }}>
+              <h4 style={{ fontSize: '1.2rem', color: '#F0F4FF', marginBottom: '4px' }}>Sree Balaji Sampath</h4>
+              <div style={{ fontSize: '0.8rem', color: '#D4AF37', fontFamily: 'Space Mono, monospace', marginBottom: '10px' }}>
+                Managing Director · DPIIT (DIPP196884)
+              </div>
+              <p style={{ fontSize: '0.85rem', color: '#A0B0CC', lineHeight: 1.5, marginBottom: '14px' }}>
                 Leading institutional partnerships, agricultural initiatives, scientific research programs, and sovereign technology transfer across the subcontinent.
               </p>
-              <a
-                href="https://sreebalajisampath.librae.work"
-                target="_blank"
-                rel="noopener noreferrer"
-                style={{
-                  fontSize: '0.8rem',
-                  color: '#34D399',
-                  fontFamily: 'Space Mono, monospace',
-                  textDecoration: 'none',
-                  fontWeight: 700,
-                }}
-              >
-                Visit Managing Director Profile ↗
-              </a>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
+                <a
+                  href="mailto:sreebalajisampath@librae.work"
+                  style={{
+                    fontSize: '0.85rem',
+                    color: '#34D399',
+                    fontFamily: 'Space Mono, monospace',
+                    textDecoration: 'none',
+                    fontWeight: 700,
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '6px',
+                  }}
+                >
+                  sreebalajisampath@librae.work ✉
+                </a>
+                <a
+                  href="https://sreebalajisampath.librae.work"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{
+                    fontSize: '0.8rem',
+                    color: '#94A3B8',
+                    fontFamily: 'Space Mono, monospace',
+                    textDecoration: 'none',
+                    fontWeight: 600,
+                  }}
+                >
+                  Visit Managing Director Profile ↗
+                </a>
+              </div>
             </div>
 
             {/* Corporate Inquiries */}

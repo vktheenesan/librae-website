@@ -42,7 +42,7 @@ export default function UpgradedGanodermaPlantationDemo() {
       }}>
         <div>
           <span style={{ fontSize: '0.75rem', letterSpacing: '1px', textTransform: 'uppercase', color: '#10B981', fontWeight: 600 }}>
-            Agricultural Disease Detection
+            Agricultural Disease Detection · *Field Plantation Trial Data
           </span>
           <h4 style={{ margin: 0, fontSize: '1.1rem', fontWeight: 700 }}>
             Satellite Plantation View: Oil Palm Basal Stem Rot Detection

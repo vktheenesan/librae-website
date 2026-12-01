@@ -1,6 +1,7 @@
 'use client';
 import Link from 'next/link';
 import UpgradedLiaActionDemo from '@/components/Interactive/UpgradedLiaActionDemo';
+import CinematicVisualHero from '@/components/Cinematic/CinematicVisualHero';
 
 export default function LIAPage() {
   return (
@@ -99,6 +100,16 @@ export default function LIAPage() {
             </Link>
           </div>
 
+          {/* ── 1B. Cinematic Visual Layer ── */}
+          <CinematicVisualHero
+            imageSrc="/media/lia-interdiction.jpg"
+            altText="LIA Drone Interdiction"
+            badgeText="LIA · AUTONOMOUS INTERDICTION"
+            telemetryText="INTERDICTION LATENCY: 12ms · SUB-FRAME LOCK"
+            motionType="lia"
+            caption="World-record execution barrier: LIA stops rogue or unverified physical actuation commands in 12ms before flight surfaces, actuators, or industrial valves can be compromised."
+          />
+
           {/* Interactive LIA Demonstration Component */}
           <div id="interactive-demo">
             <UpgradedLiaActionDemo />
@@ -135,7 +146,7 @@ export default function LIAPage() {
                   { title: 'Checks AI actions before they are executed', desc: 'No tool call or API request reaches production systems without passing the gate.' },
                   { title: 'Applies rules defined by your organization', desc: 'Your compliance, risk, and data immutability policies mathematically enforced.' },
                   { title: 'Blocks actions that are not permitted', desc: 'Sub-millisecond interdiction freezes anomalous or unauthorized attempts instantly.' },
-                  { title: 'Allows approved actions to continue', desc: 'Authorized workflows execute seamlessly with near-zero latency penalty (< 1.2ms).' },
+                  { title: 'Allows approved actions to continue', desc: 'Authorized workflows execute seamlessly with near-zero latency penalty (< 1.2ms *empirical benchtop benchmark).' },
                   { title: 'Controlled AI integration', desc: 'Safely connect LLMs, autonomous agents, and MCP tools into core enterprise pipelines.' },
                   { title: 'Cryptographic audit receipts', desc: 'Every security decision is permanently logged for statutory and regulatory review.' },
                 ].map((item, idx) => (
@@ -212,7 +223,7 @@ export default function LIAPage() {
                   ⚡ WORLD-RECORD INTERDICTION SPEED
                 </div>
                 <p style={{ fontSize: '0.85rem', color: '#A0B0CC', lineHeight: 1.5 }}>
-                  LIA&apos;s mathematical verification engine operates with sub-millisecond execution interdiction (&lt; 1.2ms), ensuring zero perceivable latency for high-throughput banking and industrial robotics.
+                  LIA&apos;s mathematical verification engine operates with sub-millisecond execution interdiction (&lt; 1.2ms *empirical testbed measurement), ensuring zero perceivable latency for high-throughput banking and industrial robotics.
                 </p>
               </div>
             </div>
