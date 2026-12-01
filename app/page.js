@@ -767,7 +767,7 @@ export default function HomePage() {
               {
                 title: 'Computational Research',
                 desc: 'Accelerating molecular investigation, chemical simulation, and material screening before physical lab synthesis.',
-                link: '/research/computational',
+                link: '/research',
               },
               {
                 title: 'Agricultural Research',
@@ -790,25 +790,33 @@ export default function HomePage() {
                 padding: '2rem',
                 borderRadius: '14px',
                 border: '1px solid rgba(255, 255, 255, 0.06)',
+                display: 'flex',
+                flexDirection: 'column',
+                justifyContent: 'space-between',
               }}>
-                <h3 style={{ fontSize: '1.25rem', fontWeight: 700, color: '#F0F4FF', marginBottom: '10px' }}>
-                  {res.title}
-                </h3>
-                <p style={{ fontSize: '0.88rem', color: '#94A3B8', lineHeight: 1.6, marginBottom: '1.25rem' }}>
-                  {res.desc}
-                </p>
-                <a
-                  href="mailto:theenesanvk@librae.work?subject=Research%20Collaboration"
+                <div>
+                  <h3 style={{ fontSize: '1.25rem', fontWeight: 700, color: '#F0F4FF', marginBottom: '10px' }}>
+                    {res.title}
+                  </h3>
+                  <p style={{ fontSize: '0.88rem', color: '#94A3B8', lineHeight: 1.6, marginBottom: '1.25rem' }}>
+                    {res.desc}
+                  </p>
+                </div>
+                <Link
+                  href={res.link}
                   style={{
                     color: '#38BDF8',
                     fontFamily: 'Space Mono, monospace',
-                    fontSize: '0.8rem',
+                    fontSize: '0.82rem',
                     fontWeight: 700,
                     textDecoration: 'none',
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '6px',
                   }}
                 >
-                  Inquire on Research Programs →
-                </a>
+                  Explore Research Hub →
+                </Link>
               </div>
             ))}
           </div>

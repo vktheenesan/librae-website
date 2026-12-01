@@ -19,29 +19,40 @@ export default function LenudaPage() {
   return (
     <>
       {/* Hero */}
-      <section className="page-hero hero-bg grid-bg terrain-grid" style={{ position: 'relative', overflow: 'hidden' }}>
+      <section className="page-hero hero-bg grid-bg terrain-grid" style={{ position: 'relative', overflow: 'hidden', textAlign: 'center', padding: '100px 1.5rem 70px' }}>
         {/* Ambient orbs */}
         <div className="glow-orb glow-orb-emerald" style={{ width: '500px', height: '500px', top: '-80px', left: '-100px' }} />
         <div className="glow-orb glow-orb-gold" style={{ width: '300px', height: '300px', bottom: '-60px', right: '10%', opacity: 0.12 }} />
 
-        <div className="container" style={{ position:'relative', zIndex:1, paddingTop:'2rem' }}>
-          <div className="badge" style={{ marginBottom:'1.25rem', background: 'rgba(46,139,87,0.12)', borderColor: 'rgba(46,139,87,0.3)', color: '#3EAB6C' }}>
-            🌱 Environmental Intelligence Platform
+        <div className="container" style={{ position:'relative', zIndex:1, maxWidth: '1000px', margin: '0 auto' }}>
+          <div className="badge" style={{ marginBottom:'1.5rem', background: 'rgba(46,139,87,0.12)', borderColor: 'rgba(46,139,87,0.3)', color: '#3EAB6C' }}>
+            🌱 LENUDA · Environmental Intelligence Ledger
           </div>
-          <h1 className="section-title" style={{ maxWidth: 820, animation: 'fadeInUp 0.7s ease both' }}>
-            LENUDA: <span className="gradient-text">Librae Environment Nature</span>
-            <br />Unified Digital Asset
+          <h1 style={{
+            fontSize: 'clamp(2.5rem, 5.5vw, 4.4rem)',
+            fontWeight: 900,
+            lineHeight: 1.1,
+            letterSpacing: '-1px',
+            margin: '0 auto 1.5rem',
+          }}>
+            The Earth is changing. See how.
           </h1>
-          <p className="section-subtitle" style={{ maxWidth: 660, marginTop: '1rem', animation: 'fadeInUp 0.7s 0.15s ease both' }}>
-            A cloud-native environmental intelligence ledger. Automate satellite observations, satisfy EUDR and RSPO standards, and lock in premium carbon asset valuation — all cryptographically sealed on-chain.
+          <p style={{
+            fontSize: 'clamp(1.1rem, 2vw, 1.35rem)',
+            color: '#94A3B8',
+            maxWidth: '740px',
+            margin: '0 auto 2.5rem',
+            lineHeight: 1.6,
+          }}>
+            LENUDA tracks forest canopy health, carbon absorption, and environmental compliance from orbit with audit-grade mathematical certainty. Every square kilometer of nature is permanently verified, eliminating greenwashing for governments and ESG investors.
           </p>
-          <div style={{ display: 'flex', gap: '1rem', marginTop: '2rem', flexWrap: 'wrap', animation: 'fadeInUp 0.7s 0.25s ease both' }}>
-            <a href="https://lenuda.librae.work/Login" target="_blank" rel="noopener noreferrer" className="btn-primary" style={{ background: 'linear-gradient(135deg,#2E8B57,#1E5C3A)' }}>
-              🔗 Login to LENUDA →
+          <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
+            <a href="https://lenuda.librae.work/Login" target="_blank" rel="noopener noreferrer" className="btn-primary" style={{ background: 'linear-gradient(135deg,#2E8B57,#1E5C3A)', padding: '14px 28px' }}>
+              🔗 Login to LENUDA (lenuda.librae.work) →
             </a>
-            <a href="/contact" className="btn-secondary" style={{ borderColor: 'rgba(46,139,87,0.4)', color: '#3EAB6C' }}>
+            <Link href="/contact" className="btn-secondary" style={{ borderColor: 'rgba(46,139,87,0.4)', color: '#3EAB6C', padding: '14px 28px' }}>
               Request Access
-            </a>
+            </Link>
           </div>
         </div>
       </section>

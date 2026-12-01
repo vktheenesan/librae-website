@@ -322,12 +322,12 @@ export default function IndiaPage() {
               <p style={{ fontSize: '0.9rem', color: '#A0B0CC', lineHeight: 1.6, marginBottom: '1.25rem' }}>
                 Better knowledge for the crops that feed India. We investigate challenges in crop nutrition, water optimization, soil salinity, and blast disease, combining botanical chemistry with advanced computational modelling.
               </p>
-              <a
-                href="mailto:theenesanvk@librae.work?subject=Agricultural%20Research%20Collaboration"
+              <Link
+                href="/research/agricultural"
                 style={{ color: '#D4AF37', fontSize: '0.85rem', fontWeight: 700, textDecoration: 'none', fontFamily: 'Space Mono, monospace' }}
               >
-                Discuss Agricultural Research →
-              </a>
+                Explore Agricultural Research →
+              </Link>
             </div>
 
             {/* Pillar 2: Research for Universities & PhDs */}
@@ -344,12 +344,12 @@ export default function IndiaPage() {
               <p style={{ fontSize: '0.9rem', color: '#A0B0CC', lineHeight: 1.6, marginBottom: '1.25rem' }}>
                 Your research deserves the strongest possible foundation. Before committing years to expensive physical trials, researchers can explore feasibility, computational molecular simulations, and candidate formulation screening through Librae.
               </p>
-              <a
-                href="mailto:theenesanvk@librae.work?subject=University%20Research%20Programmes"
+              <Link
+                href="/research"
                 style={{ color: '#10B981', fontSize: '0.85rem', fontWeight: 700, textDecoration: 'none', fontFamily: 'Space Mono, monospace' }}
               >
-                Discuss Academic Research →
-              </a>
+                View Scientific Discovery Hub →
+              </Link>
             </div>
 
             {/* Pillar 3: AYUSH & Formulation Discovery */}
@@ -366,12 +366,12 @@ export default function IndiaPage() {
               <p style={{ fontSize: '0.9rem', color: '#A0B0CC', lineHeight: 1.6, marginBottom: '1.25rem' }}>
                 Validating classical Ayurvedic medicine with biophysical precision. Led from Coimbatore, our computational directorate conducts transdermal PBPK modeling, Hansen solubility stratum corneum simulations, synergistic botanical interaction mapping, and bovine biomaterial scaffold research in collaboration with premier Shastric institutions.
               </p>
-              <a
-                href="mailto:theenesanvk@librae.work?cc=sreebalajisampath@librae.work&subject=AYUSH%20Biophysical%20Formulation%20Collaboration"
+              <Link
+                href="/research/formulations"
                 style={{ color: '#38BDF8', fontSize: '0.85rem', fontWeight: 700, textDecoration: 'none', fontFamily: 'Space Mono, monospace' }}
               >
                 Explore Formulation Discovery →
-              </a>
+              </Link>
             </div>
 
             {/* Pillar 4: Technology Transfer */}
@@ -388,12 +388,12 @@ export default function IndiaPage() {
               <p style={{ fontSize: '0.9rem', color: '#A0B0CC', lineHeight: 1.6, marginBottom: '1.25rem' }}>
                 From scientific discovery to Indian industry. We collaborate with Indian manufacturers, OEM partners, and industrial leaders to license intellectual property and manufacture breakthrough technologies locally under Make In India.
               </p>
-              <a
-                href="mailto:theenesanvk@librae.work?subject=Technology%20Transfer%20India"
+              <Link
+                href="/research/transfer"
                 style={{ color: '#F0D060', fontSize: '0.85rem', fontWeight: 700, textDecoration: 'none', fontFamily: 'Space Mono, monospace' }}
               >
-                Discuss Technology Partnership →
-              </a>
+                Discuss Technology Transfer →
+              </Link>
             </div>
           </div>
         </div>

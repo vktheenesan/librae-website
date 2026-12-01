@@ -2,245 +2,302 @@ import Image from 'next/image';
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'About Librae | Executive Profile & Blueprint',
-  description: 'Meet the founder and learn the corporate blueprint, engineering pipeline, and mission timeline of Librae AI Labs Sdn Bhd.',
+  title: 'About Librae | Born in Malaysia. Built for the World.',
+  description: 'Librae AI Labs develops sovereign artificial intelligence, edge robotics, and computational biophysics for high-consequence global environments.',
 };
 
-const timeline = [
-  { year: 'Foundation', title: 'Understanding Systems', desc: 'Born in Batu Gajah, Perak — learning that structural systems shape outcomes, not intentions.', color: '#607090', icon: '📚' },
-  { year: 'Realization', title: 'The Spatial Gap', desc: 'Recognized a critical gap: technology was advancing faster than organizations could deploy it for environmental sovereignty.', color: '#D4AF37', icon: '🔄' },
-  { year: 'Execution', title: 'Deploying Infrastructure', desc: 'Fusing satellite telemetry and local-first simulation nodes across millions of hectares in Southeast Asia.', color: '#2E8B57', icon: '🌍' },
-  { year: '2026', title: 'Strategic Milestones', desc: 'Fluxx Regional Leadership in AI Winner and NIA AIMspire Nominee at Okada Manila.', color: '#D4AF37', icon: '🏆' },
-  { year: 'Future', title: 'Civilization Infrastructure', desc: 'Standardizing LENUDA and CAHAYA as trusted operational layers for high-consequence environments.', color: '#3EAB6C', icon: '🚀' }
-];
-
 export default function AboutPage() {
+  const leadership = [
+    {
+      name: 'Theenesan VK Kunjaayappan',
+      role: 'Founder & Principal Systems Architect',
+      entity: 'Librae AI Labs Sdn. Bhd. (Malaysia)',
+      bio: 'Born in Batu Gajah, Perak. Systems architect specializing in deterministic non-drifting machine intelligence, 1.58-bit ternary edge kernels, and spatial physics simulations. Winner of the Fluxx Regional Leadership in AI Award and nominee at NIA AIMspire (Okada Manila).',
+      image: '/founder.png',
+      linkedin: 'https://www.linkedin.com/in/theenesan-kunjaayappan-6bb064270/',
+      badge: 'Fluxx AI Leadership Winner',
+    },
+    {
+      name: 'Sree Balaji Sampath',
+      role: 'Managing Director',
+      entity: 'Librae AI Labs Pvt Ltd (India)',
+      bio: 'Leading sovereign technology transfer, DPIIT startup recognition, Make In India manufacturing alignments, and biophysical Shastric formulation validation with heritage partners including The Arya Vaidya Pharmacy (AVP Coimbatore).',
+      image: '/media/leadership_sree_balaji.png', // authentic portrait slot
+      linkedin: 'https://sreebalajisampath.librae.work',
+      badge: 'DPIIT & Sovereign Transfer Lead',
+    },
+  ];
+
+  const institutionalMilestones = [
+    {
+      badge: '🇲🇾 Malaysian Origin',
+      title: 'Perak & Kuala Lumpur Headquarters',
+      desc: 'Librae AI Labs Sdn. Bhd. incorporated under Co. Reg. No. 202601025362 (1687459-T). Active participant in regional innovation programs including Cradle Fund and Northern Corridor Economic Region (NCER Penang) initiatives.',
+    },
+    {
+      badge: '🇮🇳 India Sovereign Entity',
+      title: 'Librae AI Labs Pvt Ltd (Coimbatore, Tamil Nadu)',
+      desc: 'Registered under DPIIT (Department for Promotion of Industry and Internal Trade) Startup India, driving localized agronomic intelligence (KATHIR) and transdermal PBPK biophysical research.',
+    },
+    {
+      badge: '🏆 International Recognition',
+      title: 'Fluxx Leadership Award & NIA AIMspire',
+      desc: 'Selected on the global stage at Okada Manila for breakthroughs in edge AI compute density and zero-water consumption sovereign computing architecture.',
+    },
+  ];
+
   return (
-    <>
-      {/* Page Hero */}
-      <section className="page-hero hero-bg grid-bg">
-        <div className="container" style={{ position:'relative', zIndex:1, paddingTop:'2rem' }}>
-          <div className="badge" style={{ marginBottom:'1.5rem' }}>
-            🌍 About Librae AI Labs
-          </div>
-          <h1 className="section-title" style={{ maxWidth:700 }}>
-            From <span className="gold-text">Batu Gajah</span> to Sovereign Global Infrastructure
-          </h1>
-          <p className="section-subtitle" style={{ maxWidth: 840, marginBottom: '1.25rem' }}>
-            LIBRAE AI LABS SDN. BHD. is a Malaysian sovereign deep-tech institution headquartered in Batu Gajah, Perak & Kuala Lumpur, engineering zero-drift artificial intelligence and continuous Lie Group infrastructure for high-consequence national environments.
-          </p>
-          <div style={{
-            display: 'inline-flex',
-            alignItems: 'center',
-            gap: '8px',
-            padding: '6px 14px',
-            background: 'rgba(212,175,55,0.08)',
-            border: '1px solid rgba(212,175,55,0.25)',
-            borderRadius: '6px',
-            fontFamily: 'Space Mono, monospace',
-            fontSize: '0.75rem',
-            color: '#CBD5E1',
-          }}>
-            <span style={{ color: '#D4AF37', fontWeight: 700 }}>LIBRAE AI LABS SDN. BHD.</span>
-            <span style={{ color: '#64748B' }}>|</span>
-            <span style={{ color: '#94A3B8' }}>Co. Reg. No. 202601025362 (1687459-T)</span>
-          </div>
+    <div style={{ background: '#020611', color: '#F8FAFC', minHeight: '100vh', paddingTop: '80px' }}>
+      {/* ── 1. Hero Section (First Screen Rule: Headline + max 2 short sentences) ── */}
+      <section style={{
+        padding: '90px 1.5rem 70px',
+        maxWidth: '1200px',
+        margin: '0 auto',
+        textAlign: 'center',
+      }}>
+        <div style={{
+          display: 'inline-block',
+          padding: '6px 16px',
+          borderRadius: '100px',
+          background: 'rgba(212, 175, 55, 0.1)',
+          border: '1px solid rgba(212, 175, 55, 0.3)',
+          color: '#F0D060',
+          fontSize: '0.8rem',
+          fontWeight: 700,
+          letterSpacing: '1px',
+          textTransform: 'uppercase',
+          marginBottom: '1.5rem',
+        }}>
+          About Librae AI Labs
+        </div>
+
+        <h1 style={{
+          fontSize: 'clamp(2.5rem, 5.5vw, 4.4rem)',
+          fontWeight: 900,
+          lineHeight: 1.1,
+          letterSpacing: '-1px',
+          margin: '0 auto 1.5rem',
+          maxWidth: '920px',
+        }}>
+          Born in Malaysia. Built for the world.
+        </h1>
+
+        <p style={{
+          fontSize: 'clamp(1.1rem, 2vw, 1.35rem)',
+          color: '#94A3B8',
+          maxWidth: '740px',
+          margin: '0 auto 2.5rem',
+          lineHeight: 1.6,
+        }}>
+          Librae AI Labs is an international technology company engineering sovereign artificial intelligence, edge robotics, and computational biophysics. We solve the hard physical limitations of computing, energy, and agriculture.
+        </p>
+
+        <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
+          <Link
+            href="/contact"
+            style={{
+              background: '#D4AF37',
+              color: '#020611',
+              padding: '14px 28px',
+              borderRadius: '8px',
+              fontWeight: 800,
+              fontSize: '0.95rem',
+              textDecoration: 'none',
+            }}
+          >
+            Partner with Librae
+          </Link>
+          <a
+            href="mailto:theenesanvk@librae.work"
+            style={{
+              background: 'rgba(255, 255, 255, 0.06)',
+              color: '#F8FAFC',
+              border: '1px solid rgba(255, 255, 255, 0.2)',
+              padding: '14px 28px',
+              borderRadius: '8px',
+              fontWeight: 700,
+              fontSize: '0.95rem',
+              textDecoration: 'none',
+            }}
+          >
+            Email Executive Team
+          </a>
         </div>
       </section>
 
-      {/* ──────── FOUNDER ──────── */}
-      <section className="section-padding" style={{ background:'linear-gradient(180deg,#000A1A,#001133)' }}>
-        <div className="container">
-          <div style={{ display:'grid', gridTemplateColumns:'1fr 1.4fr', gap:'5rem', alignItems:'center' }}>
-            {/* Portrait */}
-            <div style={{ position:'relative' }}>
-              <div style={{
-                position:'absolute', inset:'-20px',
-                background:'radial-gradient(circle,rgba(212,175,55,0.15),transparent 70%)',
-                borderRadius:24,
-              }} />
-              <div style={{
-                position:'relative',
-                borderRadius:20,
-                overflow:'hidden',
-                border:'1px solid rgba(212,175,55,0.3)',
-                aspectRatio:'3/4',
-                background:'linear-gradient(135deg,#001133,#002366)',
-              }} className="gold-glow">
+      {/* ── 2. Leadership Section ── */}
+      <section style={{ maxWidth: '1200px', margin: '0 auto 90px', padding: '0 1.5rem' }}>
+        <div style={{ textAlign: 'center', marginBottom: '3.5rem' }}>
+          <span style={{ fontSize: '0.8rem', color: '#D4AF37', textTransform: 'uppercase', letterSpacing: '1.5px', fontWeight: 700 }}>
+            Executive Directorate
+          </span>
+          <h2 style={{ fontSize: '2.4rem', fontWeight: 900, marginTop: '8px' }}>
+            Principals Driving Sovereign Technology
+          </h2>
+        </div>
+
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(340px, 1fr))', gap: '2.5rem' }}>
+          {leadership.map((l) => (
+            <div
+              key={l.name}
+              style={{
+                background: 'rgba(255, 255, 255, 0.03)',
+                border: '1px solid rgba(255, 255, 255, 0.1)',
+                borderRadius: '16px',
+                overflow: 'hidden',
+                display: 'flex',
+                flexDirection: 'column',
+              }}
+            >
+              {/* Portrait Slot */}
+              <div style={{ position: 'relative', height: '320px', width: '100%', background: '#0B132B' }}>
                 <Image
-                  src="/founder.png"
-                  alt="Theenesan VK Kunjaayappan"
+                  src={l.image}
+                  alt={l.name}
                   fill
-                  style={{ objectFit:'cover', objectPosition:'center top' }}
+                  style={{ objectFit: 'cover', objectPosition: 'center top' }}
                 />
-                {/* Overlay badges */}
                 <div style={{
-                  position:'absolute', bottom:0, left:0, right:0,
-                  background:'linear-gradient(transparent,rgba(0,10,26,0.95))',
-                  padding:'2rem 1.5rem 1.5rem',
+                  position: 'absolute',
+                  top: '1rem',
+                  right: '1rem',
+                  background: 'rgba(0, 0, 0, 0.7)',
+                  color: '#D4AF37',
+                  border: '1px solid rgba(212, 175, 55, 0.4)',
+                  padding: '4px 12px',
+                  borderRadius: '100px',
+                  fontSize: '0.72rem',
+                  fontWeight: 700,
                 }}>
-                  <div style={{ display:'flex', gap:'8px', flexWrap:'wrap', marginBottom:'0.75rem' }}>
-                    <span className="badge">🏆 Fluxx 2026 Winner</span>
-                    <span className="badge" style={{ borderColor:'rgba(46,139,87,0.4)', color:'#3EAB6C', background:'rgba(46,139,87,0.1)' }}>
-                      NIA AIMspire Nominee
-                    </span>
+                  {l.badge}
+                </div>
+              </div>
+
+              {/* Bio & Details */}
+              <div style={{ padding: '2rem', flex: 1, display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
+                <div>
+                  <h3 style={{ fontSize: '1.4rem', fontWeight: 800, margin: '0 0 4px', color: '#F8FAFC' }}>
+                    {l.name}
+                  </h3>
+                  <div style={{ fontSize: '0.88rem', color: '#D4AF37', fontWeight: 700, marginBottom: '2px' }}>
+                    {l.role}
                   </div>
-                  <p style={{ fontSize:'0.75rem', color:'#607090' }}>Okada Manila Global Stage · 2026</p>
+                  <div style={{ fontSize: '0.75rem', color: '#94A3B8', marginBottom: '1rem' }}>
+                    {l.entity}
+                  </div>
+                  <p style={{ fontSize: '0.92rem', color: '#CBD5E1', lineHeight: 1.6, margin: 0 }}>
+                    {l.bio}
+                  </p>
+                </div>
+
+                <div style={{ marginTop: '1.5rem', paddingTop: '1rem', borderTop: '1px solid rgba(255, 255, 255, 0.08)' }}>
+                  <a
+                    href={l.linkedin}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      gap: '6px',
+                      color: '#38BDF8',
+                      fontSize: '0.85rem',
+                      fontWeight: 700,
+                      textDecoration: 'none',
+                    }}
+                  >
+                    View Executive Profile ↗
+                  </a>
                 </div>
               </div>
             </div>
-
-            {/* Bio */}
-            <div>
-              <div className="accent-line" />
-              <h2 style={{ fontSize:'clamp(1.8rem,3vw,2.8rem)', marginBottom:'0.5rem', fontFamily: 'Outfit, sans-serif', fontWeight: 800 }}>
-                The <span className="gold-text">Architect</span>
-              </h2>
-              <p style={{ color:'var(--text-muted)', fontSize:'0.8rem', textTransform:'uppercase', letterSpacing:'1.5px', marginBottom:'1.5rem' }}>
-                Theenesan VK Kunjaayappan · Founder & Principal System Architect
-              </p>
-              <p style={{ color:'var(--text-secondary)', lineHeight:1.9, marginBottom:'1.5rem', fontSize: '0.98rem' }}>
-                Born in Batu Gajah, Perak, Theenesan VK founded Librae AI Labs with a simple conviction:
-              </p>
-              <div style={{ padding:'1.5rem', background:'rgba(212,175,55,0.05)', border:'1px solid rgba(212,175,55,0.15)', borderRadius:12, marginBottom: '1.5rem' }}>
-                <p style={{ color:'#D4AF37', fontWeight:600, fontSize:'1.1rem', fontStyle:'italic', margin: 0 }}>
-                  &ldquo;If nature cannot speak, we will build systems that allow it to be understood more clearly.&rdquo;
-                </p>
-              </div>
-              <p style={{ color:'var(--text-secondary)', lineHeight:1.9, marginBottom:'1.5rem', fontSize: '0.98rem' }}>
-                His work focuses on designing systems that bridge the gap between raw environmental data and practical, explainable intelligence. Under his leadership, Librae pursues a long-term vision of building infrastructure that seamlessly connects physical environments, digital networks, and autonomous execution layers.
-              </p>
-              <div style={{ marginTop:'2rem', display:'flex', gap:'1rem', flexWrap: 'wrap' }}>
-                <a href="https://www.google.com/search?q=https://www.linkedin.com/in/theenesan-vk-kunjaayappan-982a7a2a0/" target="_blank" rel="noopener noreferrer" className="btn-primary" style={{ display: 'inline-flex', gap: '6px', alignItems: 'center' }}>
-                  🔗 Connect on LinkedIn
-                </a>
-                <Link href="/contact" className="btn-secondary">
-                  Partner with Librae
-                </Link>
-              </div>
-            </div>
-          </div>
+          ))}
         </div>
       </section>
 
-      {/* ──────── ENGINEERING PIPELINE ──────── */}
-      <section className="section-padding grid-bg" style={{ background:'#000A1A' }}>
-        <div className="container">
-          <div style={{ display: 'grid', gridTemplateColumns: '1.2fr 1fr', gap: '5rem', alignItems: 'center' }}>
-            <div>
-              <div className="accent-line" />
-              <h2 className="section-title">The Engineering Pipeline</h2>
-              <p style={{ color: 'var(--text-secondary)', lineHeight: 1.8, marginBottom: '1.5rem' }}>
-                Our engineering pipeline utilizes rigorous automated testing, validation layers, and security audits to enforce absolute mathematical logic before software is compiled and cleared for air-gapped environments.
-              </p>
-              <p style={{ color: 'var(--text-secondary)', lineHeight: 1.8, marginBottom: '1.5rem' }}>
-                This ensures that all modules ship with maximum resource efficiency, complete data protection, and structural execution integrity. We operate on deterministic principles to eliminate the risks of probabilistic black boxes.
-              </p>
-            </div>
-            
-            <div className="glass-card" style={{ padding: '2.5rem', background: 'rgba(0,10,30,0.5)', border: '1px solid rgba(46,139,87,0.2)' }}>
-              <h3 style={{ color: '#2E8B57', marginBottom: '1.5rem', fontSize: '1.1rem', textTransform: 'uppercase', letterSpacing: '1px' }}>Validation Layers</h3>
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-                {[
-                  { label: 'Mathematical Logic Auditing', desc: 'Verifies formulas against established spatial methodologies.' },
-                  { label: 'Air-Gapped Resource Compiles', desc: 'Minimizes CPU/VRAM footprint for offline processing.' },
-                  { label: 'Security Vulnerability Sweeps', desc: 'Secures local loopback daemons against internal leaks.' }
-                ].map((item, i) => (
-                  <div key={i} style={{ paddingBottom: '8px', borderBottom: '1px solid rgba(255,255,255,0.05)' }}>
-                    <strong style={{ color: '#E0E2E5', fontSize: '0.9rem', display: 'block', marginBottom: '2px' }}>{item.label}</strong>
-                    <p style={{ color: 'var(--text-muted)', fontSize: '0.8rem', margin: 0, lineHeight: 1.4 }}>{item.desc}</p>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ──────── GLOBAL HUBS ──────── */}
-      <section className="section-padding" style={{ background:'linear-gradient(180deg,#001133,#000A1A)' }}>
-        <div className="container">
-          <div style={{ textAlign: 'center', marginBottom: '4rem' }}>
-            <div className="accent-line" style={{ margin:'0 auto 1.5rem' }} />
-            <h2 className="section-title">A Unified International Structure</h2>
-            <p className="section-subtitle" style={{ margin:'0 auto' }}>
-              Librae AI Labs combines experienced human leadership with a highly integrated technical architecture across four international hubs.
+      {/* ── 3. Ivory Editorial Section: Origin & Institutional Rigor ── */}
+      <section style={{ background: '#F8FAFC', color: '#0F172A', padding: '100px 1.5rem' }}>
+        <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
+          <div style={{ maxWidth: '720px', marginBottom: '60px' }}>
+            <span style={{ fontSize: '0.8rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '1.5px', color: '#B45309' }}>
+              Institutional Footprint
+            </span>
+            <h2 style={{ fontSize: 'clamp(2rem, 3.5vw, 2.8rem)', fontWeight: 900, lineHeight: 1.2, margin: '12px 0 20px' }}>
+              Rooted in sovereign law, backed by proven awards.
+            </h2>
+            <p style={{ fontSize: '1.05rem', color: '#475569', lineHeight: 1.7 }}>
+              Librae does not operate as an anonymous software agency. We maintain legal entities, recognized corporate registrations, and bilateral research partnerships across Malaysia and India.
             </p>
           </div>
 
-          <div style={{ display:'grid', gridTemplateColumns:'repeat(4,1fr)', gap:'1.5rem' }}>
-            {[
-              { flag:'🇲🇾', country:'Malaysia', city:'Batu Gajah & KL', role:'Global Headquarters', desc:'Strategic operations, core architecture, and national-scale environmental monitoring.', color:'#D4AF37' },
-              { flag:'🇻🇳', country:'Vietnam', city:'Ho Chi Minh City', role:'Tech Development', desc:'Frontend visualization pipelines and spatial Three.js rendering optimization.', color:'#2E8B57' },
-              { flag:'🇮🇳', country:'India', city:'Punjab & Haryana', role:'Deep-Tech Hub', desc:'Computational logic, deterministic calculation auditing, and large-scale asset analysis.', color:'#4A9EFF' },
-              { flag:'🇺🇸', country:'USA', city:'Strategic Hub', role:'Corporate Gateway', desc:'Tech partnership alignments and North American carbon market access coordinates.', color:'#7B4AFF' },
-            ].map((loc, i) => (
-              <div key={i} className="glass-card" style={{ padding:'2rem', textAlign:'center' }}>
-                <div style={{ fontSize:'2.5rem', marginBottom:'1rem' }}>{loc.flag}</div>
-                <div style={{ color:loc.color, fontWeight:700, marginBottom:'0.25rem', fontFamily:'Outfit,sans-serif' }}>{loc.country}</div>
-                <div style={{ color:'#607090', fontSize:'0.75rem', marginBottom:'0.25rem' }}>{loc.city}</div>
-                <div style={{ padding:'3px 10px', background:`${loc.color}15`, border:`1px solid ${loc.color}30`,
-                  borderRadius:100, fontSize:'0.7rem', color:loc.color, fontWeight:600, display:'inline-block', margin:'0.5rem 0 1rem' }}>
-                  {loc.role}
-                </div>
-                <p style={{ color:'var(--text-muted)', fontSize:'0.82rem', lineHeight:1.6 }}>{loc.desc}</p>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '2rem' }}>
+            {institutionalMilestones.map((m) => (
+              <div
+                key={m.title}
+                style={{
+                  background: '#FFFFFF',
+                  padding: '2.2rem 2rem',
+                  borderRadius: '12px',
+                  boxShadow: '0 4px 20px rgba(0,0,0,0.05)',
+                  border: '1px solid #E2E8F0',
+                }}
+              >
+                <span style={{ fontSize: '0.78rem', color: '#0284C7', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.5px' }}>
+                  {m.badge}
+                </span>
+                <h3 style={{ fontSize: '1.3rem', fontWeight: 800, margin: '10px 0 12px', color: '#0F172A' }}>
+                  {m.title}
+                </h3>
+                <p style={{ color: '#64748B', lineHeight: 1.6, fontSize: '0.92rem', margin: 0 }}>
+                  {m.desc}
+                </p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* ──────── TIMELINE ──────── */}
-      <section className="section-padding grid-bg" style={{ background:'#000A1A' }}>
-        <div className="container">
-          <div style={{ textAlign: 'center', marginBottom: '4rem' }}>
-            <div className="accent-line" style={{ margin:'0 auto 1.5rem' }} />
-            <h2 className="section-title">The Mission Timeline</h2>
-          </div>
-
-          <div style={{ position:'relative' }}>
-            <div style={{ position:'absolute', top:28, left:0, right:0, height:2,
-              background:'linear-gradient(90deg,transparent,#D4AF37,#2E8B57,transparent)', opacity:0.3 }} />
-
-            <div style={{ display:'grid', gridTemplateColumns:`repeat(${timeline.length},1fr)`, gap:'1rem' }}>
-              {timeline.map((step, i) => (
-                <div key={i} style={{ textAlign:'center', paddingTop:'1rem' }}>
-                  <div style={{ display:'flex', justifyContent:'center', marginBottom:'1.5rem' }}>
-                    <div style={{
-                      width:56, height:56, borderRadius:'50%',
-                      background:`${step.color}20`, border:`2px solid ${step.color}`,
-                      display:'flex', alignItems:'center', justifyContent:'center', fontSize:'1.3rem',
-                      position:'relative', zIndex:1,
-                    }}>
-                      {step.icon}
-                    </div>
-                  </div>
-                  <div style={{ color:step.color, fontFamily:'Space Mono,monospace', fontSize:'0.8rem', fontWeight:700, marginBottom:'0.5rem' }}>
-                    {step.year}
-                  </div>
-                  <h4 style={{ fontSize:'0.95rem', marginBottom:'0.5rem', color:'var(--text-primary)' }}>{step.title}</h4>
-                  <p style={{ color:'var(--text-muted)', fontSize:'0.8rem', lineHeight:1.6 }}>{step.desc}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ──────── SYSTEM PHILOSOPHY ──────── */}
-      <section style={{ padding:'80px 0', background:'linear-gradient(135deg,#001133,#001A00)' }}>
-        <div className="container" style={{ textAlign:'center', maxWidth:700, margin:'0 auto' }}>
-          <div className="accent-line" style={{ margin:'0 auto 2rem' }} />
-          <p style={{ color:'var(--text-muted)', fontSize:'1.05rem', lineHeight:2, fontStyle:'italic', marginBottom:'2rem' }}>
-            &ldquo;We do not control the system.
-            <br />We design it.
-            <br />Those who govern must decide how truth is applied.&rdquo;
+      {/* ── 4. Commercial Engagement Call to Action ── */}
+      <section style={{ padding: '90px 1.5rem', textAlign: 'center', background: '#030816', borderTop: '1px solid rgba(255,255,255,0.08)' }}>
+        <div style={{ maxWidth: '700px', margin: '0 auto' }}>
+          <h2 style={{ fontSize: '2.2rem', fontWeight: 900, marginBottom: '1rem' }}>
+            Build the future of deep technology with us.
+          </h2>
+          <p style={{ color: '#94A3B8', fontSize: '1.05rem', marginBottom: '2rem', lineHeight: 1.6 }}>
+            For corporate governance, institutional investor relations, or government agency partnerships, contact our global headquarters.
           </p>
-          <Link href="/contact" className="btn-primary" style={{ fontSize:'1rem', padding:'16px 40px' }}>
-            🌿 Connect with Librae
-          </Link>
+          <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
+            <Link
+              href="/contact"
+              style={{
+                background: '#D4AF37',
+                color: '#020611',
+                padding: '14px 28px',
+                borderRadius: '8px',
+                fontWeight: 800,
+                fontSize: '0.95rem',
+                textDecoration: 'none',
+              }}
+            >
+              Contact Global Directorate
+            </Link>
+            <a
+              href="mailto:hr@librae.work"
+              style={{
+                background: 'rgba(255, 255, 255, 0.06)',
+                color: '#FFF',
+                border: '1px solid rgba(255, 255, 255, 0.2)',
+                padding: '14px 28px',
+                borderRadius: '8px',
+                fontWeight: 700,
+                fontSize: '0.95rem',
+                textDecoration: 'none',
+              }}
+            >
+              Administration (hr@librae.work)
+            </a>
+          </div>
         </div>
       </section>
-    </>
+    </div>
   );
 }

@@ -1,6 +1,6 @@
 'use client';
 import Link from 'next/link';
-import LiaSimulator from '@/components/Interactive/LiaSimulator';
+import UpgradedLiaActionDemo from '@/components/Interactive/UpgradedLiaActionDemo';
 
 export default function LIAPage() {
   return (
@@ -41,7 +41,7 @@ export default function LIAPage() {
             fontFamily: 'Outfit, sans-serif',
             maxWidth: '960px',
           }}>
-            EVEN AI NEEDS SOMEONE TO SAY NO.
+            Even AI needs someone to say no.
           </h1>
 
           <p style={{
@@ -61,7 +61,7 @@ export default function LIAPage() {
             maxWidth: '740px',
             marginBottom: '2.5rem',
           }}>
-            AI is no longer just answering questions. It can access company databases, operate software, wire funds, use API tools, and control physical machines. But what happens when an AI makes the wrong decision? LIA introduces an independent, deterministic security gate between an AI decision and the real-world action it attempts to perform.
+            AI systems can access bank balances, open chemical valves, and execute software code. LIA places an independent, non-bypassable security barrier between what an AI decides and what actually happens in the physical world.
           </p>
 
           <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginBottom: '3.5rem' }}>
@@ -79,10 +79,10 @@ export default function LIAPage() {
                 fontSize: '0.9rem',
               }}
             >
-              Test Live Simulator ↓
+              Test Live Interdiction ↓
             </a>
-            <a
-              href="mailto:theenesanvk@librae.work?subject=LIA%20Enterprise%20AI%20Security%20Briefing"
+            <Link
+              href="/contact"
               style={{
                 background: 'rgba(255, 255, 255, 0.05)',
                 color: '#F0F4FF',
@@ -95,13 +95,13 @@ export default function LIAPage() {
                 fontSize: '0.9rem',
               }}
             >
-              Protect Your AI Systems ✉
-            </a>
+              Protect Your Enterprise AI
+            </Link>
           </div>
 
           {/* Interactive LIA Demonstration Component */}
           <div id="interactive-demo">
-            <LiaSimulator />
+            <UpgradedLiaActionDemo />
           </div>
         </div>
       </section>

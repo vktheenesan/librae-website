@@ -1,6 +1,7 @@
 'use client';
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 
 export default function CahayaPage() {
   const [trialForm, setTrialForm] = useState({ name: '', email: '', entity: '' });
@@ -10,6 +11,7 @@ export default function CahayaPage() {
   const [detectedOS, setDetectedOS] = useState(null);
   const [activeStep, setActiveStep] = useState(null);
   const [checkoutLoading, setCheckoutLoading] = useState(null);
+  const [workspaceTab, setWorkspaceTab] = useState(0);
 
   // Auto-detect user's OS on mount
   useEffect(() => {
@@ -131,18 +133,28 @@ export default function CahayaPage() {
   return (
     <>
       {/* Hero */}
-      <section className="page-hero hero-bg grid-bg">
-        <div className="container" style={{ position: 'relative', zIndex: 1, paddingTop: '2rem' }}>
-          <div className="badge" style={{ marginBottom: '1.5rem' }}>🛰️ Desktop Spatial Intelligence Workspace</div>
-          <h1 className="section-title" style={{ maxWidth: 800 }}>
-            CAHAYA: <span className="gold-text">Sovereign</span> Spatial Intelligence
+      <section className="page-hero hero-bg grid-bg" style={{ textAlign: 'center', padding: '90px 1.5rem 70px' }}>
+        <div className="container" style={{ position: 'relative', zIndex: 1, maxWidth: '1000px', margin: '0 auto' }}>
+          <div className="badge" style={{ marginBottom: '1.5rem' }}>🛰️ CAHAYA · Desktop Spatial Intelligence</div>
+          <h1 style={{
+            fontSize: 'clamp(2.5rem, 5.5vw, 4.4rem)',
+            fontWeight: 900,
+            lineHeight: 1.1,
+            letterSpacing: '-1px',
+            margin: '0 auto 1.5rem',
+          }}>
+            Your land. Seen from space.
           </h1>
-          <p className="section-subtitle" style={{ maxWidth: 700 }}>
-            An AI-powered desktop workspace for spatial analysis, 3D simulation, and regulatory compliance.
-            Describe what you want in natural language — CAHAYA plans, executes, and delivers GIS-standard outputs.
-            Zero data egress. Air-gapped capable.
+          <p style={{
+            fontSize: 'clamp(1.1rem, 2vw, 1.35rem)',
+            color: '#94A3B8',
+            maxWidth: '740px',
+            margin: '0 auto 2.5rem',
+            lineHeight: 1.6,
+          }}>
+            CAHAYA gives organizations total clarity over their physical territory using satellite radars and 3D terrain simulation. Simply describe what you want in plain language, and the system delivers certified geographic intelligence with zero data leaving your machine.
           </p>
-          <div style={{ display: 'flex', gap: '1rem', marginTop: '2rem', flexWrap: 'wrap' }}>
+          <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
             <a href="#download" className="btn-primary" style={{ padding: '14px 28px' }}>
               ⬇ Download for {detectedOS || 'your OS'}
             </a>
@@ -153,82 +165,153 @@ export default function CahayaPage() {
         </div>
       </section>
 
-      {/* How CAHAYA Works — The 3-Panel Layout */}
+      {/* How CAHAYA Works — Authentic Desktop Workspace Showcase */}
       <section className="section-padding" style={{ background: '#000A1A' }}>
         <div className="container">
-          <div style={{ textAlign: 'center', marginBottom: '4rem' }}>
+          <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
             <div className="accent-line" style={{ margin: '0 auto 1.5rem' }} />
-            <h2 className="section-title">How CAHAYA Works</h2>
-            <p style={{ color: 'var(--text-muted)', fontSize: '1rem', maxWidth: 700, margin: '0 auto' }}>
-              A 3-panel desktop workspace where AI is your primary controller. Describe your task — the AI plans everything, you review, then execute.
+            <span style={{ fontSize: '0.74rem', color: '#10B981', fontFamily: 'Space Mono, monospace', letterSpacing: '1.5px', textTransform: 'uppercase', fontWeight: 700 }}>
+              AUTHENTIC DESKTOP OPERATING SYSTEM INTERFACE
+            </span>
+            <h2 className="section-title" style={{ marginTop: '8px' }}>The Sovereign Earth Workspace</h2>
+            <p style={{ color: 'var(--text-muted)', fontSize: '1.05rem', maxWidth: 740, margin: '0 auto' }}>
+              Explore the real air-gapped desktop interface where natural language commands drive local radar, LiDAR, and satellite GIS processing without data ever leaving your facility.
             </p>
-          </div>
 
-          {/* 3-Panel Preview */}
-          <div className="glass-card" style={{ padding: '2rem', background: 'rgba(0,10,30,0.5)', border: '1px solid rgba(212,175,55,0.15)' }}>
-            <div style={{ display: 'grid', gridTemplateColumns: '200px 1fr 280px', gap: '1rem', minHeight: '340px' }}>
-              {/* Left Sidebar */}
-              <div style={{ background: 'rgba(0,0,0,0.4)', borderRadius: '12px', padding: '1.25rem', border: '1px solid rgba(255,255,255,0.06)' }}>
-                <h4 style={{ color: '#ffb703', fontSize: '0.7rem', letterSpacing: '2px', marginBottom: '1rem', textTransform: 'uppercase' }}>Admin Panel</h4>
-                {['🌾 Agriculture', '⛏️ Mining', '🏙️ Urban', '🛡️ Defense', '🚢 Maritime'].map((d, i) => (
-                  <div key={i} style={{ padding: '6px 8px', borderRadius: '6px', marginBottom: '4px', fontSize: '0.75rem', color: i === 0 ? '#ffb703' : '#6b7280', background: i === 0 ? 'rgba(255,183,3,0.1)' : 'transparent', cursor: 'pointer' }}>{d}</div>
-                ))}
-                <hr style={{ border: '0', borderTop: '1px solid rgba(255,255,255,0.05)', margin: '10px 0' }} />
-                <div style={{ fontSize: '0.65rem', color: '#4b5563', display: 'flex', flexDirection: 'column', gap: '4px' }}>
-                  <span>🔌 API Connections</span>
-                  <span>📁 Document Library</span>
-                  <span>⚙️ AI Settings</span>
-                  <span>👥 User Management</span>
-                  <span>🐛 Report Bug</span>
-                </div>
-              </div>
-
-              {/* Center — Map/Simulation */}
-              <div style={{ background: 'rgba(0,20,40,0.6)', borderRadius: '12px', padding: '1.25rem', border: '1px solid rgba(46,139,87,0.2)', display: 'flex', flexDirection: 'column' }}>
-                <div style={{ display: 'flex', gap: '8px', marginBottom: '1rem' }}>
-                  {['Earth Intelligence', 'AI Work Engine', 'Simulation Lab'].map((tab, i) => (
-                    <span key={i} style={{ padding: '4px 10px', borderRadius: '6px', fontSize: '0.65rem', fontWeight: 600, color: i === 0 ? '#22c55e' : '#4b5563', background: i === 0 ? 'rgba(34,197,94,0.1)' : 'rgba(255,255,255,0.03)', border: `1px solid ${i === 0 ? 'rgba(34,197,94,0.2)' : 'rgba(255,255,255,0.05)'}` }}>{tab}</span>
-                  ))}
-                </div>
-                <div style={{ flex: 1, borderRadius: '8px', background: 'radial-gradient(circle at 50% 50%, #052a1a, #000B1A)', border: '1px solid rgba(255,255,255,0.05)', display: 'flex', alignItems: 'center', justifyContent: 'center', flexDirection: 'column', position: 'relative', overflow: 'hidden' }}>
-                  <div style={{ position: 'absolute', inset: 0, opacity: 0.15, background: 'linear-gradient(rgba(18, 140, 70, 0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(18, 140, 70, 0.1) 1px, transparent 1px)', backgroundSize: '20px 20px' }} />
-                  <span style={{ fontSize: '2.5rem', marginBottom: '8px', position: 'relative', zIndex: 1 }}>🗺️</span>
-                  <span style={{ fontSize: '0.85rem', color: '#A0B0CC', fontWeight: 'bold', position: 'relative', zIndex: 1 }}>MapLibre GL · Three.js WebGL</span>
-                  <span style={{ fontSize: '0.7rem', color: '#4b5563', marginTop: '4px', position: 'relative', zIndex: 1 }}>GEE · 30 Satellites · Real-time Physics</span>
-                </div>
-              </div>
-
-              {/* Right — AI Agent */}
-              <div style={{ background: 'rgba(0,0,0,0.4)', borderRadius: '12px', padding: '1.25rem', border: '1px solid rgba(255,183,3,0.15)', display: 'flex', flexDirection: 'column' }}>
-                <h4 style={{ color: '#ffb703', fontSize: '0.7rem', letterSpacing: '2px', marginBottom: '0.75rem', textTransform: 'uppercase' }}>AI Agent</h4>
-                <div style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: '8px', overflowY: 'auto' }}>
-                  <div style={{ background: 'rgba(255,255,255,0.03)', borderRadius: '8px', padding: '8px 10px', fontSize: '0.7rem', color: '#9ca3af', border: '1px solid rgba(255,255,255,0.05)' }}>
-                    <span style={{ color: '#6b7280', fontSize: '0.6rem' }}>YOU</span><br />
-                    &quot;Flood simulation for Klang Valley, 100-year return period&quot;
-                  </div>
-                  <div style={{ background: 'rgba(255,183,3,0.05)', borderRadius: '8px', padding: '8px 10px', fontSize: '0.7rem', color: '#d1d5db', border: '1px solid rgba(255,183,3,0.1)' }}>
-                    <span style={{ color: '#ffb703', fontSize: '0.6rem' }}>CAHAYA AI</span><br />
-                    📋 <strong>Execution Plan:</strong><br />
-                    • Location: 3.05°N, 101.45°E (14km²)<br />
-                    • Data: Sentinel-1 SAR + SRTM DEM<br />
-                    • Model: HEC-RAS 2D + Manning&apos;s n<br />
-                    • Output: GeoJSON, PDF Report, Video
-                  </div>
-                  <div style={{ background: 'rgba(34,197,94,0.05)', borderRadius: '8px', padding: '6px 10px', fontSize: '0.65rem', color: '#22c55e', border: '1px solid rgba(34,197,94,0.15)', textAlign: 'center' }}>
-                    ✓ Accept Plan  ✎ Edit  ▶ Execute
-                  </div>
-                </div>
-                <div style={{ marginTop: '8px', padding: '4px 8px', borderRadius: '6px', background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.06)', fontSize: '0.65rem', color: '#4b5563', display: 'flex', alignItems: 'center', gap: '4px' }}>
-                  <span style={{ width: '6px', height: '6px', borderRadius: '50%', background: '#22c55e' }} />
-                  Web: ON · Librae GeoInt AI 3.7 · Librae Report Engine 3.1
-                </div>
-              </div>
+            {/* Interactive Workspace Tab Selector */}
+            <div style={{ display: 'inline-flex', background: 'rgba(255,255,255,0.04)', padding: '6px', borderRadius: '12px', border: '1px solid rgba(255,255,255,0.08)', gap: '8px', marginTop: '2rem', flexWrap: 'wrap', justifyContent: 'center' }}>
+              {[
+                { title: '1. 3D Earth Workspace', sub: 'Interactive Multi-Layer Map' },
+                { title: '2. Natural Language AI Agent', sub: 'Autonomous Execution Planner' },
+                { title: '3. Sovereign Admin Panel', sub: 'Enterprise Domain Governance' },
+              ].map((tab, idx) => (
+                <button
+                  key={idx}
+                  onClick={() => setWorkspaceTab(idx)}
+                  style={{
+                    padding: '10px 18px',
+                    borderRadius: '8px',
+                    border: 'none',
+                    background: workspaceTab === idx ? 'linear-gradient(135deg, rgba(212,175,55,0.25), rgba(16,185,129,0.25))' : 'transparent',
+                    borderBottom: workspaceTab === idx ? '2px solid #D4AF37' : '2px solid transparent',
+                    color: workspaceTab === idx ? '#F0D060' : '#94A3B8',
+                    cursor: 'pointer',
+                    textAlign: 'left',
+                    fontFamily: 'inherit',
+                    transition: 'all 0.2s',
+                  }}
+                >
+                  <div style={{ fontWeight: 700, fontSize: '0.86rem' }}>{tab.title}</div>
+                  <div style={{ fontSize: '0.7rem', color: workspaceTab === idx ? '#34D399' : '#64748B' }}>{tab.sub}</div>
+                </button>
+              ))}
             </div>
           </div>
 
-          <p style={{ color: '#607090', fontSize: '0.75rem', textAlign: 'center', marginTop: '1rem', fontFamily: 'JetBrains Mono, monospace' }}>
-            Interactive preview — actual CAHAYA workspace renders locally on your machine at 30fps via WebGL
-          </p>
+          {/* Genuine Desktop Window Frame */}
+          <div style={{
+            maxWidth: '1160px',
+            margin: '0 auto',
+            background: '#020617',
+            borderRadius: '16px',
+            border: '1px solid rgba(212, 175, 55, 0.3)',
+            boxShadow: '0 25px 60px rgba(0, 0, 0, 0.8), 0 0 30px rgba(212, 175, 55, 0.15)',
+            overflow: 'hidden',
+          }}>
+            {/* macOS Style Window Bar */}
+            <div style={{
+              background: '#0B132B',
+              padding: '12px 18px',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between',
+              borderBottom: '1px solid rgba(255,255,255,0.08)',
+            }}>
+              <div style={{ display: 'flex', gap: '8px', alignItems: 'center' }}>
+                <span style={{ width: '12px', height: '12px', borderRadius: '50%', background: '#EF4444' }} />
+                <span style={{ width: '12px', height: '12px', borderRadius: '50%', background: '#F59E0B' }} />
+                <span style={{ width: '12px', height: '12px', borderRadius: '50%', background: '#10B981' }} />
+                <span style={{ marginLeft: '12px', color: '#94A3B8', fontSize: '0.75rem', fontFamily: 'Space Mono, monospace' }}>
+                  CAHAYA Sovereign Workstation v6.2.0 · Localhost Air-Gapped Mode
+                </span>
+              </div>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+                <span style={{ width: '8px', height: '8px', borderRadius: '50%', background: '#10B981', boxShadow: '0 0 8px #10B981' }} />
+                <span style={{ color: '#10B981', fontSize: '0.72rem', fontFamily: 'Space Mono, monospace', fontWeight: 700 }}>
+                  AIR-GAP VERIFIED · ZERO EGRESS
+                </span>
+              </div>
+            </div>
+
+            {/* Display Active Workspace View */}
+            <div style={{ position: 'relative', width: '100%', minHeight: '620px', background: '#000814' }}>
+              {workspaceTab === 0 && (
+                <div>
+                  <div style={{ position: 'relative', width: '100%', height: '580px' }}>
+                    <Image
+                      src="/media/cahaya-front-workspace.png"
+                      alt="CAHAYA Sovereign 3D Earth Workspace"
+                      fill
+                      style={{ objectFit: 'contain' }}
+                      priority
+                    />
+                  </div>
+                  <div style={{ padding: '14px 20px', background: '#030A1C', borderTop: '1px solid rgba(255,255,255,0.06)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '10px' }}>
+                    <span style={{ color: '#E2E8F0', fontSize: '0.84rem' }}>
+                      <strong>Active View:</strong> MapLibre 3D Terrain + Sentinel-1 SAR Cloud Penetration + Real-Time Hydrology
+                    </span>
+                    <span style={{ color: '#38BDF8', fontSize: '0.76rem', fontFamily: 'Space Mono, monospace' }}>
+                      Local GPU: Metal/Vulkan · 60 FPS · Zero Telemetry
+                    </span>
+                  </div>
+                </div>
+              )}
+
+              {workspaceTab === 1 && (
+                <div>
+                  <div style={{ position: 'relative', width: '100%', height: '580px' }}>
+                    <Image
+                      src="/media/cahaya-chat-interface.png"
+                      alt="CAHAYA Natural Language GIS AI Chat Interface"
+                      fill
+                      style={{ objectFit: 'contain' }}
+                      priority
+                    />
+                  </div>
+                  <div style={{ padding: '14px 20px', background: '#030A1C', borderTop: '1px solid rgba(255,255,255,0.06)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '10px' }}>
+                    <span style={{ color: '#E2E8F0', fontSize: '0.84rem' }}>
+                      <strong>Active View:</strong> Natural Language Autonomous GIS Agent generating multi-step execution plans
+                    </span>
+                    <span style={{ color: '#F0D060', fontSize: '0.76rem', fontFamily: 'Space Mono, monospace' }}>
+                      Planner: Plan → Human Review → Local Execution
+                    </span>
+                  </div>
+                </div>
+              )}
+
+              {workspaceTab === 2 && (
+                <div>
+                  <div style={{ position: 'relative', width: '100%', height: '580px' }}>
+                    <Image
+                      src="/media/cahaya-admin-workspace.png"
+                      alt="CAHAYA Sovereign Multi-Domain Admin Workspace"
+                      fill
+                      style={{ objectFit: 'contain' }}
+                      priority
+                    />
+                  </div>
+                  <div style={{ padding: '14px 20px', background: '#030A1C', borderTop: '1px solid rgba(255,255,255,0.06)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '10px' }}>
+                    <span style={{ color: '#E2E8F0', fontSize: '0.84rem' }}>
+                      <strong>Active View:</strong> Enterprise Administration, Multi-Domain Module Toggles, and Sovereign Security Keys
+                    </span>
+                    <span style={{ color: '#10B981', fontSize: '0.76rem', fontFamily: 'Space Mono, monospace' }}>
+                      Standards: ISO 27001 &amp; ISO 42001 Audited
+                    </span>
+                  </div>
+                </div>
+              )}
+            </div>
+          </div>
         </div>
       </section>
 

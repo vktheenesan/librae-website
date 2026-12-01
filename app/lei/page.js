@@ -1,20 +1,15 @@
 import Image from 'next/image';
 import Link from 'next/link';
+import UpgradedLeiMachineDemo from '@/components/Interactive/UpgradedLeiMachineDemo';
 
 export const metadata = {
-  title: 'LEI — 1.58-Bit Ternary Edge AI, Drone & Robotics Intelligence (400MB+ Footprint) | Librae AI Labs',
-  description: 'Librae Edge Intelligence (LEI) uses 1.58-bit ternary SIMD kernels {-1, 0, +1} running full sovereign AI in only ~400MB+ RAM footprint. Fuses LiDAR, SAR radar, and RGB camera sensors in 0.0564 seconds for commercial drones, robotics, and edge hardware with zero cloud egress.',
+  title: 'LEI — 1.58-Bit Ternary Edge AI, Drone & Robotics Intelligence | Librae AI Labs',
+  description: 'More intelligence. Less power. LEI brings instant spatial reasoning to robots and drones using a fraction of normal battery power.',
   keywords: [
     'LEI', 'Librae Edge Intelligence', 'Ternary AI', '1.58-bit BitNet', '400MB Edge AI',
     'Drone AI', 'Robotics Edge AI', 'embedded sensor fusion', 'LiDAR SAR fusion',
     'SIMD edge kernel', 'CAAM CAD 6011', 'autonomous UAV swarm', 'edge computing Malaysia'
   ],
-  openGraph: {
-    title: 'LEI — 1.58-Bit Ternary Edge AI & Robotics (400MB+ Footprint) | Librae AI Labs',
-    description: '0.0564s multi-sensor fusion and 1.58-bit ternary SIMD execution running in just 400MB+ RAM on embedded drones and robotics.',
-    url: 'https://librae.work/lei',
-    images: [{ url: 'https://librae.work/og-image.png', width: 1200, height: 630, alt: 'LEI Embedded Drone and Edge Robotics Intelligence' }]
-  }
 };
 
 const sensorMatrix = [
@@ -28,42 +23,39 @@ export default function LEIPage() {
   return (
     <>
       {/* ──────── 1. HERO SECTION ──────── */}
-      <section className="page-hero hero-bg grid-bg" style={{ paddingTop: '100px', paddingBottom: '70px', position: 'relative' }}>
+      <section className="page-hero hero-bg grid-bg" style={{ paddingTop: '100px', paddingBottom: '70px', position: 'relative', textAlign: 'center' }}>
         <div className="glow-orb glow-orb-emerald" style={{ width: '500px', height: '500px', top: '-100px', left: '-100px', zIndex: 0 }} />
         <div className="glow-orb glow-orb-gold" style={{ width: '400px', height: '400px', bottom: '0', right: '-100px', zIndex: 0 }} />
 
-        <div className="container" style={{ position: 'relative', zIndex: 1 }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '1.5rem', flexWrap: 'wrap' }}>
-            <div style={{
-              display: 'inline-flex', alignItems: 'center', gap: '8px',
-              padding: '6px 14px', background: 'rgba(16,185,129,0.1)',
-              border: '1px solid rgba(16,185,129,0.3)', borderRadius: '100px',
-              color: '#34d399', fontSize: '0.74rem', fontFamily: 'Space Mono, monospace', fontWeight: 700,
-            }}>
-              🛸 LIBRAE EDGE INTELLIGENCE (LEI) · TERNARY EDGE AI & ROBOTICS
-            </div>
-            <span style={{
-              padding: '4px 10px', background: 'rgba(212,175,55,0.1)',
-              border: '1px solid rgba(212,175,55,0.3)', borderRadius: '100px',
-              color: '#D4AF37', fontSize: '0.7rem', fontFamily: 'Space Mono, monospace', fontWeight: 700
-            }}>
-              CAAM CAD 6011 · 400MB+ RAM · TERNARY 1.58-BIT
-            </span>
+        <div className="container" style={{ position: 'relative', zIndex: 1, maxWidth: '1000px', margin: '0 auto' }}>
+          <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', padding: '6px 14px', background: 'rgba(16,185,129,0.1)', border: '1px solid rgba(16,185,129,0.3)', borderRadius: '100px', color: '#34d399', fontSize: '0.8rem', fontWeight: 700, marginBottom: '1.5rem', textTransform: 'uppercase' }}>
+            🛸 LEI · Edge Robotics &amp; Silicon Intelligence
           </div>
 
-          <h1 className="section-title" style={{ maxWidth: 880, fontSize: 'clamp(2.2rem, 4vw, 3.4rem)', lineHeight: 1.15, marginBottom: '1.5rem' }}>
-            Ternary 1.58-Bit Edge AI for{' '}
-            <span style={{
-              background: 'linear-gradient(135deg, #10b981 0%, #34d399 50%, #D4AF37 100%)',
-              WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent',
-            }}>
-              Drones, Robotics & Silicon.
-            </span>
+          <h1 style={{
+            fontSize: 'clamp(2.5rem, 5.5vw, 4.4rem)',
+            fontWeight: 900,
+            lineHeight: 1.1,
+            letterSpacing: '-1px',
+            margin: '0 auto 1.5rem',
+          }}>
+            More intelligence. Less power.
           </h1>
 
-          <p className="section-subtitle" style={{ maxWidth: 820, fontSize: '1.05rem', lineHeight: 1.85, marginBottom: '2.5rem' }}>
-            Standard AI architectures demand power-hungry 16-bit binary floating point GPUs that burn battery and overheat embedded hardware. <strong>LEI (Librae Edge Intelligence)</strong> replaces binary float multiplication with a specialized <strong>1.58-bit ternary SIMD kernel {-1, 0, +1}</strong>. The entire sovereign intelligence engine runs in <strong>only ~400MB+ of RAM</strong>, executing 0.0564s multi-sensor fusion on low-power ARM64 and drone microcontrollers with <strong>100% offline air-gapped autonomy</strong>.
+          <p style={{
+            fontSize: 'clamp(1.1rem, 2vw, 1.35rem)',
+            color: '#94A3B8',
+            maxWidth: '740px',
+            margin: '0 auto 2.5rem',
+            lineHeight: 1.6,
+          }}>
+            LEI allows drones and autonomous machines to perceive and react to their physical surroundings in milliseconds without connecting to the cloud. By replacing heavy computing calculations with ultra-fast ternary logic, it runs on minimal battery power without overheating.
           </p>
+
+          {/* Interactive Simulation Hero */}
+          <div style={{ margin: '2rem 0 3rem' }}>
+            <UpgradedLeiMachineDemo />
+          </div>
 
           {/* Action CTAs */}
           <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginBottom: '3.5rem' }}>

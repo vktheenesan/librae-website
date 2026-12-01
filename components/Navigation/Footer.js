@@ -1,140 +1,205 @@
-'use client';
 import Link from 'next/link';
 import Image from 'next/image';
 
 export default function Footer() {
   return (
     <footer style={{
-      background: 'linear-gradient(180deg, #000A1A 0%, #000510 100%)',
-      borderTop: '1px solid rgba(212,175,55,0.15)',
-      padding: '75px 0 0',
+      background: 'linear-gradient(180deg, #000814 0%, #000308 100%)',
+      borderTop: '1px solid rgba(212, 175, 55, 0.2)',
+      paddingTop: '70px',
+      color: '#94A3B8',
+      fontSize: '0.88rem',
       position: 'relative',
-      overflow: 'hidden',
     }}>
-      {/* Ambient background glow */}
+      {/* Top ambient accent glow */}
       <div style={{
         position: 'absolute',
-        bottom: '-100px',
-        left: '50%',
-        transform: 'translateX(-50%)',
-        width: '700px',
-        height: '350px',
-        background: 'radial-gradient(ellipse, rgba(212,175,55,0.05) 0%, transparent 70%)',
+        top: 0,
+        left: '20%',
+        right: '20%',
+        height: '1px',
+        background: 'radial-gradient(ellipse at center, rgba(212,175,55,0.6) 0%, transparent 80%)',
         pointerEvents: 'none',
       }} />
 
-      <div className="container" style={{ position: 'relative', zIndex: 1 }}>
-        {/* Top grid */}
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '2.5rem', marginBottom: '3.5rem' }}>
-          
-          {/* Brand & Dual Legal Entities */}
-          <div>
-            <Link href="/" style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '1.25rem', textDecoration: 'none' }}>
+      <div style={{ maxWidth: '1360px', margin: '0 auto', padding: '0 1.5rem' }}>
+        <div style={{
+          display: 'grid',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
+          gap: '2.5rem',
+          paddingBottom: '3rem',
+        }}>
+
+          {/* Col 1: Identity & Credentials */}
+          <div style={{ gridColumn: 'span 1' }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '1.25rem' }}>
               <div style={{
-                width: 44,
-                height: 44,
-                borderRadius: 10,
+                width: '40px',
+                height: '40px',
+                borderRadius: '8px',
                 overflow: 'hidden',
-                border: '1px solid rgba(212,175,55,0.4)',
-                background: 'radial-gradient(circle, #001f4d 0%, #000A1A 100%)',
+                border: '1px solid rgba(212, 175, 55, 0.4)',
+                background: '#000A1A',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                flexShrink: 0,
-                boxShadow: '0 0 15px rgba(212, 175, 55, 0.2)',
               }}>
-                <Image src="/librae-logo-nav.png" alt="LIBRAE AI LABS" width={44} height={44} style={{ objectFit: 'contain', width: '90%', height: '90%' }} />
+                <Image
+                  src="/librae-logo-nav.png"
+                  alt="Librae Logo"
+                  width={36}
+                  height={36}
+                  style={{ objectFit: 'contain' }}
+                />
               </div>
-              <div style={{ display: 'flex', flexDirection: 'column', lineHeight: 1.1 }}>
+              <div>
                 <span style={{
-                  fontFamily: 'Outfit, sans-serif', fontWeight: 800, fontSize: '1.1rem',
-                  background: 'linear-gradient(135deg,#D4AF37,#F0D060)',
-                  WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent',
-                }}>LIBRAE AI LABS</span>
-                <span style={{ fontSize: '0.62rem', color: '#10b981', fontFamily: 'Space Mono, monospace', letterSpacing: '1.2px', textTransform: 'uppercase', fontWeight: 700 }}>
-                  Advanced Technology Portfolio
+                  fontFamily: 'Outfit, sans-serif',
+                  fontWeight: 800,
+                  fontSize: '1.15rem',
+                  color: '#F0D060',
+                  letterSpacing: '0.5px',
+                  display: 'block',
+                }}>
+                  LIBRAE AI LABS
+                </span>
+                <span style={{ fontSize: '0.68rem', color: '#10B981', fontFamily: 'Space Mono, monospace' }}>
+                  Sdn Bhd (MY) &amp; Pvt Ltd (IN)
                 </span>
               </div>
-            </Link>
+            </div>
 
-            <p style={{ color: '#8090b0', fontSize: '0.85rem', lineHeight: 1.7, marginBottom: '1.25rem' }}>
-              Advanced technology. Simple words. Powerful visuals. Building sovereign computational systems, machine intelligence, and planet-scale discovery.
+            <p style={{ color: '#94A3B8', lineHeight: 1.7, marginBottom: '1.25rem', fontSize: '0.85rem' }}>
+              Sovereign computational silicon, deterministic AI security, and planetary observation for mission-critical civilian, enterprise, and sovereign applications.
             </p>
 
-            {/* Entity Stamps */}
             <div style={{
-              display: 'flex', flexDirection: 'column', gap: '8px',
-              padding: '12px 14px', background: 'rgba(212,175,55,0.06)',
-              border: '1px solid rgba(212,175,55,0.2)', borderRadius: '8px',
-              fontFamily: 'Space Mono, monospace', fontSize: '0.68rem', color: '#CBD5E1',
-              marginBottom: '1rem',
+              display: 'inline-flex',
+              flexDirection: 'column',
+              gap: '6px',
+              padding: '10px 14px',
+              background: 'rgba(212, 175, 55, 0.06)',
+              border: '1px solid rgba(212, 175, 55, 0.2)',
+              borderRadius: '8px',
+              marginBottom: '1.25rem',
             }}>
-              <div>
-                <span style={{ color: '#D4AF37', fontWeight: 700, display: 'block' }}>LIBRAE AI LABS SDN. BHD. (Malaysia)</span>
-                <span style={{ color: '#94A3B8' }}>Co. Reg. No. 202601025362 (1687459-T)</span>
-              </div>
-              <div style={{ borderTop: '1px solid rgba(255,255,255,0.08)', paddingTop: '6px' }}>
-                <span style={{ color: '#10B981', fontWeight: 700, display: 'block' }}>LIBRAE AI LABS PRIVATE LIMITED (India)</span>
-                <span style={{ color: '#94A3B8' }}>DPIIT Certified Enterprise · Ministry of Commerce</span>
-              </div>
+              <span style={{ fontSize: '0.74rem', color: '#D4AF37', fontWeight: 700 }}>
+                CRADLE &amp; NCER Backed · DPIIT Certified
+              </span>
+              <span style={{ fontSize: '0.7rem', color: '#64748B', fontFamily: 'Space Mono, monospace' }}>
+                Reg: DIPP196884 (Govt. of India)
+              </span>
+            </div>
+
+            {/* Official Social Links */}
+            <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
+              <a
+                href="https://www.linkedin.com/company/librae-adamai/"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '6px',
+                  color: '#38BDF8',
+                  fontSize: '0.78rem',
+                  textDecoration: 'none',
+                  background: 'rgba(56, 189, 248, 0.08)',
+                  padding: '5px 10px',
+                  borderRadius: '6px',
+                  border: '1px solid rgba(56, 189, 248, 0.25)',
+                }}
+              >
+                LinkedIn: Librae AI Labs ↗
+              </a>
+              <a
+                href="https://www.linkedin.com/in/theenesan-kunjaayappan-6bb064270/"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '6px',
+                  color: '#F0D060',
+                  fontSize: '0.78rem',
+                  textDecoration: 'none',
+                  background: 'rgba(240, 208, 96, 0.08)',
+                  padding: '5px 10px',
+                  borderRadius: '6px',
+                  border: '1px solid rgba(240, 208, 96, 0.25)',
+                }}
+              >
+                Founder Profile ↗
+              </a>
             </div>
           </div>
 
-          {/* Technology Portfolio */}
+          {/* Col 2: Core Technologies */}
           <div>
-            <h5 style={{ color: '#D4AF37', marginBottom: '1rem', fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '1.5px', fontFamily: 'Space Mono, monospace' }}>Technologies</h5>
-            {[
-              { href: '/lia', label: 'LIA (AI Action Security)' },
-              { href: '/lei', label: 'LEI (Edge Spatial Reasoning)' },
-              { href: '/synapse', label: 'Librae Synapse (Drone Swarms)' },
-              { href: '/computer', label: 'Librae Computer (In-Memory)' },
-              { href: '/tara', label: 'TARA (Financial Infrastructure)' },
-              { href: '/cahaya', label: 'CAHAYA (Satellite Intelligence)' },
-              { href: '/energy', label: 'Librae Energy (Earth-Abundant)' },
-              { href: '/lato', label: 'LATO (Threat Observatory)' },
-            ].map(l => (
-              <Link key={l.href} href={l.href} style={{
-                display: 'block', color: '#8090b0', textDecoration: 'none',
-                fontSize: '0.82rem', marginBottom: '0.55rem', transition: 'color 0.2s',
-              }}
-                onMouseEnter={e => e.target.style.color = '#D4AF37'}
-                onMouseLeave={e => e.target.style.color = '#8090b0'}>
-                {l.label}
-              </Link>
-            ))}
+            <h4 style={{
+              color: '#F0D060',
+              fontFamily: 'Space Mono, monospace',
+              fontSize: '0.75rem',
+              letterSpacing: '1.2px',
+              textTransform: 'uppercase',
+              marginBottom: '1.25rem',
+            }}>
+              Core Technologies
+            </h4>
+            <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '8px' }}>
+              <li><Link href="/lia" style={{ color: '#94A3B8', textDecoration: 'none', transition: 'color 0.2s' }}>LIA (AI Interdiction)</Link></li>
+              <li><Link href="/lei" style={{ color: '#94A3B8', textDecoration: 'none', transition: 'color 0.2s' }}>LEI (Edge Spatial Reasoning)</Link></li>
+              <li><Link href="/synapse" style={{ color: '#94A3B8', textDecoration: 'none', transition: 'color 0.2s' }}>Librae Synapse (Drone Swarms)</Link></li>
+              <li><Link href="/computer" style={{ color: '#94A3B8', textDecoration: 'none', transition: 'color 0.2s' }}>Librae Sovereign Computer</Link></li>
+              <li><Link href="/tara" style={{ color: '#94A3B8', textDecoration: 'none', transition: 'color 0.2s' }}>TARA (Cryptographic Rails)</Link></li>
+              <li><Link href="/cahaya" style={{ color: '#94A3B8', textDecoration: 'none', transition: 'color 0.2s' }}>CAHAYA (Sovereign Earth Obs)</Link></li>
+              <li><Link href="/energy" style={{ color: '#94A3B8', textDecoration: 'none', transition: 'color 0.2s' }}>Librae Energy (Solid-State)</Link></li>
+              <li><Link href="/lato" style={{ color: '#94A3B8', textDecoration: 'none', transition: 'color 0.2s' }}>LATO (Threat Intelligence)</Link></li>
+            </ul>
           </div>
 
-          {/* Live Production Platforms */}
+          {/* Col 3: Research & Platforms */}
           <div>
-            <h5 style={{ color: '#10B981', marginBottom: '1rem', fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '1.5px', fontFamily: 'Space Mono, monospace' }}>Live Platforms</h5>
-            {[
-              { href: 'https://lato.librae.work', label: 'LATO Threat Portal ↗' },
-              { href: 'https://lenuda.librae.work', label: 'LENUDA Land Intelligence ↗' },
-              { href: 'https://drganoderma.librae.work', label: 'Dr. Ganoderma Crop Defense ↗' },
-              { href: '/india', label: 'Librae India Hub (KATHIR) 🇮🇳' },
-              { href: 'https://sreebalajisampath.librae.work', label: 'MD Sree Balaji Sampath ↗' },
-            ].map(l => (
-              <a key={l.label} href={l.href} target={l.href.startsWith('http') ? '_blank' : '_self'} rel="noopener noreferrer" style={{
-                display: 'block', color: '#A0B0CC', textDecoration: 'none',
-                fontSize: '0.82rem', marginBottom: '0.55rem', transition: 'color 0.2s',
-              }}
-                onMouseEnter={e => e.target.style.color = '#10B981'}
-                onMouseLeave={e => e.target.style.color = '#A0B0CC'}>
-                {l.label}
-              </a>
-            ))}
+            <h4 style={{
+              color: '#10B981',
+              fontFamily: 'Space Mono, monospace',
+              fontSize: '0.75rem',
+              letterSpacing: '1.2px',
+              textTransform: 'uppercase',
+              marginBottom: '1.25rem',
+            }}>
+              Research &amp; Platforms
+            </h4>
+            <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '8px' }}>
+              <li><Link href="/research" style={{ color: '#94A3B8', textDecoration: 'none' }}>Scientific Discovery Hub</Link></li>
+              <li><Link href="/research/agricultural" style={{ color: '#94A3B8', textDecoration: 'none' }}>Agricultural Research (Paddy)</Link></li>
+              <li><Link href="/research/formulations" style={{ color: '#94A3B8', textDecoration: 'none' }}>AYUSH &amp; Formulations (AVP)</Link></li>
+              <li><Link href="/research/transfer" style={{ color: '#94A3B8', textDecoration: 'none' }}>Technology Transfer &amp; Licensing</Link></li>
+              <li><Link href="/kathir" style={{ color: '#34D399', textDecoration: 'none', fontWeight: 600 }}>KATHIR (Indian Agronomy) 🇮🇳</Link></li>
+              <li><Link href="/lenuda" style={{ color: '#94A3B8', textDecoration: 'none' }}>LENUDA (Land Ledger &amp; EUDR)</Link></li>
+              <li><Link href="/ganoderma" style={{ color: '#94A3B8', textDecoration: 'none' }}>Dr. Ganoderma (Plantation Defense)</Link></li>
+            </ul>
           </div>
 
-          {/* Direct Leadership & Contact */}
+          {/* Col 4: Commercial & Executive Contacts */}
           <div>
-            <h5 style={{ color: '#D4AF37', marginBottom: '1rem', fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '1.5px', fontFamily: 'Space Mono, monospace' }}>Global Inquiries</h5>
-            
+            <h4 style={{
+              color: '#F0D060',
+              fontFamily: 'Space Mono, monospace',
+              fontSize: '0.75rem',
+              letterSpacing: '1.2px',
+              textTransform: 'uppercase',
+              marginBottom: '1.25rem',
+            }}>
+              Executive Contact
+            </h4>
+
             <div style={{ marginBottom: '1rem' }}>
               <p style={{ color: '#CBD5E1', fontSize: '0.85rem', fontWeight: 600, marginBottom: '2px' }}>
                 Theenesan VK Kunjaayappan
               </p>
               <p style={{ color: '#64748B', fontSize: '0.74rem', marginBottom: '4px', fontFamily: 'Space Mono, monospace' }}>
-                Global Commercial &amp; Architecture
+                Founder &amp; Principal Systems Architect
               </p>
               <a href="mailto:theenesanvk@librae.work" style={{ color: '#38BDF8', fontSize: '0.82rem', textDecoration: 'none', fontFamily: 'Space Mono, monospace' }}>
                 theenesanvk@librae.work
