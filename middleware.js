@@ -1,5 +1,5 @@
-// middleware.js — Next.js middleware for CORS + admin auth
-// Allows CAHAYA desktop client (localhost:8000) to reach website API endpoints
+// middleware.js — Next.js middleware for CORS + subdomain routing
+// Supports CAHAYA desktop client CORS + india.librae.work routing
 
 import { NextResponse } from 'next/server';
 
@@ -18,16 +18,22 @@ function isAllowedOrigin(origin) {
 export function middleware(request) {
   const { pathname } = request.nextUrl;
   const origin = request.headers.get('origin') || '';
+  const host = request.headers.get('host') || '';
 
-  // ── CORS for /api/* routes ──
+  // ── 1. Subdomain routing for india.librae.work ──
+  if (host.startsWith('india.') && !pathname.startsWith('/api') && !pathname.startsWith('/_next')) {
+    if (pathname === '/') {
+      return NextResponse.rewrite(new URL('/india', request.url));
+    }
+  }
+
+  // ── 2. CORS for /api/* routes ──
   if (pathname.startsWith('/api/')) {
-    // Handle preflight OPTIONS
     if (request.method === 'OPTIONS') {
       const res = new NextResponse(null, { status: 204 });
       if (isAllowedOrigin(origin)) {
         res.headers.set('Access-Control-Allow-Origin', origin);
       } else {
-        // Allow same-origin and website requests
         res.headers.set('Access-Control-Allow-Origin', '*');
       }
       res.headers.set('Access-Control-Allow-Methods', 'GET, POST, PATCH, DELETE, OPTIONS');
@@ -36,7 +42,6 @@ export function middleware(request) {
       return res;
     }
 
-    // Add CORS headers to all API responses
     const res = NextResponse.next();
     if (isAllowedOrigin(origin)) {
       res.headers.set('Access-Control-Allow-Origin', origin);
@@ -52,5 +57,8 @@ export function middleware(request) {
 }
 
 export const config = {
-  matcher: ['/api/:path*'],
+  matcher: [
+    '/api/:path*',
+    '/((?!_next/static|_next/image|favicon.ico|.*\\.(?:svg|png|jpg|jpeg|gif|webp|mp4|webm)$).*)',
+  ],
 };

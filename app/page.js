@@ -1,440 +1,1012 @@
 'use client';
-import dynamic from 'next/dynamic';
 import Link from 'next/link';
-import { useEffect, useRef, useState } from 'react';
-import ProblemSolver from '@/components/ProblemSolver/ProblemSolver';
-import BenchmarkProof from '@/components/BenchmarkProof/BenchmarkProof';
-import ProductEcosystem from '@/components/ProductEcosystem/ProductEcosystem';
-import RDHorizons from '@/components/RDHorizons/RDHorizons';
-import WhitepaperHub from '@/components/WhitepaperHub/WhitepaperHub';
-
-const Globe = dynamic(() => import('@/components/Globe/Globe'), { 
-  ssr: false, 
-  loading: () => <div style={{ width:'100%', height:'100%', background:'radial-gradient(circle at 60% 40%, #001A33, #000A1A)' }} /> 
-});
-
-function AnimatedCounter({ target, suffix, duration = 2000 }) {
-  const [count, setCount] = useState(0);
-  const ref = useRef(null);
-  useEffect(() => {
-    const observer = new IntersectionObserver(entries => {
-      if (entries[0].isIntersecting) {
-        let start = 0;
-        const step = target / (duration / 16);
-        const timer = setInterval(() => {
-          start += step;
-          if (start >= target) { 
-            setCount(target); 
-            clearInterval(timer); 
-          } else {
-            setCount(Math.floor(start));
-          }
-        }, 16);
-        observer.disconnect();
-      }
-    }, { threshold: 0.5 });
-    if (ref.current) observer.observe(ref.current);
-    return () => observer.disconnect();
-  }, [target, duration]);
-  return <span ref={ref}>{count.toLocaleString()}{suffix}</span>;
-}
+import EarthHorizonCanvas from '@/components/Cinematic/EarthHorizonCanvas';
+import LiaSimulator from '@/components/Interactive/LiaSimulator';
+import LeiSpatialVisualizer from '@/components/Interactive/LeiSpatialVisualizer';
+import SynapseVisualizer from '@/components/Interactive/SynapseVisualizer';
+import LibraeComputerVisualizer from '@/components/Interactive/LibraeComputerVisualizer';
+import EnergyStorageVisualizer from '@/components/Interactive/EnergyStorageVisualizer';
+import GanodermaScanner from '@/components/Interactive/GanodermaScanner';
+import MerkleVisualizer from '@/components/Blockchain/MerkleVisualizer';
 
 export default function HomePage() {
   return (
-    <>
-      {/* ──────── 1. ABOVE THE FOLD: QUIET AUTHORITY HERO ──────── */}
-      <section className="hero-bg" style={{
+    <div style={{ background: '#000A1A', color: '#F0F4FF', minHeight: '100vh', overflowX: 'hidden' }}>
+
+      {/* ──────── 1. CINEMATIC HERO: ORBITAL DAWN ──────── */}
+      <section style={{
+        position: 'relative',
         minHeight: '100vh',
         display: 'flex',
         alignItems: 'center',
-        position: 'relative',
-        overflow: 'hidden',
-        paddingTop: '90px',
-        paddingBottom: '60px',
-      }}>
-        {/* Animated terrain grid background */}
-        <div className="grid-bg terrain-grid" style={{ position: 'absolute', inset: 0, pointerEvents: 'none' }} />
-
-        {/* Ambient glow orbs */}
-        <div className="glow-orb glow-orb-gold" style={{ width: '650px', height: '650px', top: '-120px', left: '-150px', zIndex: 0 }} />
-        <div className="glow-orb glow-orb-emerald" style={{ width: '450px', height: '450px', bottom: '50px', right: '-80px', zIndex: 0 }} />
-        <div className="glow-orb glow-orb-blue" style={{ width: '350px', height: '350px', top: '25%', right: '25%', zIndex: 0 }} />
-
-        <div className="container" style={{
-          display: 'grid',
-          gridTemplateColumns: '1.2fr 1fr',
-          gap: '3.5rem',
-          alignItems: 'center',
-          position: 'relative',
-          zIndex: 1,
-        }} id="hero-container">
-          
-          <div>
-            {/* National Sovereign Authority Badge */}
-            <div style={{
-              display: 'inline-flex',
-              alignItems: 'center',
-              gap: '10px',
-              padding: '6px 16px',
-              background: 'rgba(212, 175, 55, 0.08)',
-              border: '1px solid rgba(212, 175, 55, 0.3)',
-              borderRadius: '100px',
-              marginBottom: '1.5rem',
-            }}>
-              <span style={{
-                width: '8px',
-                height: '8px',
-                borderRadius: '50%',
-                background: '#10b981',
-                boxShadow: '0 0 10px #10b981',
-                display: 'inline-block',
-              }} />
-              <span style={{
-                color: '#D4AF37',
-                fontSize: '0.74rem',
-                fontFamily: 'Space Mono, monospace',
-                letterSpacing: '1.5px',
-                textTransform: 'uppercase',
-                fontWeight: 700,
-              }}>
-                Sovereign Artificial Intelligence Infrastructure
-              </span>
-            </div>
-
-            {/* Sovereign Institutional Headline */}
-            <h1 style={{
-              fontSize: 'clamp(2.3rem, 4.2vw, 3.8rem)',
-              lineHeight: 1.12,
-              marginBottom: '1.5rem',
-              fontFamily: 'Outfit, sans-serif',
-              fontWeight: 800,
-              color: '#F0F4FF',
-            }}>
-              The Sovereign Artificial Intelligence Engine for{' '}
-              <span style={{
-                background: 'linear-gradient(135deg, #D4AF37 0%, #F0D060 40%, #10b981 100%)',
-                WebkitBackgroundClip: 'text',
-                WebkitTextFillColor: 'transparent',
-              }}>
-                National Security, Precision Agriculture, & Autonomous Edge Computing.
-              </span>
-            </h1>
-
-            {/* Subheading / Value Proposition */}
-            <p style={{
-              color: '#A0B0CC',
-              fontSize: '1.08rem',
-              lineHeight: 1.85,
-              marginBottom: '2.5rem',
-              maxWidth: '620px',
-            }}>
-              Engineered for sovereign governments, plantation conglomerates, defense operators, and critical industries where public cloud AI is a disqualifying liability. <strong>100% offline, air-gapped, and mathematically deterministic.</strong>
-            </p>
-
-            {/* Primary Action Buttons */}
-            <div style={{
-              display: 'flex',
-              gap: '1rem',
-              marginBottom: '3rem',
-              flexWrap: 'wrap',
-            }}>
-              <a
-                href="https://lenuda.librae.work/Login"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-primary"
-                style={{
-                  background: 'linear-gradient(135deg, #D4AF37 0%, #B8860B 100%)',
-                  color: '#000A1A',
-                  fontWeight: 800,
-                  padding: '14px 28px',
-                  fontSize: '0.92rem',
-                }}
-              >
-                🚀 Launch LENUDA Cloud →
-              </a>
-
-              <Link
-                href="/cahaya"
-                className="btn-secondary"
-                style={{
-                  borderColor: 'rgba(212, 175, 55, 0.4)',
-                  color: '#F0F4FF',
-                  padding: '14px 24px',
-                  fontSize: '0.92rem',
-                }}
-              >
-                🌴 Explore CAHAYA (MPOB)
-              </Link>
-
-              <a
-                href="#whitepapers"
-                className="btn-secondary"
-                style={{
-                  borderColor: 'rgba(56, 189, 248, 0.4)',
-                  color: '#38bdf8',
-                  padding: '14px 24px',
-                  fontSize: '0.92rem',
-                }}
-              >
-                📑 Technical White Papers
-              </a>
-            </div>
-
-            {/* 4 Hard Receipt Stat Terminals */}
-            <div style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(4, 1fr)',
-              gap: '0.75rem',
-            }} className="hero-stats-grid">
-              {[
-                { value: '9.90e-31', suffix: ' MSE', label: 'SE(3) Zero Float Drift', color: '#D4AF37' },
-                { value: '0.0564', suffix: 's', label: 'Sensor Fusion Latency', color: '#38bdf8' },
-                { value: '100', suffix: '%', label: 'Output Determinism', color: '#10b981' },
-                { value: '< 3.0', suffix: 's', label: 'EUDR / MSPO Audit', color: '#a855f7' },
-              ].map((stat, i) => (
-                <div
-                  key={i}
-                  style={{
-                    background: 'rgba(0, 15, 38, 0.75)',
-                    border: '1px solid rgba(255, 255, 255, 0.08)',
-                    borderTop: `2px solid ${stat.color}`,
-                    borderRadius: '10px',
-                    padding: '1rem 0.75rem',
-                    textAlign: 'center',
-                  }}
-                >
-                  <div style={{
-                    fontSize: 'clamp(1rem, 1.8vw, 1.3rem)',
-                    color: stat.color,
-                    fontFamily: 'Space Mono, monospace',
-                    fontWeight: 700,
-                  }}>
-                    {stat.value}{stat.suffix}
-                  </div>
-                  <div style={{
-                    fontSize: '0.66rem',
-                    color: '#8090b0',
-                    marginTop: '4px',
-                    fontFamily: 'Space Mono, monospace',
-                  }}>
-                    {stat.label}
-                  </div>
-                </div>
-              ))}
-            </div>
-
-          </div>
-
-          {/* Interactive 3D Globe Viewport */}
-          <div style={{ height: '580px', position: 'relative' }} className="hero-globe-container">
-            <Globe />
-          </div>
-
-        </div>
-      </section>
-
-      {/* ──────── 2. THE FRICTION-FIRST PROBLEM SOLVER ──────── */}
-      <ProblemSolver />
-
-      {/* ──────── 3. EMPIRICAL PROOF AS HERO CONTENT ──────── */}
-      <BenchmarkProof />
-
-      {/* ──────── 4. SOVEREIGN FLAGSHIP PRODUCT ECOSYSTEM ──────── */}
-      <ProductEcosystem />
-
-      {/* ──────── 5. R&D ROADMAP & 29 TARGET SOVEREIGN DOMAINS ──────── */}
-      <RDHorizons />
-
-      {/* ──────── 6. INSTITUTIONAL DUE DILIGENCE WHITE PAPERS ──────── */}
-      <WhitepaperHub />
-
-      {/* ──────── 7. FOUNDATIONAL CREED & REGULATORY ALIGNMENT ──────── */}
-      <section style={{
-        padding: '110px 0',
-        background: 'linear-gradient(180deg, #000A1A 0%, #00122e 50%, #000A1A 100%)',
-        position: 'relative',
+        justifyContent: 'center',
+        paddingTop: '120px',
+        paddingBottom: '80px',
         overflow: 'hidden',
       }}>
+        {/* Orbital Earth Canvas */}
+        <EarthHorizonCanvas />
+
+        {/* Ambient Overlay for text contrast */}
         <div style={{
           position: 'absolute',
-          top: '20px',
-          left: '50%',
-          transform: 'translateX(-50%)',
-          fontSize: '18rem',
-          fontFamily: 'Outfit, sans-serif',
-          fontWeight: 900,
-          color: '#D4AF37',
-          opacity: 0.02,
-          lineHeight: 1,
+          inset: 0,
+          background: 'radial-gradient(circle at 50% 40%, rgba(0, 10, 26, 0.3) 0%, rgba(0, 10, 26, 0.85) 85%)',
           pointerEvents: 'none',
-          userSelect: 'none',
-          zIndex: 0,
-        }}>&ldquo;</div>
+          zIndex: 1,
+        }} />
 
-        <div className="container" style={{ textAlign: 'center', maxWidth: 860, margin: '0 auto', position: 'relative', zIndex: 1 }}>
+        <div className="container" style={{ position: 'relative', zIndex: 2, textAlign: 'center' }}>
+          {/* Badge */}
           <div style={{
-            color: '#D4AF37',
-            fontFamily: 'Space Mono, monospace',
-            fontSize: '0.74rem',
-            textTransform: 'uppercase',
-            letterSpacing: '3px',
-            marginBottom: '1.5rem',
-          }}>
-            Institutional Creed · Librae AI Labs Sdn. Bhd.
-          </div>
-
-          <p style={{
-            color: '#F0F4FF',
-            fontSize: 'clamp(1.25rem, 2.8vw, 1.7rem)',
-            lineHeight: 1.75,
-            fontFamily: 'Outfit, sans-serif',
-            fontWeight: 700,
+            display: 'inline-flex',
+            alignItems: 'center',
+            gap: '8px',
+            padding: '6px 18px',
+            background: 'rgba(212, 175, 55, 0.12)',
+            border: '1px solid rgba(212, 175, 55, 0.35)',
+            borderRadius: '100px',
             marginBottom: '2rem',
           }}>
-            &ldquo;Truth exists with or without us. Librae ensures it cannot be ignored.&rdquo;
+            <span style={{
+              color: '#F0D060',
+              fontSize: '0.74rem',
+              fontFamily: 'Space Mono, monospace',
+              letterSpacing: '1.5px',
+              textTransform: 'uppercase',
+              fontWeight: 700,
+            }}>
+              LIBRAE AI LABS · ADVANCED TECHNOLOGY PORTFOLIO
+            </span>
+          </div>
+
+          <h1 style={{
+            fontSize: 'clamp(2.8rem, 6.5vw, 5.5rem)',
+            fontWeight: 800,
+            lineHeight: 1.08,
+            letterSpacing: '-0.02em',
+            marginBottom: '1.5rem',
+            fontFamily: 'Outfit, sans-serif',
+            maxWidth: '1040px',
+            margin: '0 auto 1.5rem',
+          }}>
+            THE FUTURE IS OURS TO BUILD.
+          </h1>
+
+          <p style={{
+            fontSize: 'clamp(1.2rem, 2.4vw, 1.6rem)',
+            color: '#10B981',
+            fontWeight: 600,
+            marginBottom: '1.5rem',
+            fontFamily: 'Outfit, sans-serif',
+          }}>
+            Safer AI. Smarter machines. Better science. New ways to power our world.
           </p>
 
           <p style={{
             color: '#A0B0CC',
-            fontSize: '1rem',
-            lineHeight: 1.9,
-            maxWidth: 680,
-            margin: '0 auto 3rem',
+            fontSize: '1.15rem',
+            lineHeight: 1.8,
+            maxWidth: '720px',
+            margin: '0 auto 2.75rem',
           }}>
-            Physical systems, national cadastral boundaries, and critical infrastructure involve zero-tolerance decisions. Librae combines double-precision Lie Group geometry, small-core offline BNF parsers, and SHA-256 cryptographic non-repudiation so sovereign entities retain structural control over their physical and digital future.
+            At Librae AI Labs, we build technology that challenges what is possible. From mathematical AI security to edge silicon and planet-scale intelligence.
           </p>
 
-          {/* Institutional Compliance Badges */}
+          {/* Action Pathways */}
+          <div style={{ display: 'flex', gap: '1.25rem', justifyContent: 'center', flexWrap: 'wrap' }}>
+            <a
+              href="#technologies"
+              className="btn-primary"
+              style={{
+                background: 'linear-gradient(135deg, #D4AF37, #B8860B)',
+                color: '#000A1A',
+                fontWeight: 800,
+                padding: '16px 32px',
+                borderRadius: '8px',
+                textDecoration: 'none',
+                fontFamily: 'Space Mono, monospace',
+                fontSize: '0.92rem',
+                boxShadow: '0 0 25px rgba(212, 175, 55, 0.3)',
+              }}
+            >
+              Explore Our Technology ↓
+            </a>
+            <a
+              href="mailto:theenesanvk@librae.work?subject=Executive%20Briefing%20Inquiry"
+              style={{
+                background: 'rgba(255, 255, 255, 0.06)',
+                color: '#F0F4FF',
+                border: '1px solid rgba(255, 255, 255, 0.25)',
+                fontWeight: 700,
+                padding: '16px 32px',
+                borderRadius: '8px',
+                textDecoration: 'none',
+                fontFamily: 'Space Mono, monospace',
+                fontSize: '0.92rem',
+              }}
+            >
+              Schedule Private Briefing ✉
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* ──────── 2. CORPORATE PHILOSOPHY & PILLARS ──────── */}
+      <section style={{
+        padding: '100px 0',
+        borderTop: '1px solid rgba(255, 255, 255, 0.08)',
+        borderBottom: '1px solid rgba(255, 255, 255, 0.08)',
+        background: 'rgba(0, 15, 38, 0.5)',
+      }}>
+        <div className="container">
+          <div style={{ textAlign: 'center', maxWidth: '820px', margin: '0 auto 4rem' }}>
+            <span style={{
+              fontSize: '0.74rem',
+              fontFamily: 'Space Mono, monospace',
+              color: '#D4AF37',
+              letterSpacing: '2px',
+              textTransform: 'uppercase',
+              fontWeight: 700,
+            }}>
+              OUR FOUNDATIONAL MISSION
+            </span>
+            <h2 style={{
+              fontSize: 'clamp(2.2rem, 4vw, 3.2rem)',
+              fontWeight: 800,
+              marginTop: '10px',
+              marginBottom: '1rem',
+              fontFamily: 'Outfit, sans-serif',
+            }}>
+              A World of Possibilities. One Company Building Them.
+            </h2>
+            <p style={{ color: '#A0B0CC', fontSize: '1.1rem', lineHeight: 1.7 }}>
+              We are not an IT consultancy, chatbot agency, or generic software shop. We develop fundamental technology designed to withstand the physical and digital realities of tomorrow.
+            </p>
+          </div>
+
           <div style={{
-            display: 'flex',
-            justifyContent: 'center',
-            gap: '12px',
-            flexWrap: 'wrap',
+            display: 'grid',
+            gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
+            gap: '1.5rem',
           }}>
             {[
-              'SIRIM QAS ISO/IEC 42001 (AI Management)',
-              'ISO/IEC 27001 (Information Security)',
-              'EUDR (EU 2023/1115) Art. 9 Compliant',
-              'MSPO 2.0 (MS 2530:2022) Certified',
-              'CAAM CAD 6011 Drone Safety Aligned',
-              'Bank Negara Malaysia RMiT Ready',
-            ].map((std, idx) => (
-              <div
-                key={idx}
-                style={{
-                  display: 'inline-flex',
-                  alignItems: 'center',
-                  gap: '6px',
-                  padding: '6px 14px',
-                  background: 'rgba(212, 175, 55, 0.05)',
-                  border: '1px solid rgba(212, 175, 55, 0.2)',
-                  borderRadius: '100px',
-                  color: '#CBD5E1',
-                  fontSize: '0.72rem',
-                  fontFamily: 'Space Mono, monospace',
-                }}
-              >
-                <span style={{ color: '#D4AF37' }}>✓</span> {std}
+              {
+                icon: '🛡️',
+                title: 'Protecting What Matters',
+                desc: 'Technology designed to keep people, systems, enterprise balances, and critical operations safe.',
+              },
+              {
+                icon: '⚡',
+                title: 'Making Machines More Capable',
+                desc: 'Enabling edge devices and robotics to understand their surroundings and act with precision without cloud lag.',
+              },
+              {
+                icon: '🌍',
+                title: 'Understanding Our Planet',
+                desc: 'Using satellites, radar, and intelligent models to observe and protect land, forests, and crops in real time.',
+              },
+              {
+                icon: '🔋',
+                title: 'Powering What Comes Next',
+                desc: 'Researching cleaner, safer, non-flammable ways to store and use energy without destructive mining.',
+              },
+            ].map((pillar, idx) => (
+              <div key={idx} style={{
+                background: 'rgba(0, 20, 50, 0.45)',
+                padding: '2rem',
+                borderRadius: '14px',
+                border: '1px solid rgba(255, 255, 255, 0.06)',
+                transition: 'transform 0.3s, border-color 0.3s',
+              }}>
+                <div style={{ fontSize: '2.2rem', marginBottom: '14px' }}>{pillar.icon}</div>
+                <h3 style={{ fontSize: '1.25rem', fontWeight: 700, color: '#F0F4FF', marginBottom: '10px' }}>
+                  {pillar.title}
+                </h3>
+                <p style={{ fontSize: '0.9rem', color: '#94A3B8', lineHeight: 1.6 }}>
+                  {pillar.desc}
+                </p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* ──────── 8. HIGH-CONSEQUENCE DEPLOYMENT GATEWAY CTA ──────── */}
-      <section style={{
-        padding: '110px 0',
-        background: 'linear-gradient(135deg, #00102b 0%, #000A1A 100%)',
-        borderTop: '1px solid rgba(212, 175, 55, 0.2)',
-        position: 'relative',
-        textAlign: 'center',
-      }}>
-        <div className="container" style={{ maxWidth: '800px', margin: '0 auto' }}>
-          <div style={{
-            display: 'inline-flex',
-            alignItems: 'center',
-            gap: '8px',
-            padding: '6px 16px',
-            background: 'rgba(16, 185, 129, 0.1)',
-            border: '1px solid rgba(16, 185, 129, 0.3)',
-            borderRadius: '100px',
-            color: '#34d399',
-            fontSize: '0.74rem',
-            fontFamily: 'Space Mono, monospace',
-            letterSpacing: '1px',
-            textTransform: 'uppercase',
-            marginBottom: '1.5rem',
-          }}>
-            ⚡ National Deployment & Enterprise Briefings
+      {/* ──────── 3. THE 10 TECHNOLOGY CHAPTERS ──────── */}
+      <section id="technologies" style={{ padding: '100px 0' }}>
+        <div className="container">
+          
+          <div style={{ textAlign: 'center', marginBottom: '5rem' }}>
+            <span style={{
+              fontSize: '0.74rem',
+              fontFamily: 'Space Mono, monospace',
+              color: '#10B981',
+              letterSpacing: '2px',
+              textTransform: 'uppercase',
+              fontWeight: 700,
+            }}>
+              TECHNOLOGY PORTFOLIO
+            </span>
+            <h2 style={{ fontSize: 'clamp(2.4rem, 4.5vw, 3.6rem)', fontWeight: 800, marginTop: '8px' }}>
+              Ten Technologies Shaping the Future
+            </h2>
+            <p style={{ color: '#A0B0CC', fontSize: '1.05rem', maxWidth: '680px', margin: '0.75rem auto 0' }}>
+              Advanced capability articulated in elementary English. Explore each platform below.
+            </p>
           </div>
 
-          <h2 style={{
-            fontSize: 'clamp(2rem, 3.8vw, 2.8rem)',
-            color: '#F0F4FF',
-            marginBottom: '1.5rem',
-            fontFamily: 'Outfit, sans-serif',
-            fontWeight: 800,
-            lineHeight: 1.2,
-          }}>
-            Establish Your Sovereign Intelligence Infrastructure.
-          </h2>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '5rem' }}>
 
-          <p style={{
-            color: '#A0B0CC',
-            fontSize: '1.05rem',
-            lineHeight: 1.85,
-            marginBottom: '2.5rem',
-          }}>
-            Connect directly with our systems architecture team to schedule a technical due diligence briefing, evaluate on-premise air-gapped staging, or inspect live mathematical receipts.
-          </p>
+            {/* ── CHAPTER 01: LATO ── */}
+            <div style={{
+              background: 'rgba(0, 15, 38, 0.65)',
+              borderRadius: '20px',
+              border: '1px solid rgba(239, 68, 68, 0.25)',
+              padding: 'clamp(2rem, 4vw, 3.5rem)',
+            }}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1rem', marginBottom: '1rem' }}>
+                <span style={{ fontSize: '0.78rem', fontFamily: 'Space Mono, monospace', color: '#EF4444', fontWeight: 700 }}>
+                  01 — LIBRAE ADVANCED THREAT OBSERVATORY (LATO)
+                </span>
+                <a
+                  href="https://lato.librae.work"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{
+                    fontSize: '0.78rem',
+                    fontFamily: 'Space Mono, monospace',
+                    color: '#F87171',
+                    textDecoration: 'none',
+                    fontWeight: 700,
+                    padding: '6px 14px',
+                    borderRadius: '100px',
+                    border: '1px solid rgba(239, 68, 68, 0.3)',
+                    background: 'rgba(239, 68, 68, 0.1)',
+                  }}
+                >
+                  Live Portal: lato.librae.work ↗
+                </a>
+              </div>
+              <h3 style={{ fontSize: 'clamp(1.8rem, 3vw, 2.4rem)', fontWeight: 800, marginBottom: '1rem' }}>
+                WHEN SECONDS COUNT, INTELLIGENCE MUST BE INSTANT.
+              </h3>
+              <p style={{ fontSize: '1.05rem', color: '#CBD5E1', lineHeight: 1.7, maxWidth: '800px', marginBottom: '1.5rem' }}>
+                LATO watches for danger before it arrives. By analyzing radar signals and tracking movement patterns in real time, it helps protect critical infrastructure, airspace, and maritime operations.
+              </p>
+              <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
+                <Link
+                  href="/lato"
+                  style={{
+                    background: 'rgba(239, 68, 68, 0.15)',
+                    color: '#FCA5A5',
+                    border: '1px solid rgba(239, 68, 68, 0.4)',
+                    padding: '10px 20px',
+                    borderRadius: '6px',
+                    fontFamily: 'Space Mono, monospace',
+                    fontSize: '0.84rem',
+                    fontWeight: 700,
+                    textDecoration: 'none',
+                  }}
+                >
+                  Explore LATO Technology →
+                </Link>
+                <a
+                  href="mailto:theenesanvk@librae.work?subject=LATO%20Airspace%20Evaluation"
+                  style={{
+                    color: '#A0B0CC',
+                    padding: '10px 16px',
+                    fontFamily: 'Space Mono, monospace',
+                    fontSize: '0.84rem',
+                    textDecoration: 'underline',
+                  }}
+                >
+                  Request Briefing ✉
+                </a>
+              </div>
+            </div>
 
-          <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-            <Link
-              href="/contact"
-              className="btn-primary"
-              style={{
-                padding: '16px 36px',
-                fontSize: '0.95rem',
-                background: 'linear-gradient(135deg, #D4AF37 0%, #B8860B 100%)',
-                color: '#000A1A',
-                fontWeight: 800,
-              }}
-            >
-              ✉ Schedule Architecture Briefing
-            </Link>
+            {/* ── CHAPTER 02: LIA (WITH INTERACTIVE SIMULATOR) ── */}
+            <div style={{
+              background: 'rgba(0, 15, 38, 0.65)',
+              borderRadius: '20px',
+              border: '1px solid rgba(16, 185, 129, 0.3)',
+              padding: 'clamp(2rem, 4vw, 3.5rem)',
+            }}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1rem', marginBottom: '1rem' }}>
+                <span style={{ fontSize: '0.78rem', fontFamily: 'Space Mono, monospace', color: '#10B981', fontWeight: 700 }}>
+                  02 — LIBRAE IMMUNE AGENCY (LIA) · WORLD-RECORD INTERDICTION
+                </span>
+                <Link
+                  href="/lia"
+                  style={{
+                    fontSize: '0.78rem',
+                    fontFamily: 'Space Mono, monospace',
+                    color: '#34D399',
+                    textDecoration: 'none',
+                    fontWeight: 700,
+                    padding: '6px 14px',
+                    borderRadius: '100px',
+                    border: '1px solid rgba(16, 185, 129, 0.3)',
+                    background: 'rgba(16, 185, 129, 0.1)',
+                  }}
+                >
+                  Dedicated LIA Page →
+                </Link>
+              </div>
+              <h3 style={{ fontSize: 'clamp(1.8rem, 3vw, 2.4rem)', fontWeight: 800, marginBottom: '0.75rem' }}>
+                EVEN AI NEEDS SOMEONE TO SAY NO.
+              </h3>
+              <p style={{ fontSize: '1.05rem', color: '#CBD5E1', lineHeight: 1.7, maxWidth: '820px', marginBottom: '2rem' }}>
+                AI can make mistakes. LIA checks its actions and stops those that break your rules before they reach your systems. The AI can make the mistake; LIA stops the action.
+              </p>
+              
+              {/* Embedded Live Simulator */}
+              <div style={{ marginBottom: '1.5rem' }}>
+                <LiaSimulator compact={true} />
+              </div>
+            </div>
 
-            <a
-              href="https://lenuda.librae.work/Login"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-secondary"
-              style={{
-                padding: '16px 32px',
-                fontSize: '0.95rem',
-                borderColor: 'rgba(255, 255, 255, 0.2)',
-              }}
-            >
-              🚀 Launch LENUDA Cloud Portal ↗
-            </a>
-          </div>
+            {/* ── CHAPTER 03: LEI (WITH SPATIAL REASONING VISUALIZER) ── */}
+            <div style={{
+              background: 'rgba(0, 15, 38, 0.65)',
+              borderRadius: '20px',
+              border: '1px solid rgba(212, 175, 55, 0.3)',
+              padding: 'clamp(2rem, 4vw, 3.5rem)',
+            }}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1rem', marginBottom: '1rem' }}>
+                <span style={{ fontSize: '0.78rem', fontFamily: 'Space Mono, monospace', color: '#D4AF37', fontWeight: 700 }}>
+                  03 — LIBRAE EDGE INTELLIGENCE (LEI) · WORLD-RECORD SPATIAL EFFICIENCY
+                </span>
+                <Link
+                  href="/lei"
+                  style={{
+                    fontSize: '0.78rem',
+                    fontFamily: 'Space Mono, monospace',
+                    color: '#F0D060',
+                    textDecoration: 'none',
+                    fontWeight: 700,
+                    padding: '6px 14px',
+                    borderRadius: '100px',
+                    border: '1px solid rgba(212, 175, 55, 0.3)',
+                    background: 'rgba(212, 175, 55, 0.1)',
+                  }}
+                >
+                  Dedicated LEI Page →
+                </Link>
+              </div>
+              <h3 style={{ fontSize: 'clamp(1.8rem, 3vw, 2.4rem)', fontWeight: 800, marginBottom: '0.75rem' }}>
+                SEE THE WORLD. UNDERSTAND THE MOMENT. ACT INSTANTLY.
+              </h3>
+              <p style={{ fontSize: '1.05rem', color: '#CBD5E1', lineHeight: 1.7, maxWidth: '820px', marginBottom: '2rem' }}>
+                LEI brings spatial intelligence directly to physical machines. Instead of sending video across slow internet to the cloud, machines understand their physical environment right on their own chip.
+              </p>
 
-          <div style={{ marginTop: '2.5rem', color: '#64748B', fontSize: '0.78rem', fontFamily: 'Space Mono, monospace' }}>
-            Direct Gateway: <a href="mailto:theenesanvk@librae.work" style={{ color: '#D4AF37', textDecoration: 'none' }}>theenesanvk@librae.work</a> · Tel: <a href="tel:+60182639800" style={{ color: '#38bdf8', textDecoration: 'none' }}>+6018-2639800</a>
+              {/* Embedded Interactive LEI Visualizer */}
+              <LeiSpatialVisualizer />
+            </div>
+
+            {/* ── CHAPTER 04: LIBRAE SYNAPSE (WITH SWARM VISUALIZER) ── */}
+            <div style={{
+              background: 'rgba(0, 15, 38, 0.65)',
+              borderRadius: '20px',
+              border: '1px solid rgba(16, 185, 129, 0.3)',
+              padding: 'clamp(2rem, 4vw, 3.5rem)',
+            }}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1rem', marginBottom: '1rem' }}>
+                <span style={{ fontSize: '0.78rem', fontFamily: 'Space Mono, monospace', color: '#10B981', fontWeight: 700 }}>
+                  04 — LIBRAE SYNAPSE · MACHINE SWARM COORDINATION
+                </span>
+                <Link
+                  href="/synapse"
+                  style={{
+                    fontSize: '0.78rem',
+                    fontFamily: 'Space Mono, monospace',
+                    color: '#34D399',
+                    textDecoration: 'none',
+                    fontWeight: 700,
+                    padding: '6px 14px',
+                    borderRadius: '100px',
+                    border: '1px solid rgba(16, 185, 129, 0.3)',
+                    background: 'rgba(16, 185, 129, 0.1)',
+                  }}
+                >
+                  Dedicated Synapse Page →
+                </Link>
+              </div>
+              <h3 style={{ fontSize: 'clamp(1.8rem, 3vw, 2.4rem)', fontWeight: 800, marginBottom: '0.75rem' }}>
+                LESS TALKING. MORE FLYING.
+              </h3>
+              <p style={{ fontSize: '1.05rem', color: '#CBD5E1', lineHeight: 1.7, maxWidth: '820px', marginBottom: '2rem' }}>
+                When fleets of drones fly together, conventional networks become overwhelmed by constant chatter. Synapse enables machines to coordinate using local spatial awareness vectors—moving together safely with fewer signals.
+              </p>
+
+              {/* Embedded Synapse Swarm Visualizer */}
+              <SynapseVisualizer />
+            </div>
+
+            {/* ── CHAPTER 05: LIBRAE COMPUTER (SOLVING DATA CENTER WATER & ELECTRIC CRISIS) ── */}
+            <div style={{
+              background: 'rgba(0, 15, 38, 0.65)',
+              borderRadius: '20px',
+              border: '1px solid rgba(56, 189, 248, 0.3)',
+              padding: 'clamp(2rem, 4vw, 3.5rem)',
+            }}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1rem', marginBottom: '1rem' }}>
+                <span style={{ fontSize: '0.78rem', fontFamily: 'Space Mono, monospace', color: '#38BDF8', fontWeight: 700 }}>
+                  05 — LIBRAE COMPUTER · IN-MEMORY COMPUTING SILICON
+                </span>
+                <Link
+                  href="/computer"
+                  style={{
+                    fontSize: '0.78rem',
+                    fontFamily: 'Space Mono, monospace',
+                    color: '#7DD3FC',
+                    textDecoration: 'none',
+                    fontWeight: 700,
+                    padding: '6px 14px',
+                    borderRadius: '100px',
+                    border: '1px solid rgba(56, 189, 248, 0.3)',
+                    background: 'rgba(56, 189, 248, 0.1)',
+                  }}
+                >
+                  Dedicated Computer Page →
+                </Link>
+              </div>
+              <h3 style={{ fontSize: 'clamp(1.8rem, 3vw, 2.4rem)', fontWeight: 800, marginBottom: '0.75rem' }}>
+                A NEW KIND OF COMPUTER FOR A NEW ERA OF INTELLIGENCE.
+              </h3>
+              <p style={{ fontSize: '1.05rem', color: '#CBD5E1', lineHeight: 1.7, maxWidth: '820px', marginBottom: '2rem' }}>
+                Artificial intelligence is straining global power grids and drinking millions of liters of municipal water for cooling. Librae Computer executes processing directly inside the memory array—eliminating wasteful data shuttling and heat generation.
+              </p>
+
+              {/* Embedded Librae Computer Visualizer */}
+              <LibraeComputerVisualizer />
+            </div>
+
+            {/* ── CHAPTER 06: TARA (CROSS-BORDER FINANCIAL INFRASTRUCTURE) ── */}
+            <div style={{
+              background: 'rgba(0, 15, 38, 0.65)',
+              borderRadius: '20px',
+              border: '1px solid rgba(212, 175, 55, 0.3)',
+              padding: 'clamp(2rem, 4vw, 3.5rem)',
+            }}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1rem', marginBottom: '1rem' }}>
+                <span style={{ fontSize: '0.78rem', fontFamily: 'Space Mono, monospace', color: '#D4AF37', fontWeight: 700 }}>
+                  06 — TARA · GLOBAL FINANCIAL INFRASTRUCTURE
+                </span>
+                <Link
+                  href="/tara"
+                  style={{
+                    fontSize: '0.78rem',
+                    fontFamily: 'Space Mono, monospace',
+                    color: '#F0D060',
+                    textDecoration: 'none',
+                    fontWeight: 700,
+                    padding: '6px 14px',
+                    borderRadius: '100px',
+                    border: '1px solid rgba(212, 175, 55, 0.3)',
+                    background: 'rgba(212, 175, 55, 0.1)',
+                  }}
+                >
+                  Dedicated TARA Page →
+                </Link>
+              </div>
+              <h3 style={{ fontSize: 'clamp(1.8rem, 3vw, 2.4rem)', fontWeight: 800, marginBottom: '0.75rem' }}>
+                MONEY SHOULD MOVE AT THE SPEED OF TRUST.
+              </h3>
+              <p style={{ fontSize: '1.05rem', color: '#CBD5E1', lineHeight: 1.7, maxWidth: '820px', marginBottom: '2rem' }}>
+                Cross-border financial transactions still take days and rely on fragmented clearing houses. TARA provides the underlying settlement technology to verify, secure, and settle international transactions in real time with cryptographic proof.
+              </p>
+
+              {/* Merkle Visualizer */}
+              <div style={{
+                background: 'rgba(0, 10, 26, 0.8)',
+                borderRadius: '14px',
+                border: '1px solid rgba(255, 255, 255, 0.08)',
+                padding: '1.5rem',
+              }}>
+                <div style={{ fontSize: '0.74rem', color: '#D4AF37', fontFamily: 'Space Mono, monospace', marginBottom: '10px' }}>
+                  IMMUTABLE SHA-256 MERKLE VERIFICATION ENGINE
+                </div>
+                <MerkleVisualizer />
+              </div>
+            </div>
+
+            {/* ── CHAPTER 07: CAHAYA ── */}
+            <div style={{
+              background: 'rgba(0, 15, 38, 0.65)',
+              borderRadius: '20px',
+              border: '1px solid rgba(16, 185, 129, 0.3)',
+              padding: 'clamp(2rem, 4vw, 3.5rem)',
+            }}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1rem', marginBottom: '1rem' }}>
+                <span style={{ fontSize: '0.78rem', fontFamily: 'Space Mono, monospace', color: '#10B981', fontWeight: 700 }}>
+                  07 — CAHAYA · EARTH OBSERVATION & SATELLITE INTELLIGENCE
+                </span>
+                <Link
+                  href="/cahaya"
+                  style={{
+                    fontSize: '0.78rem',
+                    fontFamily: 'Space Mono, monospace',
+                    color: '#34D399',
+                    textDecoration: 'none',
+                    fontWeight: 700,
+                    padding: '6px 14px',
+                    borderRadius: '100px',
+                    border: '1px solid rgba(16, 185, 129, 0.3)',
+                    background: 'rgba(16, 185, 129, 0.1)',
+                  }}
+                >
+                  Dedicated CAHAYA Page →
+                </Link>
+              </div>
+              <h3 style={{ fontSize: 'clamp(1.8rem, 3vw, 2.4rem)', fontWeight: 800, marginBottom: '0.75rem' }}>
+                SEEING OUR PLANET WITH UNPRECEDENTED CLARITY.
+              </h3>
+              <p style={{ fontSize: '1.05rem', color: '#CBD5E1', lineHeight: 1.7, maxWidth: '820px', marginBottom: '1.5rem' }}>
+                Satellites gather huge volumes of data about Earth every minute. CAHAYA turns raw space photography and radar returns into clear, actionable intelligence about forestry health, water resources, and climate compliance.
+              </p>
+              <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
+                <Link
+                  href="/cahaya"
+                  style={{
+                    background: 'rgba(16, 185, 129, 0.15)',
+                    color: '#6EE7B7',
+                    border: '1px solid rgba(16, 185, 129, 0.4)',
+                    padding: '10px 20px',
+                    borderRadius: '6px',
+                    fontFamily: 'Space Mono, monospace',
+                    fontSize: '0.84rem',
+                    fontWeight: 700,
+                    textDecoration: 'none',
+                  }}
+                >
+                  Explore CAHAYA Satellite Suite →
+                </Link>
+                <a
+                  href="mailto:theenesanvk@librae.work?subject=CAHAYA%20Government%20Briefing"
+                  style={{
+                    color: '#A0B0CC',
+                    padding: '10px 16px',
+                    fontFamily: 'Space Mono, monospace',
+                    fontSize: '0.84rem',
+                    textDecoration: 'underline',
+                  }}
+                >
+                  Institutional Inquiries ✉
+                </a>
+              </div>
+            </div>
+
+            {/* ── CHAPTER 08: LENUDA ── */}
+            <div style={{
+              background: 'rgba(0, 15, 38, 0.65)',
+              borderRadius: '20px',
+              border: '1px solid rgba(212, 175, 55, 0.3)',
+              padding: 'clamp(2rem, 4vw, 3.5rem)',
+            }}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1rem', marginBottom: '1rem' }}>
+                <span style={{ fontSize: '0.78rem', fontFamily: 'Space Mono, monospace', color: '#D4AF37', fontWeight: 700 }}>
+                  08 — LENUDA · LAND HISTORY & RESTORATION INTELLIGENCE
+                </span>
+                <a
+                  href="https://lenuda.librae.work"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{
+                    fontSize: '0.78rem',
+                    fontFamily: 'Space Mono, monospace',
+                    color: '#F0D060',
+                    textDecoration: 'none',
+                    fontWeight: 700,
+                    padding: '6px 14px',
+                    borderRadius: '100px',
+                    border: '1px solid rgba(212, 175, 55, 0.3)',
+                    background: 'rgba(212, 175, 55, 0.1)',
+                  }}
+                >
+                  Live Platform: lenuda.librae.work ↗
+                </a>
+              </div>
+              <h3 style={{ fontSize: 'clamp(1.8rem, 3vw, 2.4rem)', fontWeight: 800, marginBottom: '0.75rem' }}>
+                EVERY PIECE OF LAND HAS A STORY. WE MAKE IT VISIBLE.
+              </h3>
+              <p style={{ fontSize: '1.05rem', color: '#CBD5E1', lineHeight: 1.7, maxWidth: '820px', marginBottom: '1.5rem' }}>
+                Has this forest been preserved? Has this soil degraded? LENUDA reconstructs historical land use over years and decades, giving banks, carbon credit auditors, and conservationists verifiable truth about the land under inspection.
+              </p>
+              <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
+                <a
+                  href="https://lenuda.librae.work"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{
+                    background: 'linear-gradient(135deg, #D4AF37, #B8860B)',
+                    color: '#000A1A',
+                    fontWeight: 800,
+                    padding: '10px 20px',
+                    borderRadius: '6px',
+                    fontFamily: 'Space Mono, monospace',
+                    fontSize: '0.84rem',
+                    textDecoration: 'none',
+                  }}
+                >
+                  Access LENUDA Portal ↗
+                </a>
+                <Link
+                  href="/lenuda"
+                  style={{
+                    color: '#A0B0CC',
+                    padding: '10px 16px',
+                    fontFamily: 'Space Mono, monospace',
+                    fontSize: '0.84rem',
+                    textDecoration: 'underline',
+                  }}
+                >
+                  Read Land Verification Whitepaper
+                </Link>
+              </div>
+            </div>
+
+            {/* ── CHAPTER 09: DR. GANODERMA (WITH LIVE SCANNER & PORTAL) ── */}
+            <div style={{
+              background: 'rgba(0, 15, 38, 0.65)',
+              borderRadius: '20px',
+              border: '1px solid rgba(249, 115, 22, 0.3)',
+              padding: 'clamp(2rem, 4vw, 3.5rem)',
+            }}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1rem', marginBottom: '1rem' }}>
+                <span style={{ fontSize: '0.78rem', fontFamily: 'Space Mono, monospace', color: '#F97316', fontWeight: 700 }}>
+                  09 — DR. GANODERMA · FUNGAL PATHOLOGY & CROP DEFENSE
+                </span>
+                <a
+                  href="https://drganoderma.librae.work"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{
+                    fontSize: '0.78rem',
+                    fontFamily: 'Space Mono, monospace',
+                    color: '#FB923C',
+                    textDecoration: 'none',
+                    fontWeight: 700,
+                    padding: '6px 14px',
+                    borderRadius: '100px',
+                    border: '1px solid rgba(249, 115, 22, 0.3)',
+                    background: 'rgba(249, 115, 22, 0.1)',
+                  }}
+                >
+                  Live System: drganoderma.librae.work ↗
+                </a>
+              </div>
+              <h3 style={{ fontSize: 'clamp(1.8rem, 3vw, 2.4rem)', fontWeight: 800, marginBottom: '0.75rem' }}>
+                SAVING CROPS BEFORE THE DAMAGE SPREADS.
+              </h3>
+              <p style={{ fontSize: '1.05rem', color: '#CBD5E1', lineHeight: 1.7, maxWidth: '820px', marginBottom: '2rem' }}>
+                Fungal infections in agriculture often show no outer signs until it is too late. Dr. Ganoderma uses multispectral satellite and drone analysis to identify subsurface tree stress months earlier—saving vital plantations before the canopy wilts.
+              </p>
+
+              {/* Embedded Interactive Multispectral Scanner */}
+              <GanodermaScanner />
+            </div>
+
+            {/* ── CHAPTER 10: LIBRAE ENERGY (CONFRONTING MINING HYPOCRISY) ── */}
+            <div style={{
+              background: 'rgba(0, 15, 38, 0.65)',
+              borderRadius: '20px',
+              border: '1px solid rgba(16, 185, 129, 0.3)',
+              padding: 'clamp(2rem, 4vw, 3.5rem)',
+            }}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1rem', marginBottom: '1rem' }}>
+                <span style={{ fontSize: '0.78rem', fontFamily: 'Space Mono, monospace', color: '#10B981', fontWeight: 700 }}>
+                  10 — LIBRAE ENERGY · NON-FLAMMABLE EARTH-ABUNDANT STORAGE
+                </span>
+                <Link
+                  href="/energy"
+                  style={{
+                    fontSize: '0.78rem',
+                    fontFamily: 'Space Mono, monospace',
+                    color: '#34D399',
+                    textDecoration: 'none',
+                    fontWeight: 700,
+                    padding: '6px 14px',
+                    borderRadius: '100px',
+                    border: '1px solid rgba(16, 185, 129, 0.3)',
+                    background: 'rgba(16, 185, 129, 0.1)',
+                  }}
+                >
+                  Dedicated Energy Page →
+                </Link>
+              </div>
+              <h3 style={{ fontSize: 'clamp(1.8rem, 3vw, 2.4rem)', fontWeight: 800, marginBottom: '0.75rem' }}>
+                CLEAN ENERGY REQUIRES CLEANER TECHNOLOGY.
+              </h3>
+              <p style={{ fontSize: '1.05rem', color: '#CBD5E1', lineHeight: 1.7, maxWidth: '820px', marginBottom: '2rem' }}>
+                Existing &quot;green tech&quot; relies on destructive open-pit mining, flammable toxic electrolytes, and non-recyclable battery waste. Librae Energy researches abundant, non-flammable materials that protect both the battery and the planet.
+              </p>
+
+              {/* Embedded Energy Storage Visualizer */}
+              <EnergyStorageVisualizer />
+            </div>
+
           </div>
         </div>
       </section>
 
-      <style>{`
-        @media (max-width: 1024px) {
-          #hero-container { grid-template-columns: 1fr !important; }
-          .hero-globe-container { height: 420px !important; }
-          .hero-stats-grid { grid-template-columns: 1fr 1fr !important; }
-        }
-        @media (max-width: 640px) {
-          .hero-stats-grid { grid-template-columns: 1fr !important; }
-        }
-      `}</style>
-    </>
+      {/* ──────── 4. SCIENTIFIC DISCOVERY & RESEARCH ECOSYSTEM ──────── */}
+      <section style={{
+        padding: '100px 0',
+        background: 'rgba(0, 15, 38, 0.5)',
+        borderTop: '1px solid rgba(255, 255, 255, 0.08)',
+        borderBottom: '1px solid rgba(255, 255, 255, 0.08)',
+      }}>
+        <div className="container">
+          <div style={{ textAlign: 'center', marginBottom: '4rem' }}>
+            <span style={{
+              fontSize: '0.74rem',
+              fontFamily: 'Space Mono, monospace',
+              color: '#38BDF8',
+              letterSpacing: '2px',
+              textTransform: 'uppercase',
+              fontWeight: 700,
+            }}>
+              RESEARCH &amp; DISCOVERY HUB
+            </span>
+            <h2 style={{ fontSize: 'clamp(2.2rem, 4vw, 3.2rem)', fontWeight: 800, marginTop: '8px' }}>
+              Scientific Discovery at Librae
+            </h2>
+            <p style={{ color: '#A0B0CC', fontSize: '1.05rem', maxWidth: '720px', margin: '0.75rem auto 0' }}>
+              We apply advanced computing to accelerate breakthroughs across chemistry, agriculture, botanical formulations, and industrial technology transfer.
+            </p>
+          </div>
+
+          <div style={{
+            display: 'grid',
+            gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+            gap: '1.5rem',
+          }}>
+            {[
+              {
+                title: 'Computational Research',
+                desc: 'Accelerating molecular investigation, chemical simulation, and material screening before physical lab synthesis.',
+                link: '/research/computational',
+              },
+              {
+                title: 'Agricultural Research',
+                desc: 'Investigating crop biology, paddy nutrition, and soil health with multispectral data and deep learning models.',
+                link: '/research/agricultural',
+              },
+              {
+                title: 'AYUSH & Formulation Discovery',
+                desc: 'Unlocking synergistic active compounds in traditional botanical systems with modern computational chemistry.',
+                link: '/research/formulations',
+              },
+              {
+                title: 'Technology Transfer',
+                desc: 'Bridging laboratory breakthroughs with commercial manufacturing, licensing, and national sovereign deployment.',
+                link: '/research/transfer',
+              },
+            ].map((res, idx) => (
+              <div key={idx} style={{
+                background: 'rgba(0, 20, 50, 0.6)',
+                padding: '2rem',
+                borderRadius: '14px',
+                border: '1px solid rgba(255, 255, 255, 0.06)',
+              }}>
+                <h3 style={{ fontSize: '1.25rem', fontWeight: 700, color: '#F0F4FF', marginBottom: '10px' }}>
+                  {res.title}
+                </h3>
+                <p style={{ fontSize: '0.88rem', color: '#94A3B8', lineHeight: 1.6, marginBottom: '1.25rem' }}>
+                  {res.desc}
+                </p>
+                <a
+                  href="mailto:theenesanvk@librae.work?subject=Research%20Collaboration"
+                  style={{
+                    color: '#38BDF8',
+                    fontFamily: 'Space Mono, monospace',
+                    fontSize: '0.8rem',
+                    fontWeight: 700,
+                    textDecoration: 'none',
+                  }}
+                >
+                  Inquire on Research Programs →
+                </a>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ──────── 5. LIBRAE INDIA REGIONAL FEATURE BANNER ──────── */}
+      <section style={{ padding: '80px 0', borderBottom: '1px solid rgba(255, 255, 255, 0.08)' }}>
+        <div className="container">
+          <div style={{
+            background: 'linear-gradient(135deg, rgba(6, 78, 59, 0.5) 0%, rgba(0, 25, 55, 0.7) 100%)',
+            border: '1px solid rgba(16, 185, 129, 0.4)',
+            borderRadius: '20px',
+            padding: 'clamp(2rem, 4vw, 3.5rem)',
+            display: 'flex',
+            justifyContent: 'space-between',
+            alignItems: 'center',
+            flexWrap: 'wrap',
+            gap: '2rem',
+          }}>
+            <div style={{ maxWidth: '680px' }}>
+              <div style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '8px',
+                padding: '4px 14px',
+                background: 'rgba(212, 175, 55, 0.15)',
+                border: '1px solid rgba(212, 175, 55, 0.4)',
+                borderRadius: '100px',
+                color: '#F0D060',
+                fontSize: '0.74rem',
+                fontFamily: 'Space Mono, monospace',
+                fontWeight: 700,
+                marginBottom: '1rem',
+              }}>
+                🇮🇳 REGIONAL ENTITY: LIBRAE AI LABS PRIVATE LIMITED · DPIIT CERTIFIED
+              </div>
+              <h3 style={{ fontSize: 'clamp(1.8rem, 3vw, 2.5rem)', fontWeight: 800, marginBottom: '0.75rem' }}>
+                India&apos;s Next Great Discovery Could Begin Here.
+              </h3>
+              <p style={{ fontSize: '1rem', color: '#E2E8F0', lineHeight: 1.6, marginBottom: '1rem' }}>
+                Leading sovereign research in KATHIR agricultural intelligence, paddy health, university partnerships, and Make In India technology transfer. Led by Managing Director Sree Balaji Sampath.
+              </p>
+              <div style={{ fontSize: '0.84rem', color: '#CBD5E1', fontFamily: 'Space Mono, monospace' }}>
+                Corporate Admin &amp; HR: <a href="mailto:hr@librae.work" style={{ color: '#F0D060', textDecoration: 'underline' }}>hr@librae.work</a>
+              </div>
+            </div>
+
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
+              <Link
+                href="/india"
+                style={{
+                  background: 'linear-gradient(135deg, #D4AF37, #B8860B)',
+                  color: '#000A1A',
+                  fontWeight: 800,
+                  padding: '14px 28px',
+                  borderRadius: '8px',
+                  textDecoration: 'none',
+                  fontFamily: 'Space Mono, monospace',
+                  fontSize: '0.88rem',
+                  textAlign: 'center',
+                }}
+              >
+                Visit Librae India Hub →
+              </Link>
+              <a
+                href="https://sreebalajisampath.librae.work"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{
+                  background: 'rgba(255, 255, 255, 0.05)',
+                  color: '#F0F4FF',
+                  border: '1px solid rgba(255, 255, 255, 0.2)',
+                  fontWeight: 700,
+                  padding: '12px 24px',
+                  borderRadius: '8px',
+                  textDecoration: 'none',
+                  fontFamily: 'Space Mono, monospace',
+                  fontSize: '0.82rem',
+                  textAlign: 'center',
+                }}
+              >
+                Managing Director Profile ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ──────── 6. COMMERCIAL ENGAGEMENT & HOW TO WORK WITH US ──────── */}
+      <section style={{ padding: '100px 0' }}>
+        <div className="container">
+          <div style={{ textAlign: 'center', marginBottom: '4rem' }}>
+            <span style={{
+              fontSize: '0.74rem',
+              fontFamily: 'Space Mono, monospace',
+              color: '#D4AF37',
+              letterSpacing: '2px',
+              textTransform: 'uppercase',
+              fontWeight: 700,
+            }}>
+              COMMERCIAL PATHWAYS
+            </span>
+            <h2 style={{ fontSize: 'clamp(2.2rem, 4vw, 3.2rem)', fontWeight: 800, marginTop: '8px' }}>
+              How Organizations Work With Librae
+            </h2>
+            <p style={{ color: '#A0B0CC', fontSize: '1.05rem', maxWidth: '680px', margin: '0.75rem auto 0' }}>
+              We partner through structured institutional pathways tailored for sovereign agencies, enterprise leaders, and research institutions.
+            </p>
+          </div>
+
+          <div style={{
+            display: 'grid',
+            gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
+            gap: '1.25rem',
+            marginBottom: '3rem',
+          }}>
+            {[
+              {
+                tier: '01',
+                title: 'Private Executive Briefing',
+                desc: 'Confidential presentations on emerging technology capabilities and strategic fit for your organization.',
+              },
+              {
+                tier: '02',
+                title: 'Technology Evaluation',
+                desc: 'Paid proof-of-concept testing against your specific data, operational constraints, and security requirements.',
+              },
+              {
+                tier: '03',
+                title: 'Enterprise Deployment',
+                desc: 'Direct licensing, on-premise integration, and dedicated engineering support for production workflows.',
+              },
+              {
+                tier: '04',
+                title: 'Paid Research Programme',
+                desc: 'Sponsored computational science, botanical screening, or experimental design with dedicated milestones.',
+              },
+              {
+                tier: '05',
+                title: 'Strategic Partnership',
+                desc: 'Long-term joint development, hardware co-design, and international sovereign technology transfer.',
+              },
+            ].map((p, idx) => (
+              <div key={idx} style={{
+                background: 'rgba(0, 20, 50, 0.45)',
+                padding: '1.75rem',
+                borderRadius: '12px',
+                border: '1px solid rgba(255, 255, 255, 0.06)',
+              }}>
+                <div style={{ color: '#D4AF37', fontFamily: 'Space Mono, monospace', fontSize: '0.85rem', fontWeight: 800, marginBottom: '6px' }}>
+                  {p.tier}
+                </div>
+                <h4 style={{ fontSize: '1.1rem', fontWeight: 700, color: '#F0F4FF', marginBottom: '8px' }}>
+                  {p.title}
+                </h4>
+                <p style={{ fontSize: '0.82rem', color: '#94A3B8', lineHeight: 1.5 }}>
+                  {p.desc}
+                </p>
+              </div>
+            ))}
+          </div>
+
+          <div style={{
+            background: 'radial-gradient(circle at 50% 50%, rgba(212, 175, 55, 0.12) 0%, rgba(0, 10, 26, 0.8) 80%)',
+            border: '1px solid rgba(212, 175, 55, 0.3)',
+            borderRadius: '16px',
+            padding: '3rem 2rem',
+            textAlign: 'center',
+            maxWidth: '800px',
+            margin: '0 auto',
+          }}>
+            <h3 style={{ fontSize: '1.8rem', fontWeight: 800, marginBottom: '0.75rem' }}>
+              Connect with Librae Commercial Leadership
+            </h3>
+            <p style={{ color: '#A0B0CC', fontSize: '1rem', maxWidth: '580px', margin: '0 auto 1.5rem', lineHeight: 1.6 }}>
+              Direct all commercial inquiries, evaluation requests, and partnership proposals to our global commercial contact:
+            </p>
+            <a
+              href="mailto:theenesanvk@librae.work?subject=Commercial%20Inquiry%20via%20Librae%20Portal"
+              style={{
+                display: 'inline-block',
+                background: 'linear-gradient(135deg, #D4AF37, #B8860B)',
+                color: '#000A1A',
+                fontWeight: 800,
+                padding: '14px 32px',
+                borderRadius: '8px',
+                textDecoration: 'none',
+                fontFamily: 'Space Mono, monospace',
+                fontSize: '0.95rem',
+              }}
+            >
+              Email: theenesanvk@librae.work ✉
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </div>
   );
 }
