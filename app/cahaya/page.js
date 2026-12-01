@@ -453,6 +453,37 @@ export default function CahayaPage() {
         </div>
       </section>
 
+      {/* KATHIR Regional Edition Banner */}
+      <section style={{ padding: '40px 0', background: 'linear-gradient(135deg, rgba(6, 78, 59, 0.4) 0%, #000A1A 100%)', borderTop: '1px solid rgba(16, 185, 129, 0.25)', borderBottom: '1px solid rgba(16, 185, 129, 0.25)' }}>
+        <div className="container" style={{ textAlign: 'center' }}>
+          <div style={{ display: 'inline-flex', padding: '4px 12px', borderRadius: '100px', background: 'rgba(16, 185, 129, 0.15)', border: '1px solid rgba(16, 185, 129, 0.4)', color: '#34D399', fontSize: '0.74rem', fontFamily: 'Space Mono, monospace', fontWeight: 700, marginBottom: '0.75rem' }}>
+            REGIONAL ADAPTATION · INDIA
+          </div>
+          <h4 style={{ fontSize: '1.4rem', fontWeight: 800, color: '#F0F4FF', marginBottom: '0.5rem' }}>
+            Looking for Indian Agricultural &amp; Regional Deployment? Meet KATHIR.
+          </h4>
+          <p style={{ color: '#CBD5E1', fontSize: '0.92rem', maxWidth: '720px', margin: '0 auto 1.25rem', lineHeight: 1.6 }}>
+            <strong>KATHIR</strong> is the sovereign Indian packaging of CAHAYA—retrained specifically on Indian agronomy, monsoon cropping cycles, ICAR standards, and packaged in native vernacular languages (Tamil, Hindi, Telugu, Kannada) for farmers, FPOs, and state agricultural boards.
+          </p>
+          <Link
+            href="/india#kathir"
+            style={{
+              display: 'inline-block',
+              background: '#10B981',
+              color: '#000A1A',
+              fontWeight: 800,
+              padding: '10px 22px',
+              borderRadius: '6px',
+              fontFamily: 'Space Mono, monospace',
+              fontSize: '0.82rem',
+              textDecoration: 'none',
+            }}
+          >
+            Explore KATHIR at the India Hub 🇮🇳 →
+          </Link>
+        </div>
+      </section>
+
       {/* Documentation Link */}
       <section style={{ padding: '40px 0', background: '#000A1A', textAlign: 'center' }}>
         <div className="container">

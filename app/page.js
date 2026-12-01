@@ -775,8 +775,8 @@ export default function HomePage() {
                 link: '/research/agricultural',
               },
               {
-                title: 'AYUSH & Formulation Discovery',
-                desc: 'Unlocking synergistic active compounds in traditional botanical systems with modern computational chemistry.',
+                title: 'AYUSH & Shastric Formulations',
+                desc: 'Validating classical Ayurvedic efficacy with biophysical precision: transdermal PBPK modeling, Hansen solubility skin barrier permeation, and bovine biomaterial scaffolds.',
                 link: '/research/formulations',
               },
               {

@@ -224,8 +224,8 @@ export default function IndiaPage() {
               KATHIR: Intelligence for India&apos;s Land.
             </h2>
 
-            <p style={{ fontSize: '1.05rem', color: '#CBD5E1', lineHeight: 1.7, maxWidth: '800px', marginBottom: '2rem' }}>
-              India has its own unique landscapes, crop rotations, regional languages, monsoon microclimates, and agricultural requirements. <strong>KATHIR</strong> is our planned India-focused adaptation of CAHAYA, translating Earth observation into direct actionable intelligence for Indian farmers, agronomists, and government cooperatives.
+            <p style={{ fontSize: '1.05rem', color: '#CBD5E1', lineHeight: 1.7, maxWidth: '820px', marginBottom: '2rem' }}>
+              <strong>KATHIR</strong> is the sovereign Indian packaging and adaptation of our battle-tested <strong>CAHAYA</strong> Earth observation engine. While powered by the same planetary radar and multispectral core, KATHIR is retrained specifically on Indian agronomy—tailored for local soil taxonomy, monsoon microclimates, Kharif and Rabi crop calendars, and available in native Indian languages (Tamil, Hindi, Telugu, Kannada, and regional vernaculars) for farmers, FPOs, and state agricultural boards.
             </p>
 
             <div style={{
@@ -235,10 +235,10 @@ export default function IndiaPage() {
               marginBottom: '2rem',
             }}>
               {[
-                { title: 'Satellite Land Investigation', desc: 'Sentinel & Cartosat multispectral monitoring across Indian agricultural basins.' },
-                { title: 'Paddy & Kharif/Rabi Cycles', desc: 'Localized models tracking moisture stress, pest outbreaks, and yield forecasting.' },
-                { title: 'Indian Language Interfaces', desc: 'Designed for accessibility in Tamil, Hindi, Telugu, Kannada, and regional vernaculars.' },
-                { title: 'Local Offline Computing', desc: 'Air-gapped edge operation on rural field tablets without high-speed internet dependency.' },
+                { title: 'CAHAYA Planetary Core', desc: 'Sentinel-1/2, Cartosat, and radar multispectral fusion engineered for persistent cloud-penetrating surveillance.' },
+                { title: 'Indian Agronomy Retraining', desc: 'Models tuned for alluvial, black regur, and red soils, monitoring paddy blast, moisture stress, and yield forecasting.' },
+                { title: 'Native Vernacular Interfaces', desc: 'Direct accessibility in Tamil, Hindi, Telugu, Kannada, and other regional languages for local field usability.' },
+                { title: 'Air-Gapped Rural Edge', desc: 'Runs locally on low-cost rural field tablets without requiring continuous high-bandwidth internet connectivity.' },
               ].map((item, idx) => (
                 <div key={idx} style={{
                   background: 'rgba(0, 0, 0, 0.3)',
@@ -262,7 +262,7 @@ export default function IndiaPage() {
               borderTop: '1px solid rgba(255, 255, 255, 0.1)',
             }}>
               <span style={{ fontSize: '0.82rem', color: '#94A3B8', fontFamily: 'Space Mono, monospace' }}>
-                Note: KATHIR localization and packaging will proceed according to institutional requirements and market demand.
+                Engineered by Librae AI Labs Private Limited (DPIIT Certified) for Indian agricultural sovereignty.
               </span>
               <a
                 href="mailto:sreebalajisampath@librae.work?subject=Inquiry%20regarding%20KATHIR"
@@ -361,13 +361,13 @@ export default function IndiaPage() {
             }}>
               <div style={{ fontSize: '1.8rem', marginBottom: '10px' }}>🌿</div>
               <h3 style={{ fontSize: '1.3rem', fontWeight: 700, color: '#F0F4FF', marginBottom: '10px' }}>
-                AYUSH &amp; Formulation Innovation
+                AYUSH &amp; Shastric Formulation Innovation
               </h3>
               <p style={{ fontSize: '0.9rem', color: '#A0B0CC', lineHeight: 1.6, marginBottom: '1.25rem' }}>
-                Discover new possibilities in traditional knowledge. We help AYUSH manufacturers and herbal research institutions investigate synergistic botanical interactions and stability profiles using deep learning chemistry.
+                Validating classical Ayurvedic medicine with biophysical precision. Led from Coimbatore, our computational directorate conducts transdermal PBPK modeling, Hansen solubility stratum corneum simulations, synergistic botanical interaction mapping, and bovine biomaterial scaffold research in collaboration with premier Shastric institutions.
               </p>
               <a
-                href="mailto:theenesanvk@librae.work?subject=AYUSH%20Formulation%20Discovery"
+                href="mailto:theenesanvk@librae.work?cc=sreebalajisampath@librae.work&subject=AYUSH%20Biophysical%20Formulation%20Collaboration"
                 style={{ color: '#38BDF8', fontSize: '0.85rem', fontWeight: 700, textDecoration: 'none', fontFamily: 'Space Mono, monospace' }}
               >
                 Explore Formulation Discovery →
