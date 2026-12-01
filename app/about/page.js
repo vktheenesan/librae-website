@@ -9,19 +9,24 @@ export const metadata = {
 export default function AboutPage() {
   const institutionalMilestones = [
     {
-      badge: '🇲🇾 Malaysian Origin',
+      badge: '🇲🇾 Malaysian Origin & Innovation',
       title: 'Perak & Kuala Lumpur Headquarters',
-      desc: 'Librae AI Labs Sdn. Bhd. incorporated under Co. Reg. No. 202601025362 (1687459-T). Active participant in regional innovation programs including Cradle Fund and Northern Corridor Economic Region (NCER Penang) initiatives.',
+      desc: 'Librae AI Labs Sdn. Bhd. (Co. Reg. 202601025362 · 1687459-T). Cradle Fund MYStartup ED32 Challenge live contestant, featured in the NICE 2026 KLCC Future Entrepreneurs Showcase, and official applicant to the Malaysia Book of Records.',
     },
     {
-      badge: '🇮🇳 India Sovereign Entity',
+      badge: '🇮🇳 India Sovereign Operations',
       title: 'Librae AI Labs Pvt Ltd (DPIIT Certified)',
-      desc: 'Registered under DPIIT (Department for Promotion of Industry and Internal Trade) Startup India (DIPP196884), driving localized agronomic intelligence (KATHIR) and transdermal PBPK biophysical research.',
+      desc: 'Startup India recognized entity (DIPP196884) and StartupTN Grant Awardee. Led by Managing Director Sree Balaji Sampath in collaboration with Tamil Nadu Agricultural University (TNAU) and AVP Coimbatore.',
     },
     {
       badge: '🏆 International Recognition',
-      title: 'Fluxx Leadership Award & NIA AIMspire',
-      desc: 'Selected on the global stage at Okada Manila for breakthroughs in edge AI compute density and zero-water consumption sovereign computing architecture.',
+      title: 'Fluxx Leadership Award & NIA AIMspire Nominee',
+      desc: 'Honored on the global stage at Okada Manila (NIA AIMspire nominee) and winner of Fluxx AI Leadership for breakthrough deterministic edge compute and zero-water sovereign computing architectures.',
+    },
+    {
+      badge: '🌿 National Agronomy & Industry Alignment',
+      title: 'MPOB Formulation & National Pilot Readiness',
+      desc: 'Developing specialized Ganoderma bio-fungicide formulations and Dr. Ganoderma hyperspectral early detection in alignment with Malaysian Palm Oil Board (MPOB) standards, preparing CAHAYA and LENUDA for nationwide adoption.',
     },
   ];
 
@@ -192,7 +197,7 @@ export default function AboutPage() {
                 fontWeight: 700,
                 marginBottom: '1rem',
               }}>
-                Fluxx AI Leadership Winner · NIA AIMspire Nominee
+                Cradle MYStartup ED32 Live Contestant · NICE 2026 KLCC · NIA AIMspire Nominee
               </div>
               <h3 style={{ fontSize: '2.2rem', fontWeight: 900, margin: '0 0 6px', color: '#F8FAFC', letterSpacing: '-0.5px' }}>
                 Theenesan VK Kunjaayappan
@@ -206,7 +211,7 @@ export default function AboutPage() {
             </div>
 
             <p style={{ fontSize: '0.98rem', color: '#CBD5E1', lineHeight: 1.7, margin: 0 }}>
-              Born in Batu Gajah, Perak. Systems architect specializing in deterministic non-drifting machine intelligence, 1.58-bit ternary edge kernels, cellular compute-in-memory SRAM architectures, and spatial physics simulations. Under his technical direction, Librae has advanced breakthroughs in zero-water sovereign computing, air-gapped satellite Earth observation, and biophysical formulation modeling.
+              Born in Batu Gajah, Perak. Systems architect specializing in deterministic non-drifting machine intelligence, 1.58-bit ternary edge kernels, cellular compute-in-memory SRAM architectures, and spatial physics simulations. Under his technical leadership, Librae has advanced breakthroughs in zero-water sovereign computing, air-gapped satellite Earth observation, and biophysical formulation modeling—leading research on specialized Ganoderma formulations in alignment with MPOB standards and preparing CAHAYA and LENUDA for nationwide adoption.
             </p>
 
             <div style={{

@@ -51,7 +51,7 @@ export default function GanodermaPage() {
           margin: '0 auto 2.5rem',
           lineHeight: 1.6,
         }}>
-          Basal Stem Rot quietly destroys oil palms from the inside out, remaining invisible until the canopy suddenly collapses. Dr. Ganoderma uses satellite red-edge light to detect fungal stress up to 12 months early, allowing planters to protect neighboring healthy trees.
+          Basal Stem Rot quietly destroys oil palms from the inside out, remaining invisible until the canopy suddenly collapses. Developed in close alignment with Malaysian Palm Oil Board (MPOB) pathology priorities, Dr. Ganoderma uses satellite red-edge light to detect fungal stress up to 12 months early, allowing planters to protect neighboring healthy trees.
         </p>
 
         <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>

@@ -45,7 +45,7 @@ export default function LenudaPage() {
             margin: '0 auto 2.5rem',
             lineHeight: 1.6,
           }}>
-            LENUDA tracks forest canopy health, carbon absorption, and environmental compliance from orbit with audit-grade mathematical certainty. Every square kilometer of nature is permanently verified, eliminating greenwashing for governments and ESG investors.
+            LENUDA tracks forest canopy health, carbon absorption, and environmental compliance from orbit with audit-grade mathematical certainty. Engineered for nationwide environmental monitoring and institutional ESG auditing, every square kilometer of nature is permanently verified, eliminating greenwashing.
           </p>
           <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
             <a href="https://lenuda.librae.work/Login" target="_blank" rel="noopener noreferrer" className="btn-primary" style={{ background: 'linear-gradient(135deg,#2E8B57,#1E5C3A)', padding: '14px 28px' }}>

@@ -169,10 +169,10 @@ export default function IndiaPage() {
               </div>
               <h4 style={{ fontSize: '1.2rem', color: '#F0F4FF', marginBottom: '4px' }}>Sree Balaji Sampath</h4>
               <div style={{ fontSize: '0.8rem', color: '#D4AF37', fontFamily: 'Space Mono, monospace', marginBottom: '10px' }}>
-                Managing Director · DPIIT (DIPP196884)
+                Managing Director · DPIIT (DIPP196884) · StartupTN Grant Awardee
               </div>
               <p style={{ fontSize: '0.85rem', color: '#A0B0CC', lineHeight: 1.5, marginBottom: '14px' }}>
-                Leading institutional partnerships, agricultural initiatives, scientific research programs, and sovereign technology transfer across the subcontinent.
+                Leading subcontinent operations, StartupTN grant-backed initiatives, and institutional research with Tamil Nadu Agricultural University (TNAU), ATP Coimbatore, and premier Tamil Nadu universities deploying Librae&apos;s computational engine.
               </p>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
                 <a
@@ -350,10 +350,10 @@ export default function IndiaPage() {
             }}>
               <div style={{ fontSize: '1.8rem', marginBottom: '10px' }}>🌾</div>
               <h3 style={{ fontSize: '1.3rem', fontWeight: 700, color: '#F0F4FF', marginBottom: '10px' }}>
-                Paddy &amp; Agricultural Research
+                Paddy &amp; Agricultural Research (TNAU Collaboration)
               </h3>
               <p style={{ fontSize: '0.9rem', color: '#A0B0CC', lineHeight: 1.6, marginBottom: '1.25rem' }}>
-                Better knowledge for the crops that feed India. We investigate challenges in crop nutrition, water optimization, soil salinity, and blast disease, combining botanical chemistry with advanced computational modelling.
+                Better knowledge for the crops that feed India. Working closely with Tamil Nadu Agricultural University (TNAU), we investigate challenges in crop nutrition, water optimization, soil salinity, and blast disease, combining botanical chemistry with advanced computational modelling.
               </p>
               <Link
                 href="/research/agricultural"
@@ -375,7 +375,7 @@ export default function IndiaPage() {
                 Services for Universities &amp; Scientists
               </h3>
               <p style={{ fontSize: '0.9rem', color: '#A0B0CC', lineHeight: 1.6, marginBottom: '1.25rem' }}>
-                Your research deserves the strongest possible foundation. Before committing years to expensive physical trials, researchers can explore feasibility, computational molecular simulations, and candidate formulation screening through Librae.
+                Partnering with universities across Tamil Nadu to run extensive scientific research through Librae&apos;s computational engine. Before committing years to expensive physical trials, researchers simulate molecular physics, candidate formulations, and complex agronomic trials in silico.
               </p>
               <Link
                 href="/research"

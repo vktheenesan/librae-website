@@ -153,7 +153,7 @@ export default function CahayaPage() {
             margin: '0 auto 2.5rem',
             lineHeight: 1.6,
           }}>
-            CAHAYA gives organizations total clarity over their physical territory using satellite radars and 3D terrain simulation. Simply describe what you want in plain language, and the system delivers certified geographic intelligence with zero data leaving your machine.
+            CAHAYA gives organizations total clarity over their physical territory using satellite radars and 3D terrain simulation. Engineered for national-scale land and resource governance, the system delivers certified geographic intelligence with zero data leaving your machine.
           </p>
           <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
             <a href="#download" className="btn-primary" style={{ padding: '14px 28px' }}>
