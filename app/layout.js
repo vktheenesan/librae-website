@@ -29,7 +29,7 @@ export const metadata = {
     'DPIIT deep tech India', 'StartupTN grant awardee', 'Tamil Nadu Agricultural University research',
   ],
   authors: [
-    { name: 'Theenesan VK Kunjaayappan', url: 'https://www.linkedin.com/in/theenesan-kunjaayappan-6bb064270/' },
+    { name: 'Theenesan VK Kunjaayappan', url: 'https://www.linkedin.com/in/theenesanvk/' },
     { name: 'Sree Balaji Sampath', url: 'https://www.linkedin.com/in/sreebalajisampath/' },
   ],
   creator: 'Librae AI Labs Sdn Bhd',

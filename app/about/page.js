@@ -223,7 +223,7 @@ export default function AboutPage() {
               marginTop: '0.5rem',
             }}>
               <a
-                href="https://www.linkedin.com/in/theenesan-kunjaayappan-6bb064270/"
+                href="https://www.linkedin.com/in/theenesanvk/"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{

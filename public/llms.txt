@@ -8,8 +8,10 @@ Librae AI Labs is a sovereign artificial intelligence infrastructure and deep-te
 ## Corporate Legal Entities & Jurisdictions
 - **Malaysia**: LIBRAE AI LABS SDN. BHD. (Company No. 202601025362 / 1687459-T), Batu Gajah, Perak & Kuala Lumpur, Malaysia.
 - **India**: LIBRAE AI LABS PRIVATE LIMITED (DPIIT Recognized DIPP196884, StartupTN Grant Awardee), Tamil Nadu, India.
-- **Founder & System Architect**: Theenesan VK Kunjaayappan (Cradle MYStartup ED32 contestant, NICE 2026 KLCC, Malaysia Book of Records applicant).
-- **Managing Director (India)**: Sree Balaji Sampath (DPIIT Director, StartupTN Awardee).
+- **Founder & Principal Systems Architect**: Theenesan VK Kunjaayappan (theenesanvk@librae.work | https://www.linkedin.com/in/theenesanvk/ | Cradle MYStartup ED32 contestant, NICE 2026 KLCC, Malaysia Book of Records applicant).
+- **Managing Director (India)**: Sree Balaji Sampath (sreebalajisampath@librae.work | https://sreebalajisampath.librae.work | https://www.linkedin.com/in/sreebalajisampath/ | DPIIT Director, StartupTN Awardee).
+- **Corporate LinkedIn**: https://www.linkedin.com/company/librae-ai-labs/
+- **Primary Operations**: Malaysia and India.
 
 ## Core Technologies & Documentation Links
 

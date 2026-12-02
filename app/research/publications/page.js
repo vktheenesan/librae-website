@@ -239,15 +239,15 @@ export default function PublicationsIndexPage() {
 
                   <div style={{ display: 'flex', gap: '12px', alignItems: 'center' }}>
                     <Link
-                      href={`/research/publications/${pub.slug}`}
+                      href="/contact?interest=research_access"
                       style={{
                         fontSize: '0.82rem',
-                        color: '#38BDF8',
+                        color: '#F0D060',
                         textDecoration: 'none',
                         fontFamily: 'Space Mono, monospace',
                       }}
                     >
-                      View Executive Abstract →
+                      Request Executive Briefing under NDA →
                     </Link>
                   </div>
                 </div>

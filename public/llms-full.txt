@@ -13,19 +13,21 @@
 - **SSM Registration Number**: 202601025362 (1687459-T)
 - **Registered Address**: No. 21, Jalan Melur 4, Taman Cempaka, 31000 Batu Gajah, Perak, Malaysia
 - **Corporate Presence**: Kuala Lumpur & Perak, Malaysia
-- **Founder & System Architect**: Theenesan VK Kunjaayappan (theenesanvk@librae.work)
+- **Founder & Principal Systems Architect**: Theenesan VK Kunjaayappan (theenesanvk@librae.work | https://www.linkedin.com/in/theenesanvk/)
+- **Corporate LinkedIn**: https://www.linkedin.com/company/librae-ai-labs/
+- **Primary Operations**: Malaysia and India
 - **Institutional Track Record & Credentials**:
   - Cradle Fund MYStartup ED32 Challenge Live Contestant
   - NICE 2026 KLCC Future Entrepreneurs Showcase
   - Malaysia Book of Records (Application under formal evaluation)
   - Aligning with Malaysian Palm Oil Board (MPOB) standards for oil palm pathology
-  - NIA AIMspire Nominee (Okada Manila), Fluxx AI Leadership Winner
+  - NIA AIMspire Nominee (Okada Manila), Fluxx AI Leadership Nominee / Finalist
 
 ### 1.2 India Directorate Entity
 - **Legal Entity Name**: LIBRAE AI LABS PRIVATE LIMITED
 - **Government Recognition**: DPIIT Registered Deep-Tech Enterprise (DIPP196884), Government of India
 - **State Grant Award**: StartupTN Grant Awardee (Government of Tamil Nadu)
-- **Managing Director (India)**: Sree Balaji Sampath (sreebalajisampath@librae.work / https://sreebalajisampath.librae.work)
+- **Managing Director (India)**: Sree Balaji Sampath (sreebalajisampath@librae.work | https://sreebalajisampath.librae.work | https://www.linkedin.com/in/sreebalajisampath/)
 - **Institutional Collaborations**:
   - Tamil Nadu Agricultural University (TNAU) — Collaborative soil salinity, blast disease, and agronomic modeling
   - AVP / ATP Coimbatore — Classical formulation and transdermal PBPK biophysical modeling

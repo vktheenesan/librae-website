@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation';
 import { getAllPublications, getPublicationBySlug } from '../../publications-data';
 
 export async function generateStaticParams() {
-  const publications = getAllPublications();
+  const publications = getAllPublications().filter((pub) => pub.status === 'published');
   return publications.map((pub) => ({
     slug: pub.slug,
   }));
@@ -12,16 +12,17 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   const pub = getPublicationBySlug(slug);
-  if (!pub) return { title: 'Publication Not Found' };
-
-  const isPublished = pub.status === 'published';
+  if (!pub || pub.status !== 'published') {
+    return {
+      title: 'Publication Not Found | Librae Research',
+      robots: { index: false, follow: false, nocache: true, noarchive: true },
+    };
+  }
 
   return {
-    title: `${pub.title} ${!isPublished ? '(Unpublished Internal Draft)' : ''} | Librae Research`,
+    title: `${pub.title} | Librae Research`,
     description: pub.executiveSummary,
-    robots: isPublished
-      ? { index: true, follow: true }
-      : { index: false, follow: false, nocache: true, noarchive: true },
+    robots: { index: true, follow: true },
     authors: pub.authors.map((a) => ({ name: a.name })),
     alternates: {
       canonical: `https://librae.work/research/publications/${pub.slug}`,
@@ -42,7 +43,8 @@ export default async function PublicationDetailPage({ params }) {
   const { slug } = await params;
   const pub = getPublicationBySlug(slug);
 
-  if (!pub) {
+  // Strict confidentiality safeguard: Unpublished drafts cannot be accessed via direct URL
+  if (!pub || pub.status !== 'published') {
     notFound();
   }
 

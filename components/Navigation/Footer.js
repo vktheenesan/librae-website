@@ -94,7 +94,7 @@ export default function Footer() {
             {/* Official Social Links */}
             <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
               <a
-                href="https://www.linkedin.com/company/librae-adamai/"
+                href="https://www.linkedin.com/company/librae-ai-labs/"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{
@@ -113,7 +113,7 @@ export default function Footer() {
                 LinkedIn: Librae AI Labs ↗
               </a>
               <a
-                href="https://www.linkedin.com/in/theenesan-kunjaayappan-6bb064270/"
+                href="https://www.linkedin.com/in/theenesanvk/"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{
@@ -129,7 +129,26 @@ export default function Footer() {
                   border: '1px solid rgba(240, 208, 96, 0.25)',
                 }}
               >
-                Founder Profile ↗
+                Founder: Theenesan VK ↗
+              </a>
+              <a
+                href="https://sreebalajisampath.librae.work"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '6px',
+                  color: '#34D399',
+                  fontSize: '0.78rem',
+                  textDecoration: 'none',
+                  background: 'rgba(52, 211, 153, 0.08)',
+                  padding: '5px 10px',
+                  borderRadius: '6px',
+                  border: '1px solid rgba(52, 211, 153, 0.25)',
+                }}
+              >
+                MD India: Sree Balaji Sampath ↗
               </a>
             </div>
           </div>

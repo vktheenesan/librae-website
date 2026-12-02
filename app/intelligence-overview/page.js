@@ -12,7 +12,7 @@ const pageJsonLd = {
   "author": {
     "@type": "Person",
     "name": "Theenesan VK Kunjaayappan",
-    "url": "https://www.linkedin.com/in/theenesan-kunjaayappan-6bb064270/"
+    "url": "https://www.linkedin.com/in/theenesanvk/"
   },
   "publisher": {
     "@type": "Organization",
