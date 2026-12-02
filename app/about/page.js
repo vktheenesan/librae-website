@@ -20,8 +20,8 @@ export default function AboutPage() {
     },
     {
       badge: '🏆 International Recognition',
-      title: 'Fluxx Leadership Award & NIA AIMspire Nominee',
-      desc: 'Honored on the global stage at Okada Manila (NIA AIMspire nominee) and winner of Fluxx AI Leadership for breakthrough deterministic edge compute and zero-water sovereign computing architectures.',
+      title: 'Fluxx AI Leadership Award Winner & NIA AIMspire Nominee',
+      desc: 'Winner of the Fluxx AI Leadership Award honored on the global stage at Okada Manila, and Nominee for the National Innovation Agency (NIA) AIMspire deep-tech accelerator in Thailand for breakthrough deterministic edge compute and zero-water sovereign computing architectures.',
     },
     {
       badge: '🌿 National Agronomy & Industry Alignment',
@@ -197,7 +197,7 @@ export default function AboutPage() {
                 fontWeight: 700,
                 marginBottom: '1rem',
               }}>
-                Cradle MYStartup ED32 Live Contestant · NICE 2026 KLCC · NIA AIMspire Nominee
+                Cradle MYStartup ED32 Live Contestant · NICE 2026 KLCC · NIA AIMspire Nominee (Thailand) · Fluxx AI Award (Manila)
               </div>
               <h3 style={{ fontSize: '2.2rem', fontWeight: 900, margin: '0 0 6px', color: '#F8FAFC', letterSpacing: '-0.5px' }}>
                 Theenesan VK Kunjaayappan

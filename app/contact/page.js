@@ -340,19 +340,19 @@ export default function ContactPage() {
                   </div>
                 </div>
 
-                {[
-                  { flag:'🇺🇸', entity:'Librae Inc', loc:'USA Strategic Partnerships', role:'Corporate · Strategic Market Access', color:'#4A9EFF' },
-                  { flag:'🇮🇳', entity:'Librae Pvt Ltd', loc:'Punjab & Haryana', role:'Operations · Research & Tech Development', color:'#2E8B57' },
-                ].map((l,i) => (
-                  <div key={i} className="glass-card" style={{ padding:'1.5rem', display:'flex', gap:'1rem', alignItems:'center' }}>
-                    <div style={{ fontSize:'2rem' }}>{l.flag}</div>
-                    <div>
-                      <h4 style={{ color:l.color, fontSize:'0.95rem', marginBottom:'2px' }}>{l.entity}</h4>
-                      <p style={{ color:'var(--text-muted)', fontSize:'0.8rem' }}>{l.loc}</p>
-                      <p style={{ color:'var(--text-secondary)', fontSize:'0.78rem' }}>{l.role}</p>
+                <div className="glass-card" style={{ padding:'1.5rem', display:'flex', gap:'1rem', alignItems:'flex-start', border: '1px solid rgba(46,139,87,0.3)' }}>
+                  <div style={{ fontSize:'2rem' }}>🇮🇳</div>
+                  <div>
+                    <h4 style={{ color:'#2E8B57', fontSize:'0.95rem', marginBottom:'4px', fontWeight: 700 }}>LIBRAE AI LABS PRIVATE LIMITED</h4>
+                    <p style={{ color:'#94A3B8', fontSize:'0.75rem', fontFamily: 'Space Mono, monospace', marginBottom:'4px' }}>DPIIT Reg. No. DIPP196884 · StartupTN Grant Awardee</p>
+                    <p style={{ color:'var(--text-muted)', fontSize:'0.78rem', marginBottom:'6px' }}>Tamil Nadu, India (Directorate & Deep-Tech Agronomy R&D in collaboration with TNAU)</p>
+                    <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', marginTop: '6px' }}>
+                      <a href="mailto:sreebalajisampath@librae.work" style={{ color: '#38bdf8', fontSize: '0.75rem', fontFamily: 'Space Mono, monospace', textDecoration: 'none' }}>✉ sreebalajisampath@librae.work</a>
+                      <span style={{ color: '#64748B' }}>·</span>
+                      <a href="https://india.librae.work" style={{ color: '#10b981', fontSize: '0.75rem', fontFamily: 'Space Mono, monospace', textDecoration: 'none' }}>🌐 india.librae.work</a>
                     </div>
                   </div>
-                ))}
+                </div>
               </div>
             </div>
           </div>

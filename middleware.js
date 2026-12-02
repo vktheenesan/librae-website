@@ -21,9 +21,28 @@ export function middleware(request) {
   const host = request.headers.get('host') || '';
 
   // ── 1. Subdomain routing for india.librae.work ──
-  if (host.startsWith('india.') && !pathname.startsWith('/api') && !pathname.startsWith('/_next')) {
+  if (host.startsWith('india.')) {
     if (pathname === '/') {
       return NextResponse.rewrite(new URL('/india', request.url));
+    }
+    if (pathname === '/sitemap.xml') {
+      return NextResponse.rewrite(new URL('/api/sitemap/india', request.url));
+    }
+    if (pathname === '/robots.txt') {
+      return NextResponse.rewrite(new URL('/api/robots/india', request.url));
+    }
+  }
+
+  // ── 2. Subdomain routing for lato.librae.work ──
+  if (host.startsWith('lato.')) {
+    if (pathname === '/') {
+      return NextResponse.rewrite(new URL('/lato', request.url));
+    }
+    if (pathname === '/sitemap.xml') {
+      return NextResponse.rewrite(new URL('/api/sitemap/lato', request.url));
+    }
+    if (pathname === '/robots.txt') {
+      return NextResponse.rewrite(new URL('/api/robots/lato', request.url));
     }
   }
 

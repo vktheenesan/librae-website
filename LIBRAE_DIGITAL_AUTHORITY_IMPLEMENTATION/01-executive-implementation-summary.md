@@ -74,7 +74,7 @@ The mandate explicitly prohibited:
   - India Managing Director: Sree Balaji Sampath (DPIIT Director, StartupTN Awardee).
   - Institutional Collaborations: Tamil Nadu Agricultural University (TNAU) and AVP/ATP Coimbatore.
   - Formulation Portfolio: Exactly 14 field-ready tropical soil fertilizer and bio-stimulant formulations.
-  - Accolades: Accurately stated as nominee/finalist (e.g. NIA AIMspire Nominee, Fluxx AI Leadership Nominee/Finalist).
+  - Accolades: Accurately stated as NIA AIMspire Nominee (Thailand) and Fluxx AI Leadership Award Winner (Okada Manila).
 
 ### Workstream 8: Commercial Analytics & Privacy Compliance
 - **Zero-PII Telemetry**: Engineered `lib/analytics.js` and `app/api/telemetry/route.js` with client-side parameter sanitization and server-side IP anonymization (truncating IPv4 to `/24`), complying with Malaysia PDPA 2010, India DPDP Act 2023, and GDPR.

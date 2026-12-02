@@ -49,8 +49,8 @@ This document establishes the verified corporate entity hierarchy, leadership pr
 - **Verified Credentials**:
   - Cradle MYStartup ED32 Contestant
   - NICE 2026 KLCC Innovator
-  - NIA AIMspire Nominee (Okada Manila)
-  - Fluxx AI Leadership Nominee / Finalist
+  - NIA AIMspire Nominee (Thailand)
+  - Fluxx AI Leadership Award Winner (Okada Manila)
   - System Architect of CAHAYA, LENUDA, LIA, LEI, and Dr. Ganoderma
 
 ### 3.2 India Managing Director

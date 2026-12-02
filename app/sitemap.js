@@ -53,7 +53,7 @@ export default function sitemap() {
   try {
     const publications = getAllPublications();
     publicationRoutes = publications
-      .filter((pub) => pub.status === 'published' || pub.status === 'approved')
+      .filter((pub) => pub.status === 'published')
       .map((pub) => ({
         url: `${baseUrl}/research/publications/${pub.slug}`,
         priority: 0.88,
