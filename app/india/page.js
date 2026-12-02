@@ -2,6 +2,7 @@
 import Link from 'next/link';
 import CinematicVisualHero from '@/components/Cinematic/CinematicVisualHero';
 import Breadcrumbs from '@/components/SEO/Breadcrumbs';
+import { trackIndiaInquiry, trackEmailClick } from '@/lib/analytics';
 
 export default function IndiaPage() {
   return (
@@ -111,6 +112,10 @@ export default function IndiaPage() {
             </a>
             <a
               href="mailto:sreebalajisampath@librae.work,theenesanvk@librae.work"
+              onClick={() => {
+                trackEmailClick('india_md', 'sreebalajisampath@librae.work');
+                trackIndiaInquiry('executive_briefing', 'hero_cta');
+              }}
               style={{
                 background: 'rgba(255, 255, 255, 0.05)',
                 color: '#F0F4FF',
@@ -456,6 +461,10 @@ export default function IndiaPage() {
           <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
             <a
               href="mailto:theenesanvk@librae.work?cc=sreebalajisampath@librae.work&subject=Librae%20India%20Executive%20Briefing"
+              onClick={() => {
+                trackEmailClick('founder', 'theenesanvk@librae.work');
+                trackIndiaInquiry('executive_briefing', 'footer_cta');
+              }}
               style={{
                 background: 'linear-gradient(135deg, #D4AF37, #B8860B)',
                 color: '#000A1A',

@@ -1,5 +1,6 @@
 'use client';
 import { useState } from 'react';
+import { trackLatoDashboardClick } from '@/lib/analytics';
 
 export default function UpgradedLatoIntelligenceDemo() {
   const [domain, setDomain] = useState('enterprise-corp.com');
@@ -150,6 +151,7 @@ export default function UpgradedLatoIntelligenceDemo() {
                 href="https://lato.librae.work"
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={() => trackLatoDashboardClick('interactive_demo')}
                 style={{
                   background: '#38BDF8',
                   color: '#000A1A',

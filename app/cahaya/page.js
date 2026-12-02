@@ -6,6 +6,7 @@ import CinematicVisualHero from '@/components/Cinematic/CinematicVisualHero';
 import Breadcrumbs from '@/components/SEO/Breadcrumbs';
 import ProductAEOBlock from '@/components/SEO/ProductAEOBlock';
 import FAQAccordion from '@/components/SEO/FAQAccordion';
+import { trackDocumentDownload } from '@/lib/analytics';
 
 export default function CahayaPage() {
   const [trialForm, setTrialForm] = useState({ name: '', email: '', entity: '' });
@@ -50,6 +51,7 @@ export default function CahayaPage() {
   };
 
   const handleDownload = async (platform, filename) => {
+    trackDocumentDownload(`CAHAYA_${platform}_${filename}`, `/downloads/${filename}`);
     try {
       await fetch('/api/telemetry', {
         method: 'POST',

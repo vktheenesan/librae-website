@@ -1,7 +1,9 @@
+import { Suspense } from 'react';
 import './globals.css';
 import Navigation from '@/components/Navigation/Navigation';
 import Footer from '@/components/Navigation/Footer';
 import BayuChat from '@/components/BayuChat/BayuChat';
+import GoogleAnalytics from '@/components/Analytics/GoogleAnalytics';
 import { buildMasterKnowledgeGraph } from '@/lib/entity-authority';
 
 // ─── SITE METADATA ───────────────────────────────────────────────────────────
@@ -115,31 +117,40 @@ export default function RootLayout({ children }) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(masterJsonLd) }}
         />
 
-        {/* Google Analytics 4 Script Readiness */}
-        {process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID && (
-          <>
-            <script
-              async
-              src={`https://www.googletagmanager.com/gtag/js?id=${process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID}`}
-            />
-            <script
-              dangerouslySetInnerHTML={{
-                __html: `
-                  window.dataLayer = window.dataLayer || [];
-                  function gtag(){dataLayer.push(arguments);}
-                  gtag('js', new Date());
-                  gtag('config', '${process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID}', {
-                    page_path: window.location.pathname,
-                    anonymize_ip: true,
-                    cookie_flags: 'SameSite=None;Secure'
-                  });
-                `,
-              }}
-            />
-          </>
-        )}
+        {/* Google Analytics 4 (Production Domains: librae.work, india.librae.work) */}
+        <script
+          async
+          src="https://www.googletagmanager.com/gtag/js?id=G-2NBMCP7ZZN"
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+
+              // Environment isolation guard: disable GA4 on non-production hosts
+              var hostname = window.location.hostname;
+              var isProd = (hostname === 'librae.work' || hostname === 'india.librae.work' || hostname === 'lato.librae.work' || (hostname.endsWith('.librae.work') && !hostname.includes('preview')));
+              var isDebug = window.location.search.indexOf('debug_mode=true') !== -1;
+              if (!isProd && !isDebug) {
+                window['ga-disable-G-2NBMCP7ZZN'] = true;
+              }
+
+              // Base configuration: send_page_view: false to prevent duplicate page views with client SPA router
+              gtag('config', 'G-2NBMCP7ZZN', {
+                send_page_view: false,
+                anonymize_ip: true,
+                cookie_flags: 'SameSite=None;Secure'
+              });
+            `,
+          }}
+        />
       </head>
       <body>
+        <Suspense fallback={null}>
+          <GoogleAnalytics />
+        </Suspense>
         <Navigation />
         <main>{children}</main>
         <Footer />

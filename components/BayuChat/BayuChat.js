@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useRef, useEffect, useCallback } from 'react';
+import { trackBayuInteraction } from '@/lib/analytics';
 import styles from './BayuChat.module.css';
 
 export default function BayuChat() {
@@ -32,6 +33,9 @@ export default function BayuChat() {
     setMessages((prev) => [...prev, userMsg]);
     setInput('');
     setIsLoading(true);
+
+    // Track interaction anonymously (ZERO conversation text, ZERO PII)
+    trackBayuInteraction('message_sent', { source: 'floating_widget' });
 
     try {
       const res = await fetch('/api/chat', {
@@ -82,7 +86,12 @@ export default function BayuChat() {
       {/* Floating Toggle Button */}
       <button
         className={`${styles.floatingBtn} ${isOpen ? styles.floatingBtnOpen : ''}`}
-        onClick={() => setIsOpen(!isOpen)}
+        onClick={() => {
+          if (!isOpen) {
+            trackBayuInteraction('session_start', { source: 'floating_widget' });
+          }
+          setIsOpen(!isOpen);
+        }}
         aria-label={isOpen ? 'Close BAYU chat' : 'Open BAYU chat'}
       >
         {isOpen ? (

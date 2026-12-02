@@ -1,5 +1,6 @@
 'use client';
 import Link from 'next/link';
+import { trackDocumentDownload } from '@/lib/analytics';
 
 export default function DocsPage() {
   return (
@@ -131,7 +132,13 @@ export default function DocsPage() {
             </p>
 
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1.5rem', marginBottom: '2rem' }}>
-              <a href="/whitepapers/LIBRAE_CAHAYA_Executive_Summary.pdf" download="LIBRAE_CAHAYA_Executive_Summary.pdf" className="glass-card" style={{ padding: '1.75rem', display: 'flex', gap: '1.25rem', alignItems: 'start', textDecoration: 'none', border: '1px solid rgba(212,175,55,0.3)', transition: 'border-color 0.2s' }}>
+              <a
+                href="/whitepapers/LIBRAE_CAHAYA_Executive_Summary.pdf"
+                download="LIBRAE_CAHAYA_Executive_Summary.pdf"
+                onClick={() => trackDocumentDownload('LIBRAE_CAHAYA_Executive_Summary.pdf', '/whitepapers/LIBRAE_CAHAYA_Executive_Summary.pdf')}
+                className="glass-card"
+                style={{ padding: '1.75rem', display: 'flex', gap: '1.25rem', alignItems: 'start', textDecoration: 'none', border: '1px solid rgba(212,175,55,0.3)', transition: 'border-color 0.2s' }}
+              >
                 <div style={{ fontSize: '2rem' }}>🌴</div>
                 <div>
                   <h4 style={{ color: '#D4AF37', fontSize: '1.05rem', marginBottom: '0.4rem', fontWeight: 700 }}>CAHAYA Executive White Paper (PDF)</h4>
@@ -142,7 +149,13 @@ export default function DocsPage() {
                 </div>
               </a>
 
-              <a href="/whitepapers/LIBRAE_CAHAYA_Empirical_Benchmark_Report.pdf" download="LIBRAE_CAHAYA_Empirical_Benchmark_Report.pdf" className="glass-card" style={{ padding: '1.75rem', display: 'flex', gap: '1.25rem', alignItems: 'start', textDecoration: 'none', border: '1px solid rgba(56,189,248,0.3)', transition: 'border-color 0.2s' }}>
+              <a
+                href="/whitepapers/LIBRAE_CAHAYA_Empirical_Benchmark_Report.pdf"
+                download="LIBRAE_CAHAYA_Empirical_Benchmark_Report.pdf"
+                onClick={() => trackDocumentDownload('LIBRAE_CAHAYA_Empirical_Benchmark_Report.pdf', '/whitepapers/LIBRAE_CAHAYA_Empirical_Benchmark_Report.pdf')}
+                className="glass-card"
+                style={{ padding: '1.75rem', display: 'flex', gap: '1.25rem', alignItems: 'start', textDecoration: 'none', border: '1px solid rgba(56,189,248,0.3)', transition: 'border-color 0.2s' }}
+              >
                 <div style={{ fontSize: '2rem' }}>📊</div>
                 <div>
                   <h4 style={{ color: '#38bdf8', fontSize: '1.05rem', marginBottom: '0.4rem', fontWeight: 700 }}>16-Test Empirical Benchmark Report (PDF)</h4>
@@ -153,7 +166,13 @@ export default function DocsPage() {
                 </div>
               </a>
 
-              <a href="/whitepapers/LIBRAE_LEI_Executive_Technical_Whitepaper.pdf" download="LIBRAE_LEI_Executive_Technical_Whitepaper.pdf" className="glass-card" style={{ padding: '1.75rem', display: 'flex', gap: '1.25rem', alignItems: 'start', textDecoration: 'none', border: '1px solid rgba(16,185,129,0.3)', transition: 'border-color 0.2s' }}>
+              <a
+                href="/whitepapers/LIBRAE_LEI_Executive_Technical_Whitepaper.pdf"
+                download="LIBRAE_LEI_Executive_Technical_Whitepaper.pdf"
+                onClick={() => trackDocumentDownload('LIBRAE_LEI_Executive_Technical_Whitepaper.pdf', '/whitepapers/LIBRAE_LEI_Executive_Technical_Whitepaper.pdf')}
+                className="glass-card"
+                style={{ padding: '1.75rem', display: 'flex', gap: '1.25rem', alignItems: 'start', textDecoration: 'none', border: '1px solid rgba(16,185,129,0.3)', transition: 'border-color 0.2s' }}
+              >
                 <div style={{ fontSize: '2rem' }}>🛸</div>
                 <div>
                   <h4 style={{ color: '#10b981', fontSize: '1.05rem', marginBottom: '0.4rem', fontWeight: 700 }}>LEI Embedded Drone Intelligence (PDF)</h4>
@@ -164,7 +183,13 @@ export default function DocsPage() {
                 </div>
               </a>
 
-              <a href="/whitepapers/LIBRAE_LIA_Executive_Master_White_Paper.pdf" download="LIBRAE_LIA_Executive_Master_White_Paper.pdf" className="glass-card" style={{ padding: '1.75rem', display: 'flex', gap: '1.25rem', alignItems: 'start', textDecoration: 'none', border: '1px solid rgba(168,85,247,0.3)', transition: 'border-color 0.2s' }}>
+              <a
+                href="/whitepapers/LIBRAE_LIA_Executive_Master_White_Paper.pdf"
+                download="LIBRAE_LIA_Executive_Master_White_Paper.pdf"
+                onClick={() => trackDocumentDownload('LIBRAE_LIA_Executive_Master_White_Paper.pdf', '/whitepapers/LIBRAE_LIA_Executive_Master_White_Paper.pdf')}
+                className="glass-card"
+                style={{ padding: '1.75rem', display: 'flex', gap: '1.25rem', alignItems: 'start', textDecoration: 'none', border: '1px solid rgba(168,85,247,0.3)', transition: 'border-color 0.2s' }}
+              >
                 <div style={{ fontSize: '2rem' }}>🛡️</div>
                 <div>
                   <h4 style={{ color: '#a855f7', fontSize: '1.05rem', marginBottom: '0.4rem', fontWeight: 700 }}>LIA Cyber-Immunity Master Blueprint (PDF)</h4>

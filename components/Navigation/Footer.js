@@ -1,5 +1,8 @@
+'use client';
+
 import Link from 'next/link';
 import Image from 'next/image';
+import { trackLinkedInClick, trackEmailClick } from '@/lib/analytics';
 
 export default function Footer() {
   return (
@@ -97,6 +100,7 @@ export default function Footer() {
                 href="https://www.linkedin.com/company/librae-ai-labs/"
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={() => trackLinkedInClick('corporate', 'https://www.linkedin.com/company/librae-ai-labs/')}
                 style={{
                   display: 'inline-flex',
                   alignItems: 'center',
@@ -116,6 +120,7 @@ export default function Footer() {
                 href="https://www.linkedin.com/in/theenesanvk/"
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={() => trackLinkedInClick('founder', 'https://www.linkedin.com/in/theenesanvk/')}
                 style={{
                   display: 'inline-flex',
                   alignItems: 'center',
@@ -135,6 +140,7 @@ export default function Footer() {
                 href="https://sreebalajisampath.librae.work"
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={() => trackLinkedInClick('india_md', 'https://sreebalajisampath.librae.work')}
                 style={{
                   display: 'inline-flex',
                   alignItems: 'center',
@@ -221,7 +227,7 @@ export default function Footer() {
               <p style={{ color: '#64748B', fontSize: '0.74rem', marginBottom: '4px', fontFamily: 'Space Mono, monospace' }}>
                 Founder &amp; Principal Systems Architect
               </p>
-              <a href="mailto:theenesanvk@librae.work" style={{ color: '#38BDF8', fontSize: '0.82rem', textDecoration: 'none', fontFamily: 'Space Mono, monospace' }}>
+              <a href="mailto:theenesanvk@librae.work" onClick={() => trackEmailClick('founder', 'theenesanvk@librae.work')} style={{ color: '#38BDF8', fontSize: '0.82rem', textDecoration: 'none', fontFamily: 'Space Mono, monospace' }}>
                 theenesanvk@librae.work
               </a>
             </div>
@@ -233,7 +239,7 @@ export default function Footer() {
               <p style={{ color: '#64748B', fontSize: '0.74rem', marginBottom: '4px', fontFamily: 'Space Mono, monospace' }}>
                 Managing Director, Librae India
               </p>
-              <a href="https://sreebalajisampath.librae.work" target="_blank" rel="noopener noreferrer" style={{ color: '#10B981', fontSize: '0.82rem', textDecoration: 'none', fontFamily: 'Space Mono, monospace' }}>
+              <a href="https://sreebalajisampath.librae.work" target="_blank" rel="noopener noreferrer" onClick={() => trackLinkedInClick('india_md', 'https://sreebalajisampath.librae.work')} style={{ color: '#10B981', fontSize: '0.82rem', textDecoration: 'none', fontFamily: 'Space Mono, monospace' }}>
                 sreebalajisampath.librae.work ↗
               </a>
             </div>
@@ -242,7 +248,7 @@ export default function Footer() {
               <p style={{ color: '#64748B', fontSize: '0.74rem', marginBottom: '2px', fontFamily: 'Space Mono, monospace' }}>
                 HR &amp; Corporate Administration
               </p>
-              <a href="mailto:hr@librae.work" style={{ color: '#F0D060', fontSize: '0.82rem', textDecoration: 'none', fontFamily: 'Space Mono, monospace' }}>
+              <a href="mailto:hr@librae.work" onClick={() => trackEmailClick('general', 'hr@librae.work')} style={{ color: '#F0D060', fontSize: '0.82rem', textDecoration: 'none', fontFamily: 'Space Mono, monospace' }}>
                 hr@librae.work
               </a>
             </div>

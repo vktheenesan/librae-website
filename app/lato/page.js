@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import UpgradedLatoIntelligenceDemo from '@/components/Interactive/UpgradedLatoIntelligenceDemo';
+import LatoPortalLink from '@/components/Interactive/LatoPortalLink';
 import CinematicVisualHero from '@/components/Cinematic/CinematicVisualHero';
 import Breadcrumbs from '@/components/SEO/Breadcrumbs';
 import ProductAEOBlock from '@/components/SEO/ProductAEOBlock';
@@ -127,10 +128,8 @@ export default function LatoPage() {
         </p>
 
         <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-          <a
-            href="https://lato.librae.work"
-            target="_blank"
-            rel="noopener noreferrer"
+          <LatoPortalLink
+            sourcePage="lato_hero"
             style={{
               background: '#38BDF8',
               color: '#020611',
@@ -142,7 +141,7 @@ export default function LatoPage() {
             }}
           >
             Launch LATO Portal (lato.librae.work) ↗
-          </a>
+          </LatoPortalLink>
           <Link
             href="/contact"
             style={{
