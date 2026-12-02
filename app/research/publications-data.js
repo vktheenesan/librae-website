@@ -2,15 +2,18 @@
  * Research & Intelligence Publication Registry
  * Programme ID: LIBRAE-DAI-001
  * 
- * Publication Governance Rules:
- * 1. Proprietary internal discovery capability (LSDE) blueprints remain protected.
+ * Publication Governance & Disclosure Rules:
+ * 1. Proprietary internal discovery capability (LSDE) blueprints remain strictly protected.
  * 2. Explicitly distinguishes:
  *    - 'Computational Simulation / In-Silico'
  *    - 'Mathematical Proof'
  *    - 'Empirical Benchmark'
  *    - 'Field Validation'
  *    - 'Commercial Deployment'
- * 3. Status flags: 'approved' | 'published' | 'draft' (drafts excluded from public sitemaps).
+ * 3. Status flags:
+ *    - 'published': Formally approved by management and authorized for public release / citation / sitemaps.
+ *    - 'unpublished_draft': Internal working paper or preprint undergoing editorial, patent, or management review.
+ *      Exempted from public sitemap indexing and search engine crawl.
  */
 
 export const PUBLICATIONS = [
@@ -18,10 +21,11 @@ export const PUBLICATIONS = [
     slug: 'se3-lie-group-manifold-spatial-reasoning',
     title: 'Decoupled SE(3) Lie Group Manifold Geometry for Zero-Drift Spatial Invariance',
     shortTitle: 'Decoupled SE(3) Spatial Invariance',
-    publicationType: 'Technical White Paper',
-    status: 'published',
-    verificationLevel: 'Mathematical Proof & In-Silico Software Simulation',
-    datePublished: '2026-04-15',
+    publicationType: 'Technical White Paper (Internal Draft)',
+    status: 'unpublished_draft',
+    embargoStatus: 'INTERNAL DRAFT — PENDING FORMAL MANAGEMENT AUTHORIZATION',
+    verificationLevel: 'Mathematical Derivation & In-Silico Software Simulation',
+    datePublished: null,
     dateModified: '2026-11-20',
     authors: [
       {
@@ -39,8 +43,8 @@ export const PUBLICATIONS = [
     ],
     methodology: 'Pure algebraic tensor decomposition validated through reproducible NumPy and C++ benchmark routines against synthetic and Sentinel-1/2 coordinate datums.',
     relatedTechnologies: ['CAHAYA', 'LEI'],
-    doi: '10.5281/zenodo.librae.se3.2026',
-    citation: 'Kunjaayappan, T. VK (2026). Decoupled SE(3) Lie Group Manifold Geometry for Zero-Drift Spatial Invariance. Librae AI Labs Technical White Paper Series, LIB-WP-2026-01.',
+    doi: null, // Pending formal institutional registry issuance
+    citation: 'Kunjaayappan, T. VK (Draft). Decoupled SE(3) Lie Group Manifold Geometry for Zero-Drift Spatial Invariance. Librae AI Labs Research Registry.',
     coverImage: '/media/cahaya-satellite-earth.jpg',
     tags: ['SE(3) Lie Groups', 'Geospatial AI', 'Zero Drift', 'Manifold Geometry'],
   },
@@ -48,10 +52,11 @@ export const PUBLICATIONS = [
     slug: 'hyperspectral-red-edge-ganoderma-detection',
     title: 'Early Detection of Basal Stem Rot in Elaeis guineensis via Multispectral Red-Edge Reflectance',
     shortTitle: 'Early Red-Edge Ganoderma Diagnostics',
-    publicationType: 'Research Brief',
-    status: 'published',
+    publicationType: 'Research Brief (Internal Draft)',
+    status: 'unpublished_draft',
+    embargoStatus: 'INTERNAL DRAFT — PENDING FORMAL MANAGEMENT AUTHORIZATION',
     verificationLevel: 'Empirical Remote Sensing & MPOB Pathology Benchmark Alignment',
-    datePublished: '2026-07-22',
+    datePublished: null,
     dateModified: '2026-11-25',
     authors: [
       {
@@ -72,8 +77,8 @@ export const PUBLICATIONS = [
     ],
     methodology: 'Calibrated radiometric drone multispectral sensors and Sentinel-2 Level-2A imagery correlated against ground-truth pathology inspections across commercial plantation blocks in Perak and Johor.',
     relatedTechnologies: ['Dr. Ganoderma', 'LENUDA'],
-    doi: '10.5281/zenodo.librae.ganoderma.2026',
-    citation: 'Librae Agricultural Directorate (2026). Early Detection of Basal Stem Rot via Multispectral Red-Edge Reflectance. Librae Technical Brief Series, LIB-TB-2026-04.',
+    doi: null, // Pending formal institutional registry issuance
+    citation: 'Librae Agricultural Directorate (Draft). Early Detection of Basal Stem Rot via Multispectral Red-Edge Reflectance. Librae Technical Brief Series.',
     coverImage: '/media/dr-ganoderma-palm.jpg',
     tags: ['Oil Palm Pathology', 'Ganoderma boninense', 'Red-Edge NDVI', 'MPOB Standards'],
   },
@@ -81,10 +86,11 @@ export const PUBLICATIONS = [
     slug: 'transdermal-pbpk-modeling-ayush-biophysics',
     title: 'In-Silico Physiologically Based Pharmacokinetic (PBPK) Modeling of Classical Shastric Formulations',
     shortTitle: 'PBPK Modeling of Classical Formulations',
-    publicationType: 'Technical Brief',
-    status: 'published',
+    publicationType: 'Technical Brief (Internal Draft)',
+    status: 'unpublished_draft',
+    embargoStatus: 'INTERNAL DRAFT — PENDING FORMAL MANAGEMENT AUTHORIZATION',
     verificationLevel: 'In-Silico Computational Biophysics Simulation',
-    datePublished: '2026-09-10',
+    datePublished: null,
     dateModified: '2026-11-28',
     authors: [
       {
@@ -106,8 +112,8 @@ export const PUBLICATIONS = [
     ],
     methodology: 'Multi-compartment ODE pharmacokinetic simulations and molecular interaction modeling conducted on Librae computational engine using validated physiological tissue parameters.',
     relatedTechnologies: ['AYUSH Biophysics', 'Librae India Directorate'],
-    doi: '10.5281/zenodo.librae.ayush.2026',
-    citation: 'Sampath, S. B. et al. (2026). In-Silico PBPK Modeling of Classical Shastric Formulations. Librae India Research Series, LIB-IN-2026-02.',
+    doi: null, // Pending formal institutional registry issuance
+    citation: 'Sampath, S. B. et al. (Draft). In-Silico PBPK Modeling of Classical Shastric Formulations. Librae India Research Series.',
     coverImage: '/media/biophysics-ayush-formulation.jpg',
     tags: ['PBPK Modeling', 'Transdermal Biophysics', 'Ayurvedic Science', 'In-Silico Screening'],
   },
@@ -115,10 +121,11 @@ export const PUBLICATIONS = [
     slug: 'sub-20us-ternary-simd-drone-fusion',
     title: 'Sub-20µs Kernel Latency Multi-Modal Drone Sensor Fusion Using 1.58-Bit SIMD Quantization',
     shortTitle: 'Ternary SIMD Drone Sensor Fusion',
-    publicationType: 'Engineering Insight',
-    status: 'published',
+    publicationType: 'Engineering Insight (Internal Draft)',
+    status: 'unpublished_draft',
+    embargoStatus: 'INTERNAL DRAFT — PENDING FORMAL MANAGEMENT AUTHORIZATION',
     verificationLevel: 'Hardware Benchmark on ARM64 Embedded NPU',
-    datePublished: '2026-10-05',
+    datePublished: null,
     dateModified: '2026-11-29',
     authors: [
       {
@@ -136,8 +143,8 @@ export const PUBLICATIONS = [
     ],
     methodology: 'Benchmarked on quad-core ARM Cortex-A76 and embedded NPU silicon executing simultaneous Livox LiDAR point clouds and FLIR thermal camera inputs.',
     relatedTechnologies: ['LEI', 'Librae Synapse'],
-    doi: '10.5281/zenodo.librae.simd.2026',
-    citation: 'Kunjaayappan, T. VK (2026). Sub-20µs Kernel Latency Multi-Modal Drone Sensor Fusion Using 1.58-Bit SIMD Quantization. Librae Engineering Insights, LIB-ENG-2026-03.',
+    doi: null, // Pending formal institutional registry issuance
+    citation: 'Kunjaayappan, T. VK (Draft). Sub-20µs Kernel Latency Multi-Modal Drone Sensor Fusion Using 1.58-Bit SIMD Quantization. Librae Engineering Insights.',
     coverImage: '/media/lei-drone.jpg',
     tags: ['Edge AI', '1.58-bit Ternary SIMD', 'Sensor Fusion', 'Robotics'],
   },
@@ -145,6 +152,10 @@ export const PUBLICATIONS = [
 
 export function getAllPublications() {
   return PUBLICATIONS;
+}
+
+export function getPublishedPublications() {
+  return PUBLICATIONS.filter((p) => p.status === 'published');
 }
 
 export function getPublicationBySlug(slug) {

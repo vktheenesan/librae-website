@@ -174,12 +174,13 @@ Librae has engineered **14 production-ready fertilizer and soil solutions** spec
 - **URL**: https://librae.work/research/formulations
 
 ### 4.3 Research Publications & Technical Preprints
-Public scientific publications, methodology reports, and open benchmark datasets are cataloged at:
-- **Repository URL**: https://librae.work/research/publications
-- **Initial Releases**:
-  - `LIB-PUB-2026-001`: Deterministic Execution Security in Autonomous AI Systems (LIA Engine Benchmark)
-  - `LIB-PUB-2026-002`: Pre-Symptomatic Detection of Ganoderma boninense Using Red-Edge Hyperspectral Indices
-  - `LIB-PUB-2026-003`: 1.58-Bit Ternary Quantization for Edge Spatial Reasoning in Sub-1.5W Robotics (LEI Architecture)
+Scientific preprints, technical white papers, and engineering briefs are currently undergoing internal peer review and formal management authorization prior to public release. Institutional research partners may request technical briefs under mutual non-disclosure agreements:
+- **Research Registry**: https://librae.work/research/publications
+- **Preprints in Review (Pre-Disclosure)**:
+  - `LIB-WP-2026-01`: Decoupled SE(3) Lie Group Manifold Geometry for Zero-Drift Spatial Invariance
+  - `LIB-TB-2026-04`: Early Detection of Basal Stem Rot via Multispectral Red-Edge Reflectance
+  - `LIB-IN-2026-02`: In-Silico PBPK Modeling of Classical Shastric Formulations
+  - `LIB-ENG-2026-03`: Sub-20µs Kernel Latency Multi-Modal Drone Sensor Fusion Using 1.58-Bit SIMD Quantization
 
 ---
 

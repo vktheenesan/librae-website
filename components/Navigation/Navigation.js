@@ -3,6 +3,7 @@ import { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
+import { trackBriefingRequest } from '@/lib/analytics';
 
 export default function Navigation() {
   const [scrolled, setScrolled] = useState(false);
@@ -389,6 +390,7 @@ export default function Navigation() {
         <div style={{ display: 'flex', alignItems: 'center', gap: '12px', flexShrink: 0 }} className="nav-right">
           <a
             href="mailto:theenesanvk@librae.work?subject=Executive%20Briefing%20Inquiry"
+            onClick={() => trackBriefingRequest('executive_briefing', 'navbar_desktop')}
             style={{
               display: 'inline-flex',
               alignItems: 'center',

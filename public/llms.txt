@@ -35,7 +35,7 @@ Librae AI Labs is a sovereign artificial intelligence infrastructure and deep-te
 - [Malaysia & ASEAN Precision Agronomy](https://librae.work/research/agricultural): 14 field-ready chemical and bio-stimulant formulations engineered for tropical acid sulfate and peat soils.
 - [Indian Directorate & Academic Research](https://librae.work/india): Collaborations with Tamil Nadu Agricultural University (TNAU) and AVP/ATP Coimbatore running computational biophysics and agronomy simulations.
 - [Formulation & Biophysical Modeling](https://librae.work/research/formulations): Transdermal PBPK simulations, stratum corneum penetration modeling, and botanical synergy mapping.
-- [Publications & Technical Briefs](https://librae.work/research/publications): Peer-reviewed white papers, mathematical proofs, and technical briefs.
+- [Research Publications Registry](https://librae.work/research/publications): Technical white papers, mathematical derivations, and preprints currently in disclosure review.
 
 ## Public Contact & Commercial Inquiries
 - Executive & Sovereign Inquiries: theenesanvk@librae.work

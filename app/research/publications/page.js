@@ -2,9 +2,9 @@ import Link from 'next/link';
 import { getAllPublications } from '../publications-data';
 
 export const metadata = {
-  title: 'Research & Technical Publications | White Papers & Engineering Insights',
+  title: 'Research & Technical Publications | Scientific Preprints & Architecture Briefs',
   description:
-    'Official peer-reviewed technical white papers, engineering insights, and scientific briefs from Librae AI Labs. Derivations in SE(3) manifold geometry, agricultural remote sensing, and in-silico biophysics.',
+    'Technical white papers, engineering insights, and scientific research registry from Librae AI Labs. Derivations in SE(3) manifold geometry, agricultural remote sensing, ternary SIMD quantization, and in-silico biophysics.',
   keywords: [
     'Librae research publications',
     'SE(3) Lie group white paper',
@@ -17,7 +17,7 @@ export const metadata = {
     canonical: 'https://librae.work/research/publications',
   },
   openGraph: {
-    title: 'Librae Research & Technical Publications | Peer-Reviewed White Papers',
+    title: 'Librae Research & Technical Publications | Scientific White Papers',
     description:
       'Official technical white papers and scientific briefs from Librae AI Labs across manifold geometry, precision agronomy, and computational biophysics.',
     url: 'https://librae.work/research/publications',
@@ -26,9 +26,9 @@ export const metadata = {
 };
 
 export default function PublicationsIndexPage() {
-  const publications = getAllPublications().filter(
-    (p) => p.status === 'published' || p.status === 'approved'
-  );
+  const allPubs = getAllPublications();
+  const publishedPubs = allPubs.filter((p) => p.status === 'published');
+  const draftPubs = allPubs.filter((p) => p.status !== 'published');
 
   return (
     <div style={{ background: '#020611', color: '#F8FAFC', minHeight: '100vh', paddingTop: '100px' }}>
@@ -49,7 +49,7 @@ export default function PublicationsIndexPage() {
             fontWeight: 700,
             marginBottom: '1.5rem',
           }}>
-            LIBRAE KNOWLEDGE ARCHITECTURE · PEER-VERIFIED BRIEFS
+            LIBRAE KNOWLEDGE ARCHITECTURE · RESEARCH REGISTRY
           </div>
           <h1 style={{ fontSize: 'clamp(2.4rem, 5vw, 4rem)', fontWeight: 900, letterSpacing: '-0.02em', lineHeight: 1.15, marginBottom: '1.5rem' }}>
             Original Research &amp; Technical Insights
@@ -70,7 +70,7 @@ export default function PublicationsIndexPage() {
                 textDecoration: 'none',
               }}
             >
-              Commission Joint Academic Research →
+              Request Institutional Research Briefing
             </Link>
             <Link
               href="/research"
@@ -85,107 +85,175 @@ export default function PublicationsIndexPage() {
                 textDecoration: 'none',
               }}
             >
-              Explore Discovery Hub
+              Explore Discovery Directorate
             </Link>
           </div>
         </div>
       </section>
 
       {/* Publications Grid */}
-      <section style={{ maxWidth: '1100px', margin: '0 auto', padding: '80px 1.5rem' }}>
-        <div style={{ display: 'flex', flexDirection: 'column', gap: '2.5rem' }}>
-          {publications.map((pub) => (
-            <article
-              key={pub.slug}
-              style={{
-                background: 'rgba(255, 255, 255, 0.02)',
-                border: '1px solid rgba(255, 255, 255, 0.08)',
-                borderRadius: '16px',
-                padding: '2.5rem',
-                transition: 'border-color 0.3s ease',
-              }}
-            >
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '12px', marginBottom: '1rem' }}>
-                <div style={{ display: 'flex', gap: '10px', alignItems: 'center', flexWrap: 'wrap' }}>
-                  <span style={{
-                    fontSize: '0.75rem',
-                    fontFamily: 'Space Mono, monospace',
-                    background: 'rgba(56, 189, 248, 0.15)',
-                    color: '#38BDF8',
-                    padding: '4px 10px',
-                    borderRadius: '6px',
-                    fontWeight: 700,
-                  }}>
-                    {pub.publicationType.toUpperCase()}
-                  </span>
-                  <span style={{
-                    fontSize: '0.75rem',
-                    fontFamily: 'Space Mono, monospace',
-                    background: 'rgba(16, 185, 129, 0.12)',
-                    color: '#10B981',
-                    border: '1px solid rgba(16, 185, 129, 0.25)',
-                    padding: '4px 10px',
-                    borderRadius: '6px',
-                  }}>
-                    {pub.verificationLevel}
-                  </span>
-                </div>
-                <time dateTime={pub.datePublished} style={{ fontSize: '0.85rem', color: '#64748B', fontFamily: 'Space Mono, monospace' }}>
-                  Published: {pub.datePublished}
-                </time>
-              </div>
-
-              <h2 style={{ fontSize: 'clamp(1.4rem, 2.5vw, 1.8rem)', fontWeight: 800, marginBottom: '1rem' }}>
-                <Link
-                  href={`/research/publications/${pub.slug}`}
-                  style={{ color: '#F8FAFC', textDecoration: 'none' }}
-                >
-                  {pub.title}
-                </Link>
-              </h2>
-
-              <p style={{ color: '#94A3B8', fontSize: '1rem', lineHeight: 1.7, marginBottom: '1.5rem' }}>
-                {pub.executiveSummary}
-              </p>
-
-              <div style={{
-                background: 'rgba(0, 0, 0, 0.3)',
-                border: '1px solid rgba(255, 255, 255, 0.05)',
-                borderRadius: '10px',
-                padding: '1rem 1.25rem',
-                marginBottom: '1.5rem',
-              }}>
-                <div style={{ fontSize: '0.8rem', fontWeight: 700, color: '#CBD5E1', marginBottom: '8px', textTransform: 'uppercase', letterSpacing: '1px' }}>
-                  Key Findings &amp; Core Contribution
-                </div>
-                <ul style={{ margin: 0, paddingLeft: '1.25rem', color: '#94A3B8', fontSize: '0.9rem', lineHeight: 1.6 }}>
-                  {pub.keyFindings.map((finding, idx) => (
-                    <li key={idx} style={{ marginBottom: '4px' }}>{finding}</li>
-                  ))}
-                </ul>
-              </div>
-
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1rem' }}>
-                <div style={{ fontSize: '0.85rem', color: '#64748B' }}>
-                  Authors: {pub.authors.map((a) => a.name).join(', ')}
-                </div>
-                <Link
-                  href={`/research/publications/${pub.slug}`}
+      <section style={{ maxWidth: '1100px', margin: '0 auto', padding: '60px 1.5rem 100px' }}>
+        {/* Published Section if any */}
+        {publishedPubs.length > 0 && (
+          <div style={{ marginBottom: '4rem' }}>
+            <h2 style={{ fontSize: '1.5rem', fontWeight: 800, marginBottom: '2rem', color: '#38BDF8' }}>
+              Published White Papers &amp; Benchmarks
+            </h2>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '2.5rem' }}>
+              {publishedPubs.map((pub) => (
+                <article
+                  key={pub.slug}
                   style={{
-                    color: '#38BDF8',
-                    fontSize: '0.9rem',
-                    fontWeight: 700,
-                    textDecoration: 'none',
-                    display: 'inline-flex',
-                    alignItems: 'center',
-                    gap: '6px',
+                    background: 'rgba(255, 255, 255, 0.02)',
+                    border: '1px solid rgba(255, 255, 255, 0.08)',
+                    borderRadius: '16px',
+                    padding: '2.5rem',
                   }}
                 >
-                  Read Full Technical Paper →
-                </Link>
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '12px', marginBottom: '1rem' }}>
+                    <div style={{ display: 'flex', gap: '10px', alignItems: 'center', flexWrap: 'wrap' }}>
+                      <span style={{ fontSize: '0.75rem', fontFamily: 'Space Mono, monospace', background: 'rgba(56, 189, 248, 0.15)', color: '#38BDF8', padding: '4px 10px', borderRadius: '6px', fontWeight: 700 }}>
+                        {pub.publicationType.toUpperCase()}
+                      </span>
+                      <span style={{ fontSize: '0.75rem', fontFamily: 'Space Mono, monospace', background: 'rgba(16, 185, 129, 0.12)', color: '#10B981', border: '1px solid rgba(16, 185, 129, 0.25)', padding: '4px 10px', borderRadius: '6px' }}>
+                        {pub.verificationLevel}
+                      </span>
+                    </div>
+                    <time dateTime={pub.datePublished} style={{ fontSize: '0.85rem', color: '#64748B', fontFamily: 'Space Mono, monospace' }}>
+                      Published: {pub.datePublished}
+                    </time>
+                  </div>
+                  <h3 style={{ fontSize: '1.6rem', fontWeight: 800, marginBottom: '1rem' }}>
+                    <Link href={`/research/publications/${pub.slug}`} style={{ color: '#F8FAFC', textDecoration: 'none' }}>
+                      {pub.title}
+                    </Link>
+                  </h3>
+                  <p style={{ color: '#94A3B8', fontSize: '1rem', lineHeight: 1.7, marginBottom: '1.5rem' }}>
+                    {pub.executiveSummary}
+                  </p>
+                </article>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {/* Forthcoming / Under Disclosure Review Section */}
+        <div>
+          <div style={{
+            background: 'rgba(212, 175, 55, 0.05)',
+            border: '1px solid rgba(212, 175, 55, 0.25)',
+            borderRadius: '12px',
+            padding: '20px 24px',
+            marginBottom: '2.5rem',
+            display: 'flex',
+            alignItems: 'center',
+            gap: '16px',
+            flexWrap: 'wrap',
+          }}>
+            <div style={{ fontSize: '1.5rem' }}>🔬</div>
+            <div style={{ flex: 1, minWidth: '260px' }}>
+              <div style={{ color: '#F0D060', fontWeight: 700, fontSize: '0.95rem', fontFamily: 'Space Mono, monospace', marginBottom: '4px' }}>
+                RESEARCH DISCLOSURE PIPELINE · EDITORIAL &amp; PEER REVIEW
               </div>
-            </article>
-          ))}
+              <p style={{ color: '#94A3B8', fontSize: '0.88rem', margin: 0, lineHeight: 1.6 }}>
+                The following technical white papers and empirical briefs represent active research programs within Librae AI Labs. Full manuscripts are undergoing internal patent clearance, management authorization, and journal review. Institutional researchers and partners may request pre-publication executive summaries under mutual non-disclosure agreements.
+              </p>
+            </div>
+            <Link
+              href="/contact?interest=research_access"
+              style={{
+                background: 'rgba(212, 175, 55, 0.15)',
+                border: '1px solid rgba(212, 175, 55, 0.4)',
+                color: '#F0D060',
+                padding: '8px 16px',
+                borderRadius: '6px',
+                fontSize: '0.82rem',
+                fontFamily: 'Space Mono, monospace',
+                fontWeight: 700,
+                textDecoration: 'none',
+                whiteSpace: 'nowrap',
+              }}
+            >
+              Request Access under NDA →
+            </Link>
+          </div>
+
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '2rem' }}>
+            {draftPubs.map((pub) => (
+              <article
+                key={pub.slug}
+                style={{
+                  background: 'rgba(255, 255, 255, 0.015)',
+                  border: '1px solid rgba(255, 255, 255, 0.06)',
+                  borderRadius: '14px',
+                  padding: '2rem',
+                  position: 'relative',
+                }}
+              >
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '12px', marginBottom: '1rem' }}>
+                  <div style={{ display: 'flex', gap: '8px', alignItems: 'center', flexWrap: 'wrap' }}>
+                    <span style={{
+                      fontSize: '0.72rem',
+                      fontFamily: 'Space Mono, monospace',
+                      background: 'rgba(245, 158, 11, 0.12)',
+                      color: '#FBBF24',
+                      border: '1px solid rgba(245, 158, 11, 0.3)',
+                      padding: '3px 8px',
+                      borderRadius: '4px',
+                      fontWeight: 700,
+                    }}>
+                      UNDER REVIEW
+                    </span>
+                    <span style={{
+                      fontSize: '0.72rem',
+                      fontFamily: 'Space Mono, monospace',
+                      background: 'rgba(148, 163, 184, 0.1)',
+                      color: '#94A3B8',
+                      padding: '3px 8px',
+                      borderRadius: '4px',
+                    }}>
+                      {pub.verificationLevel}
+                    </span>
+                  </div>
+                  <span style={{ fontSize: '0.78rem', color: '#64748B', fontFamily: 'Space Mono, monospace' }}>
+                    Registry Code: {pub.citation.split(' ').pop()}
+                  </span>
+                </div>
+
+                <h3 style={{ fontSize: '1.35rem', fontWeight: 800, marginBottom: '0.75rem', color: '#F8FAFC' }}>
+                  {pub.title}
+                </h3>
+
+                <p style={{ color: '#94A3B8', fontSize: '0.95rem', lineHeight: 1.65, marginBottom: '1.25rem' }}>
+                  {pub.executiveSummary}
+                </p>
+
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '12px', borderTop: '1px solid rgba(255, 255, 255, 0.04)', paddingTop: '1rem' }}>
+                  <div style={{ display: 'flex', gap: '6px', flexWrap: 'wrap' }}>
+                    {pub.tags.map((tag) => (
+                      <span key={tag} style={{ fontSize: '0.72rem', color: '#64748B', background: 'rgba(255,255,255,0.03)', padding: '2px 8px', borderRadius: '4px' }}>
+                        #{tag}
+                      </span>
+                    ))}
+                  </div>
+
+                  <div style={{ display: 'flex', gap: '12px', alignItems: 'center' }}>
+                    <Link
+                      href={`/research/publications/${pub.slug}`}
+                      style={{
+                        fontSize: '0.82rem',
+                        color: '#38BDF8',
+                        textDecoration: 'none',
+                        fontFamily: 'Space Mono, monospace',
+                      }}
+                    >
+                      View Executive Abstract →
+                    </Link>
+                  </div>
+                </div>
+              </article>
+            ))}
+          </div>
         </div>
       </section>
     </div>

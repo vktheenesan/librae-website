@@ -14,9 +14,14 @@ export async function generateMetadata({ params }) {
   const pub = getPublicationBySlug(slug);
   if (!pub) return { title: 'Publication Not Found' };
 
+  const isPublished = pub.status === 'published';
+
   return {
-    title: `${pub.title} | Librae Research`,
+    title: `${pub.title} ${!isPublished ? '(Unpublished Internal Draft)' : ''} | Librae Research`,
     description: pub.executiveSummary,
+    robots: isPublished
+      ? { index: true, follow: true }
+      : { index: false, follow: false, nocache: true, noarchive: true },
     authors: pub.authors.map((a) => ({ name: a.name })),
     alternates: {
       canonical: `https://librae.work/research/publications/${pub.slug}`,
@@ -135,6 +140,29 @@ export default async function PublicationDetailPage({ params }) {
 
         {/* Paper Header */}
         <header style={{ marginBottom: '3rem', borderBottom: '1px solid rgba(255,255,255,0.08)', paddingBottom: '2.5rem' }}>
+          {pub.status !== 'published' && (
+            <div style={{
+              background: 'rgba(239, 68, 68, 0.08)',
+              border: '1px solid rgba(239, 68, 68, 0.35)',
+              borderRadius: '8px',
+              padding: '12px 16px',
+              marginBottom: '1.5rem',
+              display: 'flex',
+              alignItems: 'center',
+              gap: '12px',
+            }}>
+              <span style={{ fontSize: '1.2rem' }}>⚠️</span>
+              <div>
+                <strong style={{ color: '#F87171', fontSize: '0.85rem', display: 'block', fontFamily: 'Space Mono, monospace' }}>
+                  CONFIDENTIAL INTERNAL DRAFT · EMBARGOED
+                </strong>
+                <p style={{ margin: '4px 0 0', fontSize: '0.8rem', color: '#94A3B8', lineHeight: 1.5 }}>
+                  This research manuscript is an unpublished working paper currently undergoing internal review, patent clearance, and management authorization. It is not released for public citation, external crawling, or commercial reliance.
+                </p>
+              </div>
+            </div>
+          )}
+
           <div style={{ display: 'flex', gap: '10px', alignItems: 'center', flexWrap: 'wrap', marginBottom: '1.25rem' }}>
             <span style={{
               fontSize: '0.75rem',

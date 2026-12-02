@@ -1,9 +1,18 @@
 /**
- * AI Discoverability Benchmark Engine (50 Queries)
+ * Internal Knowledge Readiness & Machine Manifest Coverage Audit (50 Queries)
  * Programme ID: LIBRAE-DAI-001
  * 
- * Tests and benchmarks entity visibility, factual accuracy, and citation attribution
- * across 25 Branded and 25 Unbranded search / AEO discovery queries.
+ * AUDIT SCOPE & METHODOLOGY NOTE:
+ * This script measures INTERNAL KNOWLEDGE COVERAGE within Librae's public machine-readable
+ * knowledge manifests (llms.txt and llms-full.txt) and sitemap. It evaluates whether the
+ * vocabulary, technical terms, entity relationships, and factual claims necessary to answer
+ * 25 Branded and 25 Unbranded questions are authoritatively present and properly attributed.
+ * 
+ * IMPORTANT LIMITATION:
+ * This test evaluates internal document readiness ONLY. It does NOT query live external AI
+ * models (e.g. ChatGPT Search, Google Gemini, Perplexity, Claude Web, or Grok).
+ * Real-world external discovery rates and hallucination rates in live AI search engines
+ * can only be measured via external post-deployment probing across live third-party endpoints.
  */
 
 import fs from 'fs';
@@ -65,15 +74,12 @@ const benchmarkQueries = [
   { id: 'U25', type: 'unbranded', category: 'Make In India Tech', query: 'DPIIT recognized deep tech startups collaborating with Tamil Nadu agricultural institutes' },
 ];
 
-/**
- * Knowledge Base Verification Index
- * Validates whether the public platform files (llms.txt, publications, and sitemap)
- * contain authoritative, machine-readable answers with proper attribution.
- */
-function runBenchmark() {
-  console.log('================================================================');
-  console.log('PROGRAMME LIBRAE-DAI-001: 50-QUERY AI DISCOVERABILITY BENCHMARK');
-  console.log('================================================================\n');
+function runKnowledgeCoverageAudit() {
+  console.log('========================================================================');
+  console.log('PROGRAMME LIBRAE-DAI-001: INTERNAL KNOWLEDGE MANIFEST COVERAGE AUDIT');
+  console.log('Scope: Public Knowledge Base (llms.txt, llms-full.txt, and Sitemap)');
+  console.log('Note: Evaluates local machine-readability readiness, NOT live external AI results.');
+  console.log('========================================================================\n');
 
   const cwd = process.cwd();
   const llmsPath = path.join(cwd, 'public', 'llms.txt');
@@ -85,77 +91,68 @@ function runBenchmark() {
   const sitemapContent = fs.existsSync(sitemapPath) ? fs.readFileSync(sitemapPath, 'utf8') : '';
 
   const results = [];
-  let brandedPass = 0;
-  let unbrandedPass = 0;
+  let brandedCovered = 0;
+  let unbrandedCovered = 0;
 
   for (const item of benchmarkQueries) {
     const queryLower = item.query.toLowerCase();
     const queryTerms = queryLower.split(' ').filter(w => w.length > 3);
 
-    // Evaluate against knowledge corpus
-    let matchesInShort = 0;
     let matchesInFull = 0;
-
     for (const term of queryTerms) {
-      if (llmsContent.toLowerCase().includes(term)) matchesInShort++;
       if (llmsFullContent.toLowerCase().includes(term)) matchesInFull++;
     }
 
-    const shortMatchRatio = matchesInShort / (queryTerms.length || 1);
     const fullMatchRatio = matchesInFull / (queryTerms.length || 1);
-    const hasAuthoritativeCoverage = fullMatchRatio >= 0.6;
+    const isAdequatelyCovered = fullMatchRatio >= 0.6;
 
-    if (item.type === 'branded' && hasAuthoritativeCoverage) brandedPass++;
-    if (item.type === 'unbranded' && hasAuthoritativeCoverage) unbrandedPass++;
-
-    // Hallucination safeguard check
-    let hallucinationRisk = 'LOW';
-    if (item.id === 'B10' && llmsFullContent.includes('airspace surveillance') && !llmsFullContent.includes('cyber threat observatory')) {
-      hallucinationRisk = 'HIGH - LATO IDENTITY CONFLICT';
-    }
+    if (item.type === 'branded' && isAdequatelyCovered) brandedCovered++;
+    if (item.type === 'unbranded' && isAdequatelyCovered) unbrandedCovered++;
 
     results.push({
       id: item.id,
       type: item.type,
       category: item.category,
       query: item.query,
-      coverage_score: Math.round(fullMatchRatio * 100),
-      machine_discoverable: hasAuthoritativeCoverage,
-      hallucination_risk: hallucinationRisk,
-      attribution_target: item.type === 'branded' ? 'https://librae.work' : 'https://librae.work/research',
+      internal_coverage_score: Math.round(fullMatchRatio * 100),
+      manifest_readiness: isAdequatelyCovered ? 'ADEQUATE' : 'NEEDS_EXPANSION',
+      canonical_destination: item.type === 'branded' ? 'https://librae.work' : 'https://librae.work/research',
     });
   }
 
   const summary = {
+    audit_type: 'Internal Machine-Readable Knowledge Manifest Coverage',
+    external_live_testing_conducted: false,
+    disclaimer: 'This audit measures static document readiness in llms-full.txt. Real-world external discovery rates vary across proprietary AI indexers and require live probing post-deployment.',
     total_queries: benchmarkQueries.length,
     branded_queries: 25,
-    branded_discoverable: brandedPass,
-    branded_pass_rate: `${Math.round((brandedPass / 25) * 100)}%`,
+    branded_manifest_coverage_count: brandedCovered,
+    branded_manifest_coverage_rate: `${Math.round((brandedCovered / 25) * 100)}%`,
     unbranded_queries: 25,
-    unbranded_discoverable: unbrandedPass,
-    unbranded_pass_rate: `${Math.round((unbrandedPass / 25) * 100)}%`,
-    overall_discoverability: `${Math.round(((brandedPass + unbrandedPass) / 50) * 100)}%`,
-    llms_manifest_size_bytes: llmsFullContent.length,
-    sitemap_indexed_routes_count: (sitemapContent.match(/url:/g) || []).length,
+    unbranded_manifest_coverage_count: unbrandedCovered,
+    unbranded_manifest_coverage_rate: `${Math.round((unbrandedCovered / 25) * 100)}%`,
+    overall_manifest_coverage_rate: `${Math.round(((brandedCovered + unbrandedCovered) / 50) * 100)}%`,
+    manifest_file_size_bytes: llmsFullContent.length,
+    indexed_routes_in_sitemap: (sitemapContent.match(/url:/g) || []).length,
     timestamp: new Date().toISOString(),
   };
 
-  console.log('BENCHMARK SUMMARY:');
-  console.log('----------------------------------------------------------------');
-  console.log(`Branded Knowledge Discoverability:   ${summary.branded_pass_rate} (${brandedPass}/25)`);
-  console.log(`Unbranded Commercial Discoverability: ${summary.unbranded_pass_rate} (${unbrandedPass}/25)`);
-  console.log(`Overall Machine Knowledge Index:     ${summary.overall_discoverability} (${brandedPass + unbrandedPass}/50)`);
-  console.log(`Authoritative Manifest Size:         ${(summary.llms_manifest_size_bytes / 1024).toFixed(2)} KB`);
-  console.log('----------------------------------------------------------------\n');
+  console.log('INTERNAL AUDIT RESULTS:');
+  console.log('------------------------------------------------------------------------');
+  console.log(`Branded Questions Documented in Manifest:   ${summary.branded_manifest_coverage_rate} (${brandedCovered}/25)`);
+  console.log(`Unbranded Topics Documented in Manifest:   ${summary.unbranded_manifest_coverage_rate} (${unbrandedCovered}/25)`);
+  console.log(`Overall Manifest Subject Matter Coverage:  ${summary.overall_manifest_coverage_rate} (${brandedCovered + unbrandedCovered}/50)`);
+  console.log(`Authoritative Manifest Size:               ${(summary.manifest_file_size_bytes / 1024).toFixed(2)} KB`);
+  console.log('------------------------------------------------------------------------\n');
 
   const report = {
     summary,
     queries: results,
   };
 
-  const outputPath = path.join(cwd, 'scripts', 'benchmark-results.json');
+  const outputPath = path.join(cwd, 'scripts', 'internal-knowledge-readiness-report.json');
   fs.writeFileSync(outputPath, JSON.stringify(report, null, 2));
-  console.log(`Full empirical benchmark report saved to: ${outputPath}`);
+  console.log(`Internal readiness audit report saved to: ${outputPath}`);
 }
 
-runBenchmark();
+runKnowledgeCoverageAudit();
