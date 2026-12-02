@@ -1,6 +1,7 @@
 'use client';
 import Link from 'next/link';
 import CinematicVisualHero from '@/components/Cinematic/CinematicVisualHero';
+import Breadcrumbs from '@/components/SEO/Breadcrumbs';
 
 export default function IndiaPage() {
   return (
@@ -29,6 +30,13 @@ export default function IndiaPage() {
         }} />
 
         <div className="container" style={{ position: 'relative', zIndex: 1 }}>
+          <div style={{ marginBottom: '1.5rem' }}>
+            <Breadcrumbs items={[
+              { name: 'Home', url: '/' },
+              { name: 'India Hub (DPIIT)', url: '/india' },
+            ]} />
+          </div>
+
           {/* Institutional DPIIT Recognition Badge */}
           <div style={{
             display: 'inline-flex',
@@ -49,7 +57,7 @@ export default function IndiaPage() {
               textTransform: 'uppercase',
               fontWeight: 700,
             }}>
-              LIBRAE AI LABS PRIVATE LIMITED · DPIIT CERTIFIED
+              LIBRAE AI LABS PRIVATE LIMITED · DPIIT RECOGNIZED
             </span>
           </div>
 
@@ -59,9 +67,9 @@ export default function IndiaPage() {
             lineHeight: 1.15,
             marginBottom: '1.5rem',
             fontFamily: 'Outfit, sans-serif',
-            maxWidth: '920px',
+            maxWidth: '960px',
           }}>
-            INDIA&apos;S NEXT GREAT DISCOVERY COULD BEGIN HERE.
+            Your next great discovery could begin before your first laboratory experiment.
           </h1>
 
           <p style={{
@@ -78,10 +86,10 @@ export default function IndiaPage() {
             color: '#A0B0CC',
             fontSize: '1.08rem',
             lineHeight: 1.8,
-            maxWidth: '720px',
+            maxWidth: '740px',
             marginBottom: '2.5rem',
           }}>
-            Librae brings advanced computing, agricultural intelligence, and scientific discovery closer to the researchers, businesses, and institutions developing India&apos;s sovereign technological future.
+            Librae AI Labs Private Limited bridges high-performance computational biophysics and spatial agronomy with India&apos;s premier universities, agricultural boards, and pharmaceutical innovators. By simulating molecular kinetics and satellite crop health in-silico, we accelerate discoveries before capital is committed to wet labs.
           </p>
 
           <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>

@@ -1,0 +1,517 @@
+{
+  "summary": {
+    "total_queries": 50,
+    "branded_queries": 25,
+    "branded_discoverable": 25,
+    "branded_pass_rate": "100%",
+    "unbranded_queries": 25,
+    "unbranded_discoverable": 25,
+    "unbranded_pass_rate": "100%",
+    "overall_discoverability": "100%",
+    "llms_manifest_size_bytes": 16451,
+    "sitemap_indexed_routes_count": 26,
+    "timestamp": "2026-12-02T06:51:26.198Z"
+  },
+  "queries": [
+    {
+      "id": "B01",
+      "type": "branded",
+      "category": "Entity Identity",
+      "query": "What is Librae AI Labs and where is it headquartered?",
+      "coverage_score": 80,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work"
+    },
+    {
+      "id": "B02",
+      "type": "branded",
+      "category": "Leadership",
+      "query": "Who is the founder and principal architect of Librae AI Labs?",
+      "coverage_score": 60,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work"
+    },
+    {
+      "id": "B03",
+      "type": "branded",
+      "category": "Regional Entity",
+      "query": "What is the corporate structure of Librae in India and who leads it?",
+      "coverage_score": 83,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work"
+    },
+    {
+      "id": "B04",
+      "type": "branded",
+      "category": "Security Architecture",
+      "query": "What does Librae LIA do and how does deterministic interdiction work?",
+      "coverage_score": 86,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work"
+    },
+    {
+      "id": "B05",
+      "type": "branded",
+      "category": "Edge Computing",
+      "query": "What is Librae LEI and what are its power and quantization specs?",
+      "coverage_score": 83,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work"
+    },
+    {
+      "id": "B06",
+      "type": "branded",
+      "category": "Autonomous Systems",
+      "query": "What is Librae Synapse and how does it coordinate drone swarms?",
+      "coverage_score": 86,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work"
+    },
+    {
+      "id": "B07",
+      "type": "branded",
+      "category": "Silicon Hardware",
+      "query": "What is the Librae Sovereign Computer and how does it eliminate the memory bus?",
+      "coverage_score": 88,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work"
+    },
+    {
+      "id": "B08",
+      "type": "branded",
+      "category": "Cryptographic Rails",
+      "query": "What is Librae TARA and how does it verify real-world trade events?",
+      "coverage_score": 75,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work"
+    },
+    {
+      "id": "B09",
+      "type": "branded",
+      "category": "Earth Observation",
+      "query": "What is CAHAYA and why is it air-gapped?",
+      "coverage_score": 67,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work"
+    },
+    {
+      "id": "B10",
+      "type": "branded",
+      "category": "Cyber Defense",
+      "query": "What is LATO and what is its specific identity at Librae?",
+      "coverage_score": 83,
+      "machine_discoverable": true,
+      "hallucination_risk": "HIGH - LATO IDENTITY CONFLICT",
+      "attribution_target": "https://librae.work"
+    },
+    {
+      "id": "B11",
+      "type": "branded",
+      "category": "Land Intelligence",
+      "query": "What is Librae LENUDA and how does it support EUDR compliance?",
+      "coverage_score": 86,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work"
+    },
+    {
+      "id": "B12",
+      "type": "branded",
+      "category": "Agronomy",
+      "query": "What is Dr. Ganoderma and what disease does it detect in oil palm?",
+      "coverage_score": 86,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work"
+    },
+    {
+      "id": "B13",
+      "type": "branded",
+      "category": "Regional Agronomy",
+      "query": "What is KATHIR and how is it related to CAHAYA in India?",
+      "coverage_score": 60,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work"
+    },
+    {
+      "id": "B14",
+      "type": "branded",
+      "category": "Energy Storage",
+      "query": "What is Librae Energy and what battery chemistry does it simulate?",
+      "coverage_score": 88,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work"
+    },
+    {
+      "id": "B15",
+      "type": "branded",
+      "category": "Scientific Engine",
+      "query": "What is the Librae Universal Computational Engine?",
+      "coverage_score": 60,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work"
+    },
+    {
+      "id": "B16",
+      "type": "branded",
+      "category": "Biophysics Research",
+      "query": "What research does Librae conduct with AVP Coimbatore on AYUSH formulations?",
+      "coverage_score": 78,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work"
+    },
+    {
+      "id": "B17",
+      "type": "branded",
+      "category": "Fertilizer Formulations",
+      "query": "How many production-ready agricultural formulations does Librae have for Malaysia and ASEAN?",
+      "coverage_score": 78,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work"
+    },
+    {
+      "id": "B18",
+      "type": "branded",
+      "category": "AI Agent",
+      "query": "What is Librae BAYU and what is its role on the platform?",
+      "coverage_score": 83,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work"
+    },
+    {
+      "id": "B19",
+      "type": "branded",
+      "category": "Data Sovereignty",
+      "query": "Can Librae systems run entirely on-premise without US cloud dependencies?",
+      "coverage_score": 71,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work"
+    },
+    {
+      "id": "B20",
+      "type": "branded",
+      "category": "Empirical Verification",
+      "query": "How does Librae distinguish physical field validation from computer simulations?",
+      "coverage_score": 89,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work"
+    },
+    {
+      "id": "B21",
+      "type": "branded",
+      "category": "Institutional Accreditation",
+      "query": "Is Librae recognized by DPIIT in India and Cradle in Malaysia?",
+      "coverage_score": 67,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work"
+    },
+    {
+      "id": "B22",
+      "type": "branded",
+      "category": "Contact & Briefing",
+      "query": "How can enterprise and defense clients request a briefing with Librae AI Labs?",
+      "coverage_score": 75,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work"
+    },
+    {
+      "id": "B23",
+      "type": "branded",
+      "category": "Research Publications",
+      "query": "Where does Librae publish its scientific preprints and technical reports?",
+      "coverage_score": 88,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work"
+    },
+    {
+      "id": "B24",
+      "type": "branded",
+      "category": "Machine Readable",
+      "query": "Does Librae provide an llms.txt knowledge manifest for AI systems?",
+      "coverage_score": 100,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work"
+    },
+    {
+      "id": "B25",
+      "type": "branded",
+      "category": "Competitive Moat",
+      "query": "How does Librae position itself relative to Palantir and ESRI?",
+      "coverage_score": 100,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work"
+    },
+    {
+      "id": "U01",
+      "type": "unbranded",
+      "category": "AI Safety",
+      "query": "Deterministic sub-millisecond AI execution security for defense systems",
+      "coverage_score": 100,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work/research"
+    },
+    {
+      "id": "U02",
+      "type": "unbranded",
+      "category": "Edge AI",
+      "query": "Ultra-low power ternary 1.58 bit edge spatial reasoning hardware",
+      "coverage_score": 100,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work/research"
+    },
+    {
+      "id": "U03",
+      "type": "unbranded",
+      "category": "Drone Swarms",
+      "query": "Decentralized peer-to-peer drone swarm coordinator without central ground station",
+      "coverage_score": 100,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work/research"
+    },
+    {
+      "id": "U04",
+      "type": "unbranded",
+      "category": "Data Center Energy",
+      "query": "In-memory computing SRAM architecture to eliminate von Neumann bottleneck",
+      "coverage_score": 100,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work/research"
+    },
+    {
+      "id": "U05",
+      "type": "unbranded",
+      "category": "Data Center Cooling",
+      "query": "Zero water evaporation data center computing architecture",
+      "coverage_score": 100,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work/research"
+    },
+    {
+      "id": "U06",
+      "type": "unbranded",
+      "category": "Trade Settlement",
+      "query": "Cryptographic trade finance settlement with satellite and IoT sensory verification",
+      "coverage_score": 100,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work/research"
+    },
+    {
+      "id": "U07",
+      "type": "unbranded",
+      "category": "Earth Observation",
+      "query": "Air-gapped satellite Earth observation desktop software for defense and sovereign territory",
+      "coverage_score": 78,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work/research"
+    },
+    {
+      "id": "U08",
+      "type": "unbranded",
+      "category": "Cyber Threat Intelligence",
+      "query": "Sovereign cyber threat intelligence observatory dark web breach reconnaissance",
+      "coverage_score": 100,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work/research"
+    },
+    {
+      "id": "U09",
+      "type": "unbranded",
+      "category": "EUDR Compliance",
+      "query": "Sovereign land ledger for EU Deforestation Regulation geolocation audit trails",
+      "coverage_score": 75,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work/research"
+    },
+    {
+      "id": "U10",
+      "type": "unbranded",
+      "category": "Plantation Disease",
+      "query": "Early pre-symptomatic Ganoderma boninense basal stem rot detection in oil palm",
+      "coverage_score": 88,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work/research"
+    },
+    {
+      "id": "U11",
+      "type": "unbranded",
+      "category": "Indian Agriculture",
+      "query": "Sovereign Indian satellite soil moisture and crop blast prediction platform",
+      "coverage_score": 100,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work/research"
+    },
+    {
+      "id": "U12",
+      "type": "unbranded",
+      "category": "Battery Research",
+      "query": "Solid state non-flammable mineral battery electrolyte computational simulation",
+      "coverage_score": 88,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work/research"
+    },
+    {
+      "id": "U13",
+      "type": "unbranded",
+      "category": "Biophysics AYUSH",
+      "query": "Computational PBPK modeling and Hansen solubility for classical Ayurvedic formulations",
+      "coverage_score": 88,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work/research"
+    },
+    {
+      "id": "U14",
+      "type": "unbranded",
+      "category": "Tropical Soils",
+      "query": "Production-ready slow release NPK and bio-stimulant formulations for oxisols and ultisols",
+      "coverage_score": 86,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work/research"
+    },
+    {
+      "id": "U15",
+      "type": "unbranded",
+      "category": "Sovereign Cloud",
+      "query": "Southeast Asian sovereign AI platform alternative to Palantir and ESRI",
+      "coverage_score": 100,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work/research"
+    },
+    {
+      "id": "U16",
+      "type": "unbranded",
+      "category": "Autonomous Defense",
+      "query": "Air-gapped target classification and autonomous perimeter monitoring",
+      "coverage_score": 100,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work/research"
+    },
+    {
+      "id": "U17",
+      "type": "unbranded",
+      "category": "Carbon Verification",
+      "query": "Verifiable cryptographic carbon credit canopy biomass measurement software",
+      "coverage_score": 100,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work/research"
+    },
+    {
+      "id": "U18",
+      "type": "unbranded",
+      "category": "Reversible Computing",
+      "query": "Reversible logic computing breaking Landauer dissipation limit",
+      "coverage_score": 86,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work/research"
+    },
+    {
+      "id": "U19",
+      "type": "unbranded",
+      "category": "Multi-Spectral Agronomy",
+      "query": "Drone and satellite multi-spectral vegetation indices for tropical agriculture",
+      "coverage_score": 100,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work/research"
+    },
+    {
+      "id": "U20",
+      "type": "unbranded",
+      "category": "Maritime Telemetry",
+      "query": "Maritime vessel berth tracking linked to smart contract automated escrow release",
+      "coverage_score": 90,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work/research"
+    },
+    {
+      "id": "U21",
+      "type": "unbranded",
+      "category": "Transdermal Absorption",
+      "query": "In-silico molecular skin permeability simulation for herbal bioactive compounds",
+      "coverage_score": 100,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work/research"
+    },
+    {
+      "id": "U22",
+      "type": "unbranded",
+      "category": "Edge Vision",
+      "query": "Sub-2W thermal and optical drone payload edge AI processor",
+      "coverage_score": 100,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work/research"
+    },
+    {
+      "id": "U23",
+      "type": "unbranded",
+      "category": "Mesh Communications",
+      "query": "Bandwidth-constrained mesh network protocol for autonomous UAV swarms",
+      "coverage_score": 100,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work/research"
+    },
+    {
+      "id": "U24",
+      "type": "unbranded",
+      "category": "Industrial Agronomy Malaysia",
+      "query": "Malaysian agritech computational soil and fertilizer research laboratories",
+      "coverage_score": 71,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work/research"
+    },
+    {
+      "id": "U25",
+      "type": "unbranded",
+      "category": "Make In India Tech",
+      "query": "DPIIT recognized deep tech startups collaborating with Tamil Nadu agricultural institutes",
+      "coverage_score": 73,
+      "machine_discoverable": true,
+      "hallucination_risk": "LOW",
+      "attribution_target": "https://librae.work/research"
+    }
+  ]
+}

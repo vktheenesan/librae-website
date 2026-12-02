@@ -1,5 +1,6 @@
 'use client';
 import { useState, useEffect, useRef } from 'react';
+import { trackFormSubmissionSuccess, trackEvent } from '@/lib/analytics';
 
 const interests = [
   'Librae Sovereign Computer & Silicon',
@@ -58,6 +59,7 @@ export default function ContactPage() {
       });
       if (!res.ok) throw new Error('Transmission failed');
       setSubmitted(true);
+      trackFormSubmissionSuccess(form.interest || 'general_inquiry', form.region || 'global');
     } catch (err) {
       setErrorMsg('Failed to send secure transmission. Please check your network connection.');
     } finally {
@@ -73,6 +75,7 @@ export default function ContactPage() {
     setChatInput('');
     setMessages(prev => [...prev, { role: 'user', text: userText }]);
     setChatLoading(true);
+    trackEvent('chat_interaction_initiated', { source: 'contact_page_bayu', message_length: userText.length });
 
     try {
       const res = await fetch('/api/chat', {

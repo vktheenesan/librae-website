@@ -1,11 +1,29 @@
 import Link from 'next/link';
+import Breadcrumbs from '@/components/SEO/Breadcrumbs';
 
 export const metadata = {
   title: 'Technology Transfer | Librae AI Labs Research Directorate',
-  description: 'Commercializing sovereign research into industrial applications, patent licensing, and high-tech manufacturing across ASEAN and India.',
+  description:
+    'Commercializing sovereign research into industrial applications, patent licensing, and high-tech manufacturing across ASEAN and India.',
+  alternates: {
+    canonical: 'https://librae.work/research/transfer',
+  },
+  openGraph: {
+    title: 'Technology Transfer | Librae AI Labs Research Directorate',
+    description:
+      'Commercializing sovereign research into industrial applications and sovereign manufacturing.',
+    url: 'https://librae.work/research/transfer',
+    type: 'website',
+  },
 };
 
 export default function TechnologyTransferPage() {
+  const breadcrumbs = [
+    { name: 'Home', url: '/' },
+    { name: 'Research Directorate', url: '/research' },
+    { name: 'Technology Transfer', url: '/research/transfer' },
+  ];
+
   return (
     <div style={{ background: '#020611', color: '#F8FAFC', minHeight: '100vh', paddingTop: '80px' }}>
       {/* ── 1. Hero Section ── */}
@@ -15,6 +33,9 @@ export default function TechnologyTransferPage() {
         margin: '0 auto',
         textAlign: 'center',
       }}>
+        <div style={{ maxWidth: '1000px', margin: '0 auto', textAlign: 'left', marginBottom: '1.5rem' }}>
+          <Breadcrumbs items={breadcrumbs} />
+        </div>
         <div style={{
           display: 'inline-block',
           padding: '6px 16px',

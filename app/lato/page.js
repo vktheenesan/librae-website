@@ -1,22 +1,106 @@
 import Link from 'next/link';
 import UpgradedLatoIntelligenceDemo from '@/components/Interactive/UpgradedLatoIntelligenceDemo';
 import CinematicVisualHero from '@/components/Cinematic/CinematicVisualHero';
+import Breadcrumbs from '@/components/SEO/Breadcrumbs';
+import ProductAEOBlock from '@/components/SEO/ProductAEOBlock';
+import FAQAccordion from '@/components/SEO/FAQAccordion';
 
 export const metadata = {
-  title: 'LATO | Automated Cyber Intelligence & Attack Surface Reconnaissance',
-  description: 'Find digital security weaknesses before attackers do. Automated threat intelligence and perimeter protection.',
+  title: 'LATO | Cyber Threat Observatory & Attack Surface Reconnaissance',
+  description:
+    'See the threats others have yet to recognize. LATO is Librae\'s cyber threat observatory continuously analyzing covert channels, leaked credentials, and external attack surfaces.',
+  keywords: [
+    'cyber threat intelligence Malaysia',
+    'sovereign threat observatory',
+    'advanced persistent threat detection',
+    'graph theoretic network defense',
+    'attack surface management',
+    'LATO Librae',
+    'dark web intelligence monitoring',
+  ],
+  alternates: {
+    canonical: 'https://librae.work/lato',
+  },
+  openGraph: {
+    title: 'Librae LATO | See the threats others have yet to recognize.',
+    description:
+      'Continuous cyber threat intelligence and external attack surface observatory for sovereign institutions and critical enterprises.',
+    url: 'https://librae.work/lato',
+    type: 'website',
+  },
 };
 
 export default function LatoPage() {
+  const latoSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    '@id': 'https://librae.work/lato#software',
+    name: 'Librae LATO (Librae Advanced Threat Observatory)',
+    alternateName: 'LATO Cyber Threat Observatory',
+    applicationCategory: 'SecurityApplication',
+    operatingSystem: 'Cloud SaaS / On-Premise Sovereign Appliance',
+    offers: {
+      '@type': 'Offer',
+      price: '0',
+      priceCurrency: 'USD',
+      description: 'Sovereign Threat Assessment & Enterprise Proof of Concept',
+    },
+    publisher: {
+      '@type': 'Organization',
+      name: 'LIBRAE AI LABS SDN. BHD.',
+      url: 'https://librae.work',
+    },
+    description:
+      'Continuous graph-theoretic cyber threat observatory analyzing network topology, covert channels, external attack surfaces, and zero-day threat telemetry in real time.',
+  };
+
+  const breadcrumbs = [
+    { name: 'Home', url: '/' },
+    { name: 'Sovereign Intelligence', url: '/intelligence-overview' },
+    { name: 'LATO (Cyber Threat Observatory)', url: '/lato' },
+  ];
+
+  const latoFaqs = [
+    {
+      question: 'Is LATO an airspace radar system or an enterprise cyber platform?',
+      answer:
+        'LATO is Librae\'s dedicated Cyber Threat Observatory and digital attack surface reconnaissance platform. It is engineered to monitor enterprise networks, exposed server perimeters, and dark-web credential leakages. It is not an aerospace or airspace radar system.',
+    },
+    {
+      question: 'Does LATO perform active penetration testing or intrusive attacks?',
+      answer:
+        'No. LATO operates using non-intrusive external observation and graph-theoretic topology analysis. It evaluates your organization\'s perimeter exactly as an external adversary views it, without injecting disruptive traffic or risking production downtime.',
+    },
+    {
+      question: 'How quickly does LATO notify security teams of compromised credentials?',
+      answer:
+        'Telemetry scrapers and dark-web indexing bots process underground forums, paste sites, and threat actor channels in near real time. High-risk compromised credentials trigger instant alerts to your designated SOC team.',
+    },
+    {
+      question: 'Can LATO be deployed on-premise within sovereign or air-gapped data centers?',
+      answer:
+        'Yes. In addition to our secure cloud portal at lato.librae.work, LATO can be deployed as an on-premise sovereign appliance with localized telemetry ingestion for defense and government ministries.',
+    },
+  ];
+
   return (
     <div style={{ background: '#020611', color: '#F8FAFC', minHeight: '100vh', paddingTop: '80px' }}>
-      {/* ── 1. Hero Section (First Screen Rule: Memorable headline + max 2 short sentences) ── */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(latoSchema) }}
+      />
+
+      {/* ── 1. Hero Section ── */}
       <section style={{
         padding: '90px 1.5rem 70px',
         maxWidth: '1200px',
         margin: '0 auto',
         textAlign: 'center',
       }}>
+        <div style={{ maxWidth: '1000px', margin: '0 auto', textAlign: 'left', marginBottom: '1.5rem' }}>
+          <Breadcrumbs items={breadcrumbs} />
+        </div>
+
         <div style={{
           display: 'inline-block',
           padding: '6px 16px',
@@ -30,28 +114,40 @@ export default function LatoPage() {
           textTransform: 'uppercase',
           marginBottom: '1.5rem',
         }}>
-          LATO · Cyber Intelligence
+          LATO · CYBER THREAT OBSERVATORY
         </div>
 
+        {/* Persuasive Mimetic Desire Headline */}
         <h1 style={{
           fontSize: 'clamp(2.5rem, 5.5vw, 4.2rem)',
           fontWeight: 900,
           lineHeight: 1.1,
           letterSpacing: '-1px',
           margin: '0 auto 1.5rem',
-          maxWidth: '900px',
+          maxWidth: '960px',
         }}>
-          Find security leaks before attackers do.
+          See the threats others have yet to recognize.
         </h1>
 
         <p style={{
           fontSize: 'clamp(1.1rem, 2vw, 1.35rem)',
-          color: '#94A3B8',
-          maxWidth: '720px',
-          margin: '0 auto 2.5rem',
-          lineHeight: 1.6,
+          color: '#38BDF8',
+          fontWeight: 600,
+          maxWidth: '740px',
+          margin: '0 auto 1rem',
+          lineHeight: 1.5,
         }}>
-          LATO continuously scans the internet and the dark web to find exposed passwords, open company servers, and forgotten entry points. It alerts your team immediately so problems can be fixed before harm occurs.
+          Autonomous attack surface reconnaissance &amp; sovereign perimeter intelligence.
+        </p>
+
+        <p style={{
+          fontSize: '1.05rem',
+          color: '#94A3B8',
+          maxWidth: '740px',
+          margin: '0 auto 2.5rem',
+          lineHeight: 1.7,
+        }}>
+          LATO continuously monitors enterprise network topologies, covert channels, and emerging dark-web threat vectors. It maps stealthy lateral movement in real time so your defenders isolate vulnerabilities before adversaries act.
         </p>
 
         <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
@@ -104,7 +200,27 @@ export default function LatoPage() {
         <UpgradedLatoIntelligenceDemo />
       </section>
 
-      {/* ── 3. Ivory Editorial Content Section ── */}
+      {/* ── 3. 9-Point Executive AEO Block ── */}
+      <ProductAEOBlock
+        productName="Librae LATO"
+        whatIsIt="LATO (Librae Advanced Threat Observatory) is a continuous cyber threat intelligence and external attack surface management platform that identifies vulnerabilities and perimeter leakages."
+        whoDevelopedIt="Developed by LIBRAE AI LABS SDN. BHD. (Malaysia), led by Founder & System Architect Theenesan VK Kunjaayappan."
+        problemSolved="Organizations suffer severe security breaches because of forgotten subdomains, misconfigured cloud storage, leaked employee credentials on the dark web, and unseen lateral network movement."
+        howItWorks="LATO employs continuous graph-theoretic network reconnaissance and dark-web indexing bots to discover external assets, correlate exposure data, and score vulnerability risks."
+        whoNeedsIt="Government ministries, telecommunications operators, financial institutions, and critical infrastructure organizations seeking comprehensive sovereign threat visibility."
+        commercialBenefits={[
+          'Reduces mean time to detect (MTTD) exposed credentials and forgotten internet-facing assets.',
+          'Zero-impact passive observation with zero risk of operational disruption.',
+          'Actionable executive remediation roadmaps replacing convoluted multi-thousand-page scan reports.',
+          'Available as an air-gapped sovereign appliance or secure cloud SaaS (lato.librae.work).',
+        ]}
+        whatMakesItDifferent="Unlike intrusive vulnerability scanners that alert defenders after network breaches, LATO delivers non-invasive predictive visibility from the attacker's exterior perspective."
+        currentReadiness="Commercial Deployment / Operational. Serving enterprise and institutional perimeters."
+        howToEngage="Access the live portal at lato.librae.work or request an enterprise perimeter discovery assessment."
+        contactHref="/contact"
+      />
+
+      {/* ── 4. Editorial Content Section ── */}
       <section style={{ background: '#F8FAFC', color: '#0F172A', padding: '100px 1.5rem' }}>
         <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
           <div style={{ maxWidth: '720px', marginBottom: '60px' }}>
@@ -153,7 +269,13 @@ export default function LatoPage() {
         </div>
       </section>
 
-      {/* ── 4. Commercial Engagement Call to Action ── */}
+      {/* ── 5. FAQ Accordion ── */}
+      <FAQAccordion
+        title="Frequently Answered Questions about LATO"
+        faqs={latoFaqs}
+      />
+
+      {/* ── 6. Commercial Call to Action ── */}
       <section style={{ padding: '90px 1.5rem', textAlign: 'center', background: '#030816', borderTop: '1px solid rgba(255,255,255,0.08)' }}>
         <div style={{ maxWidth: '700px', margin: '0 auto' }}>
           <h2 style={{ fontSize: '2.2rem', fontWeight: 900, marginBottom: '1rem' }}>

@@ -11,6 +11,16 @@ export const metadata = {
     'EUDR compliance software', 'carbon credit AI platform',
     'LiDAR terrain AI', 'environmental digital twin',
   ],
+  alternates: {
+    canonical: 'https://librae.work/intelligence-overview',
+  },
+  openGraph: {
+    title: 'Intelligence Overview — What Librae AI Labs Builds',
+    description:
+      'A comprehensive overview of Librae AI Labs Sdn Bhd: CAHAYA, LENUDA, and BAYU sovereign intelligence infrastructure.',
+    url: 'https://librae.work/intelligence-overview',
+    type: 'website',
+  },
 };
 
 export default function IntelligenceOverviewLayout({ children }) {

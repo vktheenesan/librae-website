@@ -1,12 +1,30 @@
 import Link from 'next/link';
 import CinematicVisualHero from '@/components/Cinematic/CinematicVisualHero';
+import Breadcrumbs from '@/components/SEO/Breadcrumbs';
 
 export const metadata = {
   title: 'Agricultural Research | Librae Research Directorate',
-  description: 'Precision agronomic intelligence, crop disease forecasting, soil moisture mapping, and blast prevention.',
+  description:
+    'Precision agronomic intelligence, crop disease forecasting, soil moisture mapping, and blast prevention across Southeast Asia and India.',
+  alternates: {
+    canonical: 'https://librae.work/research/agricultural',
+  },
+  openGraph: {
+    title: 'Agricultural Research | Librae Research Directorate',
+    description:
+      'Precision agronomic intelligence, crop disease forecasting, and Malaysia/ASEAN fertilizer formulations.',
+    url: 'https://librae.work/research/agricultural',
+    type: 'website',
+  },
 };
 
 export default function AgriculturalResearchPage() {
+  const breadcrumbs = [
+    { name: 'Home', url: '/' },
+    { name: 'Research Directorate', url: '/research' },
+    { name: 'Agricultural Research', url: '/research/agricultural' },
+  ];
+
   return (
     <div style={{ background: '#020611', color: '#F8FAFC', minHeight: '100vh', paddingTop: '80px' }}>
       {/* ── 1. Hero Section ── */}
@@ -16,6 +34,9 @@ export default function AgriculturalResearchPage() {
         margin: '0 auto',
         textAlign: 'center',
       }}>
+        <div style={{ maxWidth: '1000px', margin: '0 auto', textAlign: 'left', marginBottom: '1.5rem' }}>
+          <Breadcrumbs items={breadcrumbs} />
+        </div>
         <div style={{
           display: 'inline-block',
           padding: '6px 16px',

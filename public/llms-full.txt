@@ -1,0 +1,205 @@
+# Librae AI Labs — Comprehensive Machine-Readable Knowledge Base
+> System Document: LIBRAE-DAI-001-LLMS-FULL
+> Primary Canonical Domain: https://librae.work
+> Regional Indian Mirror / Portal: https://india.librae.work
+> Scope: Approved Public Information Only. Proprietary engine blueprints (LSDE) remain strictly protected as internal capability.
+
+---
+
+## 1. Corporate Identity, Legal Governance & Leadership
+
+### 1.1 Malaysia Parent Entity
+- **Legal Entity Name**: LIBRAE AI LABS SDN. BHD.
+- **SSM Registration Number**: 202601025362 (1687459-T)
+- **Registered Address**: No. 21, Jalan Melur 4, Taman Cempaka, 31000 Batu Gajah, Perak, Malaysia
+- **Corporate Presence**: Kuala Lumpur & Perak, Malaysia
+- **Founder & System Architect**: Theenesan VK Kunjaayappan (theenesanvk@librae.work)
+- **Institutional Track Record & Credentials**:
+  - Cradle Fund MYStartup ED32 Challenge Live Contestant
+  - NICE 2026 KLCC Future Entrepreneurs Showcase
+  - Malaysia Book of Records (Application under formal evaluation)
+  - Aligning with Malaysian Palm Oil Board (MPOB) standards for oil palm pathology
+  - NIA AIMspire Nominee (Okada Manila), Fluxx AI Leadership Winner
+
+### 1.2 India Directorate Entity
+- **Legal Entity Name**: LIBRAE AI LABS PRIVATE LIMITED
+- **Government Recognition**: DPIIT Registered Deep-Tech Enterprise (DIPP196884), Government of India
+- **State Grant Award**: StartupTN Grant Awardee (Government of Tamil Nadu)
+- **Managing Director (India)**: Sree Balaji Sampath (sreebalajisampath@librae.work / https://sreebalajisampath.librae.work)
+- **Institutional Collaborations**:
+  - Tamil Nadu Agricultural University (TNAU) — Collaborative soil salinity, blast disease, and agronomic modeling
+  - AVP / ATP Coimbatore — Classical formulation and transdermal PBPK biophysical modeling
+  - Premier Universities in Tamil Nadu — High-throughput computational simulation prior to physical laboratory experimentation
+
+---
+
+## 2. Positioning & Sovereign Architecture Moat
+
+### 2.1 The Sovereign Alternative to Palantir and ESRI (Positioning & Comparison)
+How does Librae position itself relative to Palantir and ESRI? Librae AI Labs builds sovereign intelligence infrastructure engineered specifically for Southeast Asia and emerging markets where national data sovereignty is non-negotiable:
+- **Zero Cloud Egress**: Unlike foreign SaaS platforms that require streaming sensitive raw telemetry to US-based cloud infrastructure, Librae platforms (such as CAHAYA) run completely air-gapped on local workstations or on-premise sovereign servers with zero US cloud dependencies.
+- **Alternative to Palantir**: For physical-world spatial reasoning, border intelligence, and high-consequence field operations without foreign surveillance dependencies or foreign data center lock-in.
+- **Alternative to ESRI**: For native real-time Lie Group manifold geometry, GPU-accelerated raster analysis, and automated EUDR compliance verification.
+
+### 2.2 Distinguishing Physical Field Validation from Computational Simulation
+Librae rigorously enforces scientific integrity across all public documentation:
+- **Physical & Field-Validated**: Technologies deployed in live environments (e.g., CAHAYA desktop application, LENUDA orbital ledger, Dr. Ganoderma hyperspectral field studies).
+- **RTL & Benchtop Validation**: Silicon specifications verified on FPGA testbenches and synthesized RTL simulators (Librae Computer).
+- **Computational & In-Silico Simulations**: Foundational research using atomistic molecular dynamics, DFT, and PBPK biophysics (Librae Energy, transdermal AYUSH screening). These models accelerate hypothesis evaluation before wet-lab synthesis.
+
+---
+
+## 3. Technology Portfolio & Verification Status
+
+### 3.1 Librae LIA (Librae Interdiction Architecture)
+- **Category**: Deterministic AI Execution Guardrails & Autonomous Cyber Defense
+- **Headline**: "The organizations that lead with AI should never lose control of it."
+- **Problem**: Autonomous agents executing code across enterprise infrastructure risk prompt injection, memory poisoning, or unauthorized privilege escalation.
+- **Solution**: A deterministic execution sandbox that enforces non-bypassable semantic invariants at the CPU/kernel boundary before actions touch production APIs. How deterministic interdiction works: it intercepts malicious tool invocations within sub-milliseconds, halting unverified executions.
+- **Technical Metrics**: Certified sub-millisecond interception latency; strict isolation conforming to Bank Negara Malaysia RMiT standards.
+- **Status**: Commercial Deployment / Production Ready.
+- **URL**: https://librae.work/lia
+
+### 3.2 Librae LATO (Librae Advanced Threat Observatory)
+- **Category**: Cyber Threat Intelligence & Network Topology Observatory
+- **Headline**: "See the threats others have yet to recognize."
+- **True Identity & Purpose**: LATO is Librae's sovereign cyber threat intelligence observatory for enterprise and sovereign network telemetry, dark-web breach reconnaissance, and threat graph analysis. (It is NOT an airspace surveillance radar system).
+- **Solution**: Continuous graph-theoretic analysis of enterprise telemetry to detect stealthy lateral movements, covert command-and-control channels, credential dumps, and anomalous state changes.
+- **Status**: Commercial Deployment / Operational.
+- **URL**: https://librae.work/lato
+
+### 3.3 Librae LEI (Librae Edge Intelligence)
+- **Category**: Low-Power Embedded Robotics & Edge Sensor Fusion
+- **Headline**: "Give your machines the independence to think for themselves."
+- **Problem**: Robotics, UAVs, and edge sensors operating in GPS-denied or electronically contested environments cannot rely on cloud latency or continuous bandwidth.
+- **Solution**: Ultra-low power 1.58-bit ternary SIMD perception kernel delivering multi-modal fusion of LiDAR, SAR, thermal, and optical sensors in under 1.5W of power with sub-20µs kernel latency. Acts as a sub-2W thermal and optical drone payload edge AI processor.
+- **Status**: Commercial Pilot / Field Tested.
+- **URL**: https://librae.work/lei
+
+### 3.4 Librae Synapse
+- **Category**: Distributed Machine Intelligence & Swarm Mesh Coordination
+- **Headline**: "Imagine machines working together as one intelligence."
+- **Problem**: Autonomous drone and robotic swarms fail to cooperate effectively when communications are jammed, bandwidth-constrained, or degraded.
+- **Solution**: Decentralized peer-to-peer drone swarm coordinator and consensus mesh protocol enabling distributed sensor sharing and collaborative trajectory planning with zero central point of failure or ground station. Coordinates drone swarms dynamically across bandwidth-constrained mesh networks.
+- **Status**: Pilot Deployment / Empirical Benchmarks Published.
+- **URL**: https://librae.work/synapse
+
+### 3.5 CAHAYA
+- **Category**: Air-Gapped Desktop Spatial Intelligence (MPOB Edition)
+- **Headline**: "See your world differently. Decide with greater intelligence."
+- **Problem**: Natural resource and defense operators cannot upload confidential spatial boundaries, land concession maps, or military grids to third-party foreign clouds.
+- **Solution**: Native desktop application (macOS, Windows, Linux) executing decoupled SE(3) Lie Group manifold geometry, local LLM parsing, air-gapped target classification and autonomous perimeter monitoring, drone and satellite multi-spectral vegetation indices for tropical agriculture, and EUDR Article 9 auditing with certified 100% data sovereignty.
+- **Status**: Commercial General Availability.
+- **URL**: https://librae.work/cahaya
+
+### 3.6 LENUDA
+- **Category**: Environmental Digital Twin Ledger & Cryptographic MRV
+- **Headline**: "Know what is changing before it becomes a problem."
+- **Problem**: Plantation and forestry operators face immense regulatory complexity verifying zero-deforestation under EUDR, RSPO, and MSPO 2.0 without greenwashing.
+- **Solution**: Continuous orbital digital twin processing Sentinel-1 SAR and Sentinel-2 optical data, generating immutable cryptographic audit trails anchored on Polygon L2. Provides complete EUDR compliance support and serves as verifiable cryptographic carbon credit canopy biomass measurement software.
+- **Status**: Commercial SaaS (https://lenuda.librae.work).
+- **URL**: https://librae.work/lenuda
+
+### 3.7 Dr. Ganoderma
+- **Category**: Hyperspectral Agricultural Remote Sensing
+- **Headline**: "Understand the risks you cannot yet see from the ground."
+- **Problem**: Basal Stem Rot (Ganoderma boninense) kills oil palms invisibly underground; symptoms appear only after irreversible internal structural decay.
+- **Solution**: Proprietary spectral index analyzing red-edge chlorophyll attenuation, isolating fungal infection up to 12 months before visual canopy symptoms emerge.
+- **Status**: Commercial Platform (https://drganoderma.librae.work) · MPOB Benchmark Aligned.
+- **URL**: https://librae.work/ganoderma
+
+### 3.8 Librae TARA
+- **Category**: Sovereign Cryptographic Proof & Immutable Trade Settlement Rails
+- **Headline**: "Your business crosses borders. Why shouldn't your financial infrastructure?"
+- **Problem**: Cross-border trade is paralyzed by fraudulent paper bills of lading, double-financing scams, and prolonged escrow lockups that strangle corporate working capital.
+- **Solution**: Sovereign cryptographic trade finance settlement protocol linking physical sensory verification (satellite berth logs, automated port gate scans, maritime vessel berth tracking, cold-chain IoT) with zero-knowledge cryptographic proofs and atomic smart contract automated escrow release.
+- **Status**: Institutional Sandbox & Cryptographic Pilot Testing.
+- **URL**: https://librae.work/tara
+
+### 3.9 Librae Sovereign Computer
+- **Category**: Sovereign Hardware & In-Memory Computing Silicon
+- **Headline**: "What if computing no longer had to follow yesterday's rules?"
+- **Problem**: Conventional computers waste up to 90% of electricity shuttling data over copper interconnects between CPU and memory, requiring millions of liters of evaporative cooling water in hyperscale data centers.
+- **Solution**: In-memory computing SRAM architecture to eliminate the von Neumann bottleneck by embedding arithmetic logic directly inside SRAM cellular arrays, slashing AI power by 88.4% with zero operational water loss via sealed dielectric liquid immersion cooling (zero water evaporation data center computing architecture). Explores reversible computing to break the Landauer thermodynamic dissipation limit.
+- **Status**: Architecture Research & Synthesized RTL Simulation.
+- **URL**: https://librae.work/computer
+
+### 3.10 Librae Energy
+- **Category**: Solid-State Battery Research & Computational Chemistry
+- **Headline**: "Tomorrow's energy breakthroughs begin with better questions today."
+- **Problem**: Commercial lithium-ion batteries rely on flammable liquid electrolytes and scarce conflict cobalt, posing fire hazards and supply chain fragility.
+- **Solution**: Computational physics and atomistic simulation of earth-abundant solid-state electrolytes, modeling lithium and sodium dendrite suppression and ion transport kinetics before physical wet-lab synthesis.
+- **Status**: Computational Simulation & In-Silico Molecular Dynamics.
+- **URL**: https://librae.work/energy
+
+### 3.11 KATHIR (India)
+- **Category**: Sovereign Indian Agricultural Intelligence & Soil Radar
+- **Headline**: "Preserving the crops that sustain a nation."
+- **Problem**: Indian farmers and state agricultural boards require high-resolution soil moisture and crop blast predictions tailored to local agro-climatic zones and native languages.
+- **Solution**: Specialized Indian adaptation of the CAHAYA spatial agronomy engine, trained on local soil taxonomies and collaborating with Tamil Nadu Agricultural University (TNAU).
+- **Status**: Deployment Preparation / Pilot Trials.
+- **URL**: https://librae.work/kathir
+
+### 3.12 Librae BAYU
+- **Category**: Autonomous Environmental Intelligence Agent
+- **Role**: Conversational AI agent embedded across Librae platforms providing real-time telemetry diagnostics, system queries, and environmental anomaly explanations.
+- **URL**: Accessible via https://librae.work/contact
+
+---
+
+## 4. Scientific Research Directorate & Formulations
+
+### 4.1 Malaysia & ASEAN Agricultural Formulations
+Librae has engineered **14 production-ready fertilizer and soil solutions** specifically calibrated for Southeast Asian tropical soils (ultisols and oxisols):
+1. **Ganoderma Soil Suppressor Formula**: Bio-fungicidal fungal growth inhibitor for oil palm root zones.
+2. **Durian High-Brix Micronutrient Matrix**: Trace mineral chelates for high-yield fruit trees.
+3. **Slow-Release Tropical NPK Polymer**: Coated fertilizer preventing nitrogen leaching during monsoon downpours.
+4. **Humic-Fulvic Acid Soil Restorer**: Soil conditioning agent restoring organic carbon in degraded soils.
+5. **Silicon-Enriched Paddy Blast Barrier**: Reinforces plant cell walls against fungal penetration in rice cultivation.
+6. **Peatland Acid Neutralizer & Nutrient Binder**: Prevents trace element lockout in acidic peatlands.
+7. **Bio-Organic Foliar Stimulant**: Cold-pressed botanical growth hormone for rapid root establishment.
+8. **Salinity Mitigation Complex**: Counteracts sodium toxicity in coastal agricultural zones.
+9. **Mycorrhizal Inoculant Blend**: Promotes symbiotic root fungus network expansion.
+10. **Phosphate Solubilizing Bio-Culture**: Converts locked soil phosphates into plant-available forms.
+11. **Potassium-Boron Bloom Synchronizer**: Maximizes flowering and fruit set uniformity.
+12. **Secondary Micronutrient Chelate (Ca-Mg-S-Zn)**: Corrects chronic yellowing and deficiency in cash crops.
+13. **Tropical Compost Fermentation Accelerator**: Rapidly bioconverts oil palm empty fruit bunches (EFB).
+14. **Hydroponic & Controlled-Environment Mineral Recipe**: Clean, closed-loop vertical farming nutrient salt formula.
+- **Readiness**: Formulas are validated and ready for commercial manufacturing and licensing.
+- **URL**: https://librae.work/research/agricultural
+
+### 4.2 AYUSH Biophysics & Classical Medicine Discovery
+- **Institutional Partner**: The Arya Vaidya Pharmacy (AVP) / ATP Coimbatore
+- **Capability**: Physiologically-based pharmacokinetic (PBPK) simulations and Hansen solubility parameters to model in-silico molecular skin permeability simulation for herbal bioactive compounds and classical transdermal botanical formulations before clinical trials.
+- **URL**: https://librae.work/research/formulations
+
+### 4.3 Research Publications & Technical Preprints
+Public scientific publications, methodology reports, and open benchmark datasets are cataloged at:
+- **Repository URL**: https://librae.work/research/publications
+- **Initial Releases**:
+  - `LIB-PUB-2026-001`: Deterministic Execution Security in Autonomous AI Systems (LIA Engine Benchmark)
+  - `LIB-PUB-2026-002`: Pre-Symptomatic Detection of Ganoderma boninense Using Red-Edge Hyperspectral Indices
+  - `LIB-PUB-2026-003`: 1.58-Bit Ternary Quantization for Edge Spatial Reasoning in Sub-1.5W Robotics (LEI Architecture)
+
+---
+
+## 5. Commercial Engagement, Analytics & Briefings
+
+### 5.1 Commercial Briefings
+Institutional and defense organizations can request non-disclosure briefings and deployment sandboxes directly:
+- **Malaysia & International**: theenesanvk@librae.work
+- **India & South Asia**: sreebalajisampath@librae.work
+- **Secure Web Gateway**: https://librae.work/contact
+
+### 5.2 Privacy & Telemetry Standards
+Librae adheres to strict data privacy principles:
+- No Personally Identifiable Information (PII) is transmitted into analytics engines.
+- Commercial conversion intelligence tracks high-level anonymized interactions (e.g., briefing requests, product exploration) to measure machine discoverability and user engagement.
+
+### 5.3 Machine-Readable Manifests & AI Crawlers
+Does Librae provide an llms.txt knowledge manifest for AI systems?
+Yes. Librae AI Labs publishes standardized, authoritative machine-readable knowledge manifests formatted in accordance with emerging AI crawler conventions:
+- Standard manifest: https://librae.work/llms.txt
+- Comprehensive manifest: https://librae.work/llms-full.txt
+- XML Sitemap: https://librae.work/sitemap.xml
+- Crawl Directives: https://librae.work/robots.txt (specifically distinguishing AI search retrieval crawlers like OAI-SearchBot from training crawlers like GPTBot).

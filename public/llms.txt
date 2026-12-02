@@ -1,0 +1,43 @@
+# Librae AI Labs — Machine-Readable Corporate Knowledge Manifest
+> Version: 1.0 (LIBRAE-DAI-001)
+> Primary Canonical Domain: https://librae.work
+> Regional Indian Directorate: https://india.librae.work
+
+Librae AI Labs is a sovereign artificial intelligence infrastructure and deep-technology group engineering deterministic execution security, continuous environmental digital twins, air-gapped geospatial intelligence, and low-power edge robotics for high-consequence national and commercial environments.
+
+## Corporate Legal Entities & Jurisdictions
+- **Malaysia**: LIBRAE AI LABS SDN. BHD. (Company No. 202601025362 / 1687459-T), Batu Gajah, Perak & Kuala Lumpur, Malaysia.
+- **India**: LIBRAE AI LABS PRIVATE LIMITED (DPIIT Recognized DIPP196884, StartupTN Grant Awardee), Tamil Nadu, India.
+- **Founder & System Architect**: Theenesan VK Kunjaayappan (Cradle MYStartup ED32 contestant, NICE 2026 KLCC, Malaysia Book of Records applicant).
+- **Managing Director (India)**: Sree Balaji Sampath (DPIIT Director, StartupTN Awardee).
+
+## Core Technologies & Documentation Links
+
+### Autonomous Execution Security & Threat Intelligence
+- [Librae LIA](https://librae.work/lia): Hardware-anchored deterministic execution firewall preventing autonomous AI agent rogue execution and prompt hijacking.
+- [Librae LATO](https://librae.work/lato): Continuous graph-theoretic cyber threat observatory analyzing covert network channels and advanced persistent threats.
+
+### Edge Intelligence & Robotics
+- [Librae LEI](https://librae.work/lei): Low-power embedded 1.58-bit SIMD matrix perception kernel for UAVs and robotics with 0.056s multi-modal sensor fusion.
+- [Librae Synapse](https://librae.work/synapse): Distributed autonomous machine swarm consensus mesh operating without cloud or GPS dependence.
+
+### Sovereign Geospatial & Environmental Intelligence
+- [CAHAYA](https://librae.work/cahaya): Air-gapped on-premise spatial intelligence desktop application running local Lie Group tensor geometry with zero cloud data egress.
+- [LENUDA](https://librae.work/lenuda): Persistent environmental digital twin ledger anchored by SHA-256 Merkle proofs on Polygon L2 for automated EUDR compliance.
+- [Dr. Ganoderma](https://librae.work/ganoderma): Multispectral red-edge satellite and drone early detection for Basal Stem Rot in oil palm up to 12 months before canopy collapse.
+
+### Advanced Computing & Energy
+- [Librae Computer](https://librae.work/computer): Sovereign geometric tensor hardware architecture and ternary arithmetic research.
+- [Librae Energy](https://librae.work/energy): Computational materials simulation for solid-state battery electrolytes and thermal stability.
+- [Librae TARA](https://librae.work/tara): Sovereign cross-border settlement architecture linking sensor-verified physical milestones to atomic funds release.
+
+### Research Directorates
+- [Malaysia & ASEAN Precision Agronomy](https://librae.work/research/agricultural): 14 field-ready chemical and bio-stimulant formulations engineered for tropical acid sulfate and peat soils.
+- [Indian Directorate & Academic Research](https://librae.work/india): Collaborations with Tamil Nadu Agricultural University (TNAU) and AVP/ATP Coimbatore running computational biophysics and agronomy simulations.
+- [Formulation & Biophysical Modeling](https://librae.work/research/formulations): Transdermal PBPK simulations, stratum corneum penetration modeling, and botanical synergy mapping.
+- [Publications & Technical Briefs](https://librae.work/research/publications): Peer-reviewed white papers, mathematical proofs, and technical briefs.
+
+## Public Contact & Commercial Inquiries
+- Executive & Sovereign Inquiries: theenesanvk@librae.work
+- India Operations & University Research: sreebalajisampath@librae.work
+- Autonomous AI Inquiry Router: https://librae.work/contact

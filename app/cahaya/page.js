@@ -3,6 +3,9 @@ import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import CinematicVisualHero from '@/components/Cinematic/CinematicVisualHero';
+import Breadcrumbs from '@/components/SEO/Breadcrumbs';
+import ProductAEOBlock from '@/components/SEO/ProductAEOBlock';
+import FAQAccordion from '@/components/SEO/FAQAccordion';
 
 export default function CahayaPage() {
   const [trialForm, setTrialForm] = useState({ name: '', email: '', entity: '' });
@@ -136,7 +139,15 @@ export default function CahayaPage() {
       {/* Hero */}
       <section className="page-hero hero-bg grid-bg" style={{ textAlign: 'center', padding: '90px 1.5rem 70px' }}>
         <div className="container" style={{ position: 'relative', zIndex: 1, maxWidth: '1000px', margin: '0 auto' }}>
-          <div className="badge" style={{ marginBottom: '1.5rem' }}>🛰️ CAHAYA · Desktop Spatial Intelligence</div>
+          <div style={{ textAlign: 'left', marginBottom: '1.5rem' }}>
+            <Breadcrumbs items={[
+              { name: 'Home', url: '/' },
+              { name: 'Sovereign Products', url: '/intelligence-overview' },
+              { name: 'CAHAYA (Spatial Intelligence)', url: '/cahaya' },
+            ]} />
+          </div>
+
+          <div className="badge" style={{ marginBottom: '1.5rem' }}>🛰️ CAHAYA · DESKTOP SPATIAL INTELLIGENCE</div>
           <h1 style={{
             fontSize: 'clamp(2.5rem, 5.5vw, 4.4rem)',
             fontWeight: 900,
@@ -144,16 +155,26 @@ export default function CahayaPage() {
             letterSpacing: '-1px',
             margin: '0 auto 1.5rem',
           }}>
-            Your land. Seen from space.
+            See your world differently. Decide with greater intelligence.
           </h1>
           <p style={{
-            fontSize: 'clamp(1.1rem, 2vw, 1.35rem)',
+            fontSize: 'clamp(1.15rem, 2vw, 1.4rem)',
+            color: '#34D399',
+            fontWeight: 600,
+            maxWidth: '740px',
+            margin: '0 auto 1rem',
+            lineHeight: 1.5,
+          }}>
+            Your land. Seen from space. Air-gapped spatial reasoning with zero cloud egress.
+          </p>
+          <p style={{
+            fontSize: 'clamp(1.05rem, 1.8vw, 1.15rem)',
             color: '#94A3B8',
             maxWidth: '740px',
             margin: '0 auto 2.5rem',
-            lineHeight: 1.6,
+            lineHeight: 1.7,
           }}>
-            CAHAYA gives organizations total clarity over their physical territory using satellite radars and 3D terrain simulation. Engineered for national-scale land and resource governance, the system delivers certified geographic intelligence with zero data leaving your machine.
+            National land registries, defense operators, and plantation conglomerates cannot risk exposing sovereign spatial data to third-party overseas clouds. CAHAYA runs on local desktop silicon, fusing orbital radar, multispectral telemetry, and local tensor geometry so your leadership decides with uncompromising certainty.
           </p>
           <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
             <a href="#download" className="btn-primary" style={{ padding: '14px 28px' }}>
@@ -546,6 +567,49 @@ export default function CahayaPage() {
           </div>
         </div>
       </section>
+
+      {/* ── 9-POINT EXECUTIVE AEO BLOCK ── */}
+      <ProductAEOBlock
+        productName="Librae CAHAYA"
+        whatIsIt="CAHAYA is an air-gapped desktop spatial intelligence and Geographic Information System (GIS) application that runs locally on macOS, Windows, and Linux."
+        whoDevelopedIt="Developed by LIBRAE AI LABS SDN. BHD. (Malaysia), led by Founder & System Architect Theenesan VK Kunjaayappan."
+        problemSolved="Commercial cloud GIS platforms require uploading confidential sovereign land deeds, defense installations, and mineral concession boundaries to foreign cloud servers, creating serious national data sovereignty risks."
+        howItWorks="CAHAYA downloads raw Copernicus Sentinel-1 Synthetic Aperture Radar (SAR) and Sentinel-2 multispectral sweeps, processing interferometry, surface deformation, and vegetative canopy health locally on desktop GPUs with zero cloud egress."
+        whoNeedsIt="National mapping agencies, state forestry departments, sovereign defense forces, and plantation conglomerates managing physical territory."
+        commercialBenefits={[
+          '100% data sovereignty: zero bytes of classified spatial data leave your local workstation.',
+          'All-weather satellite radar penetrates dense tropical monsoon cloud cover and jungle canopies.',
+          'Natural language spatial query engine converts English commands into automated GIS analytics pipelines.',
+          'Cross-platform desktop native binary with one-click offline installer.',
+        ]}
+        whatMakesItDifferent="Unlike SaaS GIS tools like Google Earth Engine or ArcGIS Online that require constant internet and external data hosting, CAHAYA operates completely offline with air-gapped cryptographic security."
+        currentReadiness="Commercial Release / Downloadable Desktop Application."
+        howToEngage="Download the installer for your OS or generate a 30-day evaluation trial token."
+        contactHref="#trial"
+      />
+
+      {/* ── FAQ ACCORDION ── */}
+      <FAQAccordion
+        title="Frequently Answered Questions about CAHAYA"
+        faqs={[
+          {
+            question: 'Does CAHAYA require an active internet connection to process maps and satellite data?',
+            answer: 'No. CAHAYA is specifically engineered as a zero-egress desktop application. Once you load local raster tiles, elevation models, or downloaded satellite scenes, all spatial processing, 3D terrain simulation, and AI analysis run 100% offline on your local CPU/GPU.',
+          },
+          {
+            question: 'How is CAHAYA different from cloud GIS platforms like Google Earth Engine?',
+            answer: 'Cloud GIS platforms require you to upload your internal boundary shapes, cadastral records, and proprietary coordinates to overseas corporate servers. CAHAYA keeps all geospatial geometry inside your local security perimeter, making it compliant with national security and data privacy mandates.',
+          },
+          {
+            question: 'Can CAHAYA detect ground changes through cloud cover and rain?',
+            answer: 'Yes. CAHAYA incorporates C-Band Synthetic Aperture Radar (SAR) processing from Sentinel-1. Microwave radar wavelengths penetrate rain, monsoon clouds, and smoke, providing reliable day-and-night surface deformation tracking across Southeast Asia and tropical regions.',
+          },
+          {
+            question: 'What is the relationship between CAHAYA and KATHIR?',
+            answer: 'CAHAYA is the global sovereign desktop GIS engine. KATHIR is the dedicated sovereign agricultural adaptation designed for India, optimized for smallholder agrarian clusters, ICAR soil indices, and vernacular Indian languages.',
+          },
+        ]}
+      />
 
       {/* KATHIR Regional Edition Banner */}
       <section style={{ padding: '40px 0', background: 'linear-gradient(135deg, rgba(6, 78, 59, 0.4) 0%, #000A1A 100%)', borderTop: '1px solid rgba(16, 185, 129, 0.25)', borderBottom: '1px solid rgba(16, 185, 129, 0.25)' }}>

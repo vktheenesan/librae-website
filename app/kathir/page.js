@@ -1,12 +1,30 @@
 import Link from 'next/link';
 import CinematicVisualHero from '@/components/Cinematic/CinematicVisualHero';
+import Breadcrumbs from '@/components/SEO/Breadcrumbs';
 
 export const metadata = {
   title: 'KATHIR | Sovereign Indian Agricultural Intelligence & Soil Radar',
-  description: 'Indias soil seen from space. Regional agronomy intelligence engine retrained on Indian agro-climatic zones and native languages.',
+  description:
+    "India's soil seen from space. Regional agronomy intelligence engine retrained on Indian agro-climatic zones and native languages.",
+  alternates: {
+    canonical: 'https://librae.work/kathir',
+  },
+  openGraph: {
+    title: 'KATHIR | Sovereign Indian Agricultural Intelligence',
+    description:
+      'Regional agronomy intelligence engine for Indian soil, crop blast forecasting, and moisture telemetry.',
+    url: 'https://librae.work/kathir',
+    type: 'website',
+  },
 };
 
 export default function KathirPage() {
+  const breadcrumbs = [
+    { name: 'Home', url: '/' },
+    { name: 'Regional Engines', url: '/intelligence-overview' },
+    { name: 'KATHIR (India)', url: '/kathir' },
+  ];
+
   return (
     <div style={{ background: '#020611', color: '#F8FAFC', minHeight: '100vh', paddingTop: '80px' }}>
       {/* ── 1. Hero Section (First Screen Rule) ── */}
@@ -16,6 +34,9 @@ export default function KathirPage() {
         margin: '0 auto',
         textAlign: 'center',
       }}>
+        <div style={{ maxWidth: '1000px', margin: '0 auto', textAlign: 'left', marginBottom: '1.5rem' }}>
+          <Breadcrumbs items={breadcrumbs} />
+        </div>
         <div style={{
           display: 'inline-flex',
           alignItems: 'center',

@@ -172,6 +172,7 @@ export default function Footer() {
             </h4>
             <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '8px' }}>
               <li><Link href="/research" style={{ color: '#94A3B8', textDecoration: 'none' }}>Scientific Discovery Hub</Link></li>
+              <li><Link href="/research/publications" style={{ color: '#94A3B8', textDecoration: 'none' }}>Research Publications</Link></li>
               <li><Link href="/research/agricultural" style={{ color: '#94A3B8', textDecoration: 'none' }}>Agricultural Research (Paddy)</Link></li>
               <li><Link href="/research/formulations" style={{ color: '#94A3B8', textDecoration: 'none' }}>AYUSH &amp; Formulations (AVP)</Link></li>
               <li><Link href="/research/transfer" style={{ color: '#94A3B8', textDecoration: 'none' }}>Technology Transfer &amp; Licensing</Link></li>
@@ -251,9 +252,11 @@ export default function Footer() {
             <p style={{ color: '#64748B', fontSize: '0.74rem', fontFamily: 'Space Mono, monospace' }}>
               © 2026 LIBRAE AI LABS. Malaysia &amp; India (DPIIT Certified). All Rights Reserved.
             </p>
-            <div style={{ display: 'flex', gap: '1.5rem', flexWrap: 'wrap' }}>
+            <div style={{ display: 'flex', gap: '1.5rem', flexWrap: 'wrap', alignItems: 'center' }}>
               <span style={{ color: '#64748B', fontSize: '0.74rem' }}>Primary: librae.work</span>
               <span style={{ color: '#64748B', fontSize: '0.74rem' }}>India: india.librae.work</span>
+              <Link href="/sitemap.xml" style={{ color: '#94A3B8', fontSize: '0.74rem', textDecoration: 'none' }}>Sitemap</Link>
+              <Link href="/llms.txt" style={{ color: '#94A3B8', fontSize: '0.74rem', textDecoration: 'none' }}>llms.txt</Link>
             </div>
           </div>
         </div>

@@ -2,6 +2,9 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import CinematicVisualHero from '@/components/Cinematic/CinematicVisualHero';
+import Breadcrumbs from '@/components/SEO/Breadcrumbs';
+import ProductAEOBlock from '@/components/SEO/ProductAEOBlock';
+import FAQAccordion from '@/components/SEO/FAQAccordion';
 
 export default function LenudaPage() {
   const [hectares, setHectares] = useState(5000);
@@ -26,8 +29,16 @@ export default function LenudaPage() {
         <div className="glow-orb glow-orb-gold" style={{ width: '300px', height: '300px', bottom: '-60px', right: '10%', opacity: 0.12 }} />
 
         <div className="container" style={{ position:'relative', zIndex:1, maxWidth: '1000px', margin: '0 auto' }}>
+          <div style={{ textAlign: 'left', marginBottom: '1.5rem' }}>
+            <Breadcrumbs items={[
+              { name: 'Home', url: '/' },
+              { name: 'Sovereign Products', url: '/intelligence-overview' },
+              { name: 'LENUDA (Environmental Ledger)', url: '/lenuda' },
+            ]} />
+          </div>
+
           <div className="badge" style={{ marginBottom:'1.5rem', background: 'rgba(46,139,87,0.12)', borderColor: 'rgba(46,139,87,0.3)', color: '#3EAB6C' }}>
-            🌱 LENUDA · Environmental Intelligence Ledger
+            🌱 LENUDA · ENVIRONMENTAL INTELLIGENCE LEDGER
           </div>
           <h1 style={{
             fontSize: 'clamp(2.5rem, 5.5vw, 4.4rem)',
@@ -35,17 +46,28 @@ export default function LenudaPage() {
             lineHeight: 1.1,
             letterSpacing: '-1px',
             margin: '0 auto 1.5rem',
+            maxWidth: '960px',
           }}>
-            The Earth is changing. See how.
+            Know what is changing before it becomes a problem.
           </h1>
           <p style={{
-            fontSize: 'clamp(1.1rem, 2vw, 1.35rem)',
+            fontSize: 'clamp(1.15rem, 2vw, 1.4rem)',
+            color: '#34D399',
+            fontWeight: 600,
+            maxWidth: '740px',
+            margin: '0 auto 1rem',
+            lineHeight: 1.5,
+          }}>
+            Persistent environmental digital twins with cryptographic auditability.
+          </p>
+          <p style={{
+            fontSize: 'clamp(1.05rem, 1.8vw, 1.15rem)',
             color: '#94A3B8',
             maxWidth: '740px',
             margin: '0 auto 2.5rem',
-            lineHeight: 1.6,
+            lineHeight: 1.7,
           }}>
-            LENUDA tracks forest canopy health, carbon absorption, and environmental compliance from orbit with audit-grade mathematical certainty. Engineered for nationwide environmental monitoring and institutional ESG auditing, every square kilometer of nature is permanently verified, eliminating greenwashing.
+            Forestry concessions, agricultural supply chains, and sovereign land managers face escalating EUDR deforestation regulations and aggressive greenwashing scrutiny. LENUDA connects continuous orbital observation with SHA-256 Merkle proofs, giving your enterprise indisputable regulatory compliance and early environmental risk intelligence.
           </p>
           <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
             <a href="https://lenuda.librae.work/Login" target="_blank" rel="noopener noreferrer" className="btn-primary" style={{ background: 'linear-gradient(135deg,#2E8B57,#1E5C3A)', padding: '14px 28px' }}>
@@ -204,6 +226,49 @@ export default function LenudaPage() {
           </div>
         </div>
       </section>
+
+      {/* ── 9-POINT EXECUTIVE AEO BLOCK ── */}
+      <ProductAEOBlock
+        productName="Librae LENUDA"
+        whatIsIt="LENUDA is an environmental digital twin and immutable carbon audit ledger powered by satellite observation, LiDAR point clouds, and cryptographic blockchain attestations."
+        whoDevelopedIt="Developed by LIBRAE AI LABS SDN. BHD. (Malaysia), led by Founder & System Architect Theenesan VK Kunjaayappan."
+        problemSolved="Voluntary carbon markets and corporate ESG claims suffer from rampant greenwashing, unverified baseline math, and retrospective regulatory fines under EUDR deforestation rules."
+        howItWorks="LENUDA calculates forest canopy density and biomass volume across 10m satellite pixels, anchoring periodic environmental hashes into Polygon L2 smart contracts with SHA-256 Merkle proofs."
+        whoNeedsIt="Forestry concessionaires, palm oil estates, commercial carbon credit originators, institutional ESG funds, and national conservation ministries."
+        commercialBenefits={[
+          'Audit-grade European Union Deforestation Regulation (EUDR) compliance telemetry.',
+          'Replaces expensive legacy manual forestry auditing with continuous orbital verification.',
+          'Immutable SHA-256 Merkle proofs protect organizations against greenwashing litigation.',
+          'Direct monetization of verified carbon offsets with clear ecological provenance.',
+        ]}
+        whatMakesItDifferent="Unlike static PDF ESG consultant reports, LENUDA provides live orbital digital twins with permanent on-chain mathematical verification."
+        currentReadiness="Commercial Platform Active. Serving enterprise land concessions via lenuda.librae.work."
+        howToEngage="Log in to the live portal at lenuda.librae.work or request an enterprise land audit."
+        contactHref="/contact"
+      />
+
+      {/* ── FAQ ACCORDION ── */}
+      <FAQAccordion
+        title="Frequently Answered Questions about LENUDA"
+        faqs={[
+          {
+            question: 'How does LENUDA measure carbon absorption from space?',
+            answer: 'LENUDA combines Copernicus Sentinel-2 multispectral imagery (NDVI, NDRE) with all-weather Sentinel-1 Synthetic Aperture Radar (SAR). By correlating canopy reflectance and radar backscatter with verified tropical biomass coefficients (11.2 tonnes CO2/ha/yr for dense canopies), it generates audit-grade absorption estimates.',
+          },
+          {
+            question: 'Does LENUDA provide compliance verification for EUDR (EU Deforestation Regulation)?',
+            answer: 'Yes. LENUDA establishes auditable historical baselines from December 2020 onward, generating geolocated plot boundary polygons and continuous satellite change-detection reports required by EU import authorities.',
+          },
+          {
+            question: 'What is the role of blockchain in LENUDA?',
+            answer: 'To prevent retrospective alteration of environmental records, periodic canopy health scores and deforestation verification hashes are sealed into Polygon L2 smart contracts via SHA-256 Merkle roots, ensuring non-repudiable audit trails.',
+          },
+          {
+            question: 'How does LENUDA compare in cost to traditional boots-on-the-ground auditing?',
+            answer: 'Traditional forestry consultants charge tens of thousands of dollars per survey with months of delay. LENUDA delivers continuous orbital monitoring starting at $5.00/hectare with real-time digital access.',
+          },
+        ]}
+      />
 
       {/* Platform redirect */}
       <section style={{ padding: '90px 0', background: 'linear-gradient(180deg,#000A1A,#001A33)', borderTop: '1px solid rgba(46,139,87,0.1)', position: 'relative', overflow: 'hidden' }}>

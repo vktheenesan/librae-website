@@ -37,6 +37,7 @@ export default function Navigation() {
 
   const researchLinks = [
     { href: '/research', name: 'Scientific Discovery Hub', desc: 'Computational hypothesis screening & physics validation' },
+    { href: '/research/publications', name: 'Research Publications', desc: 'Preprints, benchmark datasets, and technical reports' },
     { href: '/research/agricultural', name: 'Agricultural Research', desc: 'Paddy blast, root hydration, and soil salinity modeling' },
     { href: '/research/formulations', name: 'AYUSH & Formulations', desc: 'Biophysical PBPK validation of classical botanical medicine' },
     { href: '/research/transfer', name: 'Technology Transfer', desc: 'Commercialization pipelines & Make In India licensing' },

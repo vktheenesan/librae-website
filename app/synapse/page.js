@@ -1,22 +1,106 @@
 import Link from 'next/link';
 import UpgradedSynapseDroneDemo from '@/components/Interactive/UpgradedSynapseDroneDemo';
 import CinematicVisualHero from '@/components/Cinematic/CinematicVisualHero';
+import Breadcrumbs from '@/components/SEO/Breadcrumbs';
+import ProductAEOBlock from '@/components/SEO/ProductAEOBlock';
+import FAQAccordion from '@/components/SEO/FAQAccordion';
 
 export const metadata = {
   title: 'Librae Synapse | Autonomous Swarm Coordination & Mesh Telemetry',
-  description: 'Drones that think together. Coordinated autonomous swarms that operate without centralized radio towers or GPS.',
+  description:
+    'Imagine machines working together as one intelligence. Librae Synapse enables decentralized autonomous drone and robotics swarms without radio towers or central servers.',
+  keywords: [
+    'autonomous drone swarm Malaysia',
+    'mesh network telemetry',
+    'decentralized swarm robotics',
+    'GPS-denied swarm coordination',
+    'PX4 ArduPilot swarm AI',
+    'Librae Synapse',
+    'autonomous UAV fleet',
+  ],
+  alternates: {
+    canonical: 'https://librae.work/synapse',
+  },
+  openGraph: {
+    title: 'Librae Synapse | Imagine machines working together as one intelligence.',
+    description:
+      'Decentralized drone swarm intelligence operating with peer-to-peer spatial consensus even when satellite signals and cellular towers fail.',
+    url: 'https://librae.work/synapse',
+    type: 'website',
+  },
 };
 
 export default function SynapsePage() {
+  const synapseSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    '@id': 'https://librae.work/synapse#software',
+    name: 'Librae Synapse',
+    alternateName: 'Synapse Swarm Mesh Protocol',
+    applicationCategory: 'RoboticsApplication',
+    operatingSystem: 'Embedded Linux, ROS2, PX4, ArduPilot Autopilots',
+    offers: {
+      '@type': 'Offer',
+      price: '0',
+      priceCurrency: 'USD',
+      description: 'Fleet Licensing & Custom Swarm Autopilot Integration',
+    },
+    publisher: {
+      '@type': 'Organization',
+      name: 'LIBRAE AI LABS SDN. BHD.',
+      url: 'https://librae.work',
+    },
+    description:
+      'Decentralized peer-to-peer swarm intelligence protocol allowing autonomous drone and robotics fleets to coordinate spatial formations and search grids without central radio towers or GPS.',
+  };
+
+  const breadcrumbs = [
+    { name: 'Home', url: '/' },
+    { name: 'Sovereign Intelligence', url: '/intelligence-overview' },
+    { name: 'Synapse (Swarm Intelligence)', url: '/synapse' },
+  ];
+
+  const synapseFaqs = [
+    {
+      question: 'How do drones coordinate in Synapse without a central base station?',
+      answer:
+        'Synapse uses a lightweight peer-to-peer mesh consensus protocol. Instead of transmitting heavy raw sensor feeds to a central computer, each drone broadcasts compact 3D spatial intent tokens to its immediate neighbors. The swarm reaches mathematical spatial consensus dynamically.',
+    },
+    {
+      question: 'What happens if several drones in the swarm are lost or shot down?',
+      answer:
+        'Synapse is self-healing. Because there is no central master node, the loss of up to 60% of fleet nodes causes the remaining units to automatically reform and re-partition the remaining search grid without human intervention.',
+    },
+    {
+      question: 'What autopilots and flight software does Synapse support?',
+      answer:
+        'Synapse connects seamlessly with standard commercial and open-source autopilots including PX4, ArduPilot, and ROS2 via MAVLink and micro-XRCE-DDS.',
+    },
+    {
+      question: 'Can Synapse operate across mixed robot types (ground rovers + aerial drones)?',
+      answer:
+        'Yes. Synapse treats all units as heterogeneous agents in a unified Lie algebra coordinate manifold, allowing ground rovers, fixed-wing survey planes, and multi-rotor quadcopters to collaborate on complex tasks.',
+    },
+  ];
+
   return (
     <div style={{ background: '#020611', color: '#F8FAFC', minHeight: '100vh', paddingTop: '80px' }}>
-      {/* ── 1. Hero Section (First Screen Rule: Memorable headline + max 2 short sentences) ── */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(synapseSchema) }}
+      />
+
+      {/* ── 1. Hero Section ── */}
       <section style={{
         padding: '90px 1.5rem 70px',
         maxWidth: '1200px',
         margin: '0 auto',
         textAlign: 'center',
       }}>
+        <div style={{ maxWidth: '1000px', margin: '0 auto', textAlign: 'left', marginBottom: '1.5rem' }}>
+          <Breadcrumbs items={breadcrumbs} />
+        </div>
+
         <div style={{
           display: 'inline-block',
           padding: '6px 16px',
@@ -33,25 +117,37 @@ export default function SynapsePage() {
           Librae Synapse · Swarm Intelligence
         </div>
 
+        {/* Persuasive Mimetic Desire Headline */}
         <h1 style={{
           fontSize: 'clamp(2.5rem, 5.5vw, 4.2rem)',
           fontWeight: 900,
           lineHeight: 1.1,
           letterSpacing: '-1px',
           margin: '0 auto 1.5rem',
-          maxWidth: '900px',
+          maxWidth: '960px',
         }}>
-          Drones that think together. Without the noise.
+          Imagine machines working together as one intelligence.
         </h1>
 
         <p style={{
           fontSize: 'clamp(1.1rem, 2vw, 1.35rem)',
+          color: '#34D399',
+          fontWeight: 600,
+          maxWidth: '740px',
+          margin: '0 auto 1rem',
+          lineHeight: 1.5,
+        }}>
+          Drones that think together without central towers or fragile radio relays.
+        </p>
+
+        <p style={{
+          fontSize: '1.05rem',
           color: '#94A3B8',
           maxWidth: '740px',
           margin: '0 auto 2.5rem',
-          lineHeight: 1.6,
+          lineHeight: 1.7,
         }}>
-          Librae Synapse allows teams of autonomous drones and robots to coordinate directly with each other like a flock of birds. They complete complex agricultural and search missions even when satellite radio and cellular networks fail.
+          When autonomous fleets lose GPS or face electronic interference, central coordination collapses. Librae Synapse enables heterogeneous drones and robots to synchronize spatially, share live telemetry, and execute unified search or agricultural missions through decentralized peer-to-peer consensus.
         </p>
 
         <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
@@ -67,10 +163,10 @@ export default function SynapsePage() {
               textDecoration: 'none',
             }}
           >
-            Explore Swarm Deployment
+            Deploy Swarm Architecture
           </Link>
           <a
-            href="mailto:theenesanvk@librae.work?subject=Librae%20Synapse%20Briefing"
+            href="#interactive-demo"
             style={{
               background: 'rgba(255, 255, 255, 0.06)',
               color: '#F8FAFC',
@@ -82,27 +178,47 @@ export default function SynapsePage() {
               textDecoration: 'none',
             }}
           >
-            Schedule Technical Briefing
+            View Live Swarm Telemetry ↓
           </a>
         </div>
       </section>
 
       {/* ── 1B. Cinematic Visual Layer ── */}
       <CinematicVisualHero
-        imageSrc="/media/lei-drone.jpg"
-        altText="Librae Synapse Autonomous Swarm Coordination"
-        badgeText="SYNAPSE · DECENTRALIZED SWARM MESH"
-        telemetryText="NODE MESH: 9 VEHICLES · ZERO-CENTRAL TOWER"
-        motionType="lia"
-        caption="Swarm collective intelligence: Synapse enables distributed robotic platforms to maintain peer-to-peer consensus, spatial flight vectors, and synchronized mission execution without GPS or cloud relays."
+        imageSrc="/media/synapse-drone-swarm.jpg"
+        altText="Synapse Autonomous Swarm Coordination"
+        badgeText="SYNAPSE · SWARM CONSENSUS"
+        telemetryText="FORMATION: V-VECTOR · NODES: 8 · PACKET LOSS: 0.00%"
+        motionType="synapse"
+        caption="Peer-to-peer spatial synchronization: Synapse drones coordinate flight vectors and survey grids without central ground towers or cloud communication."
       />
 
       {/* ── 2. Interactive Demonstration ── */}
-      <section style={{ maxWidth: '1100px', margin: '0 auto 90px', padding: '0 1.5rem' }}>
+      <section id="interactive-demo" style={{ maxWidth: '1100px', margin: '0 auto 90px', padding: '0 1.5rem' }}>
         <UpgradedSynapseDroneDemo />
       </section>
 
-      {/* ── 3. Ivory Editorial Content Section ── */}
+      {/* ── 3. 9-Point Executive AEO Block ── */}
+      <ProductAEOBlock
+        productName="Librae Synapse"
+        whatIsIt="Librae Synapse is a decentralized peer-to-peer swarm intelligence and coordination protocol designed for autonomous drone fleets and mobile ground robotics."
+        whoDevelopedIt="Developed by LIBRAE AI LABS SDN. BHD. (Malaysia), led by Founder & System Architect Theenesan VK Kunjaayappan."
+        problemSolved="Traditional drone swarms rely on fragile central radio towers or cloud dispatchers. If the central connection is jammed or terrain blocks the signal, the entire fleet stops or crashes."
+        howItWorks="Synapse replaces central control with ad-hoc mesh networking and spatial consensus algorithms. Nodes share short intent tokens and solve dynamic collision and formation geometry locally."
+        whoNeedsIt="Large agricultural plantations, defense and tactical reconnaissance units, search and rescue services, and infrastructure surveying teams."
+        commercialBenefits={[
+          'Eliminates need for multimillion-dollar field cellular infrastructure or mobile command vehicles.',
+          'Self-healing network ensures continuous mission completion even if multiple drones drop offline.',
+          'Cuts radio transmission noise by up to 78%, reducing electronic signature and interference.',
+          'Seamless integration with standard PX4, ArduPilot, and ROS2 autopilots.',
+        ]}
+        whatMakesItDifferent="Unlike centralized ground-control software, Synapse has zero single point of failure and executes dynamic formation geometry directly across decentralized edge nodes."
+        currentReadiness="Field Simulation & Benchtop Tested. Autopilot bridge ready."
+        howToEngage="Contact Librae AI Labs to arrange a hardware-in-the-loop (HIL) simulation test or commercial swarm pilot."
+        contactHref="/contact"
+      />
+
+      {/* ── 4. Editorial Content Section ── */}
       <section style={{ background: '#F8FAFC', color: '#0F172A', padding: '100px 1.5rem' }}>
         <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
           <div style={{ maxWidth: '720px', marginBottom: '60px' }}>
@@ -151,7 +267,13 @@ export default function SynapsePage() {
         </div>
       </section>
 
-      {/* ── 4. Commercial Engagement Call to Action ── */}
+      {/* ── 5. FAQ Accordion ── */}
+      <FAQAccordion
+        title="Frequently Answered Questions about Synapse"
+        faqs={synapseFaqs}
+      />
+
+      {/* ── 6. Commercial Call to Action ── */}
       <section style={{ padding: '90px 1.5rem', textAlign: 'center', background: '#030816', borderTop: '1px solid rgba(255,255,255,0.08)' }}>
         <div style={{ maxWidth: '700px', margin: '0 auto' }}>
           <h2 style={{ fontSize: '2.2rem', fontWeight: 900, marginBottom: '1rem' }}>

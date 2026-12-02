@@ -1,8 +1,20 @@
 import Link from 'next/link';
+import Breadcrumbs from '@/components/SEO/Breadcrumbs';
 
 export const metadata = {
-  title: 'Scientific Discovery | Librae AI Labs Research Directorate',
-  description: 'First-principles computational biology, biophysics, agricultural intelligence, and sovereign technology transfer.',
+  title: 'Librae Research Directorate | Sovereign Scientific Discovery & Biophysics',
+  description:
+    'Your ambition. Our research. Your next breakthrough. First-principles computational biology, biophysics, agricultural intelligence, and sovereign technology transfer.',
+  alternates: {
+    canonical: 'https://librae.work/research',
+  },
+  openGraph: {
+    title: 'Librae Research Directorate | Your ambition. Our research. Your next breakthrough.',
+    description:
+      'First-principles computational biology, molecular simulation, and agricultural formulation discovery.',
+    url: 'https://librae.work/research',
+    type: 'website',
+  },
 };
 
 export default function ResearchPage() {
@@ -72,6 +84,13 @@ export default function ResearchPage() {
         margin: '0 auto',
         textAlign: 'center',
       }}>
+        <div style={{ maxWidth: '1000px', margin: '0 auto', textAlign: 'left', marginBottom: '1.5rem' }}>
+          <Breadcrumbs items={[
+            { name: 'Home', url: '/' },
+            { name: 'Research Directorate', url: '/research' },
+          ]} />
+        </div>
+
         <div style={{
           display: 'inline-block',
           padding: '6px 16px',
@@ -94,19 +113,30 @@ export default function ResearchPage() {
           lineHeight: 1.1,
           letterSpacing: '-1px',
           margin: '0 auto 1.5rem',
-          maxWidth: '920px',
+          maxWidth: '960px',
         }}>
-          Science guided by mathematics, not guesswork.
+          Your ambition. Our research. Your next breakthrough.
         </h1>
 
         <p style={{
-          fontSize: 'clamp(1.1rem, 2vw, 1.35rem)',
+          fontSize: 'clamp(1.15rem, 2vw, 1.4rem)',
+          color: '#F0D060',
+          fontWeight: 600,
+          maxWidth: '740px',
+          margin: '0 auto 1rem',
+          lineHeight: 1.5,
+        }}>
+          Science guided by first-principles mathematics, molecular physics, and high-performance computation.
+        </p>
+
+        <p style={{
+          fontSize: '1.05rem',
           color: '#94A3B8',
           maxWidth: '740px',
           margin: '0 auto 2.5rem',
-          lineHeight: 1.6,
+          lineHeight: 1.7,
         }}>
-          From simulating molecular skin absorption for classical medicine to predicting agricultural crop blast from orbit, Librae applies high-performance computation to solve real physical challenges.
+          Whether developing production-ready agricultural fertilizers for Southeast Asian soils or simulating transdermal molecular absorption for classical formulations, Librae applies high-performance computation to eliminate costly trial-and-error before physical laboratory synthesis.
         </p>
 
         <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>

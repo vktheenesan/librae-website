@@ -1,13 +1,31 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import CinematicVisualHero from '@/components/Cinematic/CinematicVisualHero';
+import Breadcrumbs from '@/components/SEO/Breadcrumbs';
 
 export const metadata = {
   title: 'AYUSH & Formulation Discovery | Librae Research Directorate',
-  description: 'Computational biophysics, transdermal PBPK modeling, and Hansen solubility validation of classical Shastric medicine with AVP Coimbatore.',
+  description:
+    'Computational biophysics, transdermal PBPK modeling, and Hansen solubility validation of classical Shastric medicine with AVP Coimbatore.',
+  alternates: {
+    canonical: 'https://librae.work/research/formulations',
+  },
+  openGraph: {
+    title: 'AYUSH & Formulation Discovery | Librae Research Directorate',
+    description:
+      'Computational biophysics, transdermal PBPK modeling, and Hansen solubility validation of classical botanical formulations.',
+    url: 'https://librae.work/research/formulations',
+    type: 'website',
+  },
 };
 
 export default function FormulationsResearchPage() {
+  const breadcrumbs = [
+    { name: 'Home', url: '/' },
+    { name: 'Research Directorate', url: '/research' },
+    { name: 'AYUSH & Biophysics Formulations', url: '/research/formulations' },
+  ];
+
   return (
     <div style={{ background: '#020611', color: '#F8FAFC', minHeight: '100vh', paddingTop: '80px' }}>
       {/* ── 1. Hero Section (First Screen Rule) ── */}
@@ -17,6 +35,9 @@ export default function FormulationsResearchPage() {
         margin: '0 auto',
         textAlign: 'center',
       }}>
+        <div style={{ maxWidth: '1000px', margin: '0 auto', textAlign: 'left', marginBottom: '1.5rem' }}>
+          <Breadcrumbs items={breadcrumbs} />
+        </div>
         <div style={{
           display: 'inline-block',
           padding: '6px 16px',
