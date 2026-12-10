@@ -8,6 +8,16 @@ export const metadata = {
     'sovereign intelligence platform comparison', 'EUDR software comparison',
     'carbon credit verification platform', 'GIS AI Malaysia',
   ],
+  alternates: {
+    canonical: 'https://librae.work/compare',
+  },
+  openGraph: {
+    title: 'Librae AI Labs | Compare Sovereign Technology Options',
+    description:
+      'Compare Librae with large geospatial technology platforms by data control, deployment model and regional focus.',
+    url: 'https://librae.work/compare',
+    type: 'website',
+  },
 };
 
 export default function CompareLayout({ children }) {

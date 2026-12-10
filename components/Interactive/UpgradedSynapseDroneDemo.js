@@ -13,7 +13,7 @@ export default function UpgradedSynapseDroneDemo() {
   ];
 
   return (
-    <div style={{
+    <div className="librae-demo-shell synapse-demo-shell" style={{
       background: '#040914',
       borderRadius: '16px',
       border: '1px solid rgba(255, 255, 255, 0.1)',
@@ -103,7 +103,7 @@ export default function UpgradedSynapseDroneDemo() {
           )}
 
           {/* SVG Connection Beams */}
-          <svg style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', pointerEvents: 'none' }}>
+          <svg className="synapse-beams" style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', pointerEvents: 'none' }}>
             {mode === 'synapse' ? (
               // Decentralized Peer-to-Peer Mesh Lines
               <>
@@ -130,6 +130,7 @@ export default function UpgradedSynapseDroneDemo() {
           {drones.map((d) => (
             <div
               key={d.id}
+              className="synapse-drone-node"
               style={{
                 position: 'absolute',
                 top: `${d.y}%`,

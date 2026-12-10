@@ -185,7 +185,7 @@ export default function SynapsePage() {
 
       {/* ── 1B. Cinematic Visual Layer ── */}
       <CinematicVisualHero
-        imageSrc="/media/synapse-drone-swarm.jpg"
+        imageSrc="/media/lei-drone.jpg"
         altText="Synapse Autonomous Swarm Coordination"
         badgeText="SYNAPSE · SWARM CONSENSUS"
         telemetryText="FORMATION: V-VECTOR · NODES: 8 · PACKET LOSS: 0.00%"

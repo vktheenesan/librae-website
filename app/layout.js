@@ -10,15 +10,15 @@ import { buildMasterKnowledgeGraph } from '@/lib/entity-authority';
 export const metadata = {
   metadataBase: new URL('https://librae.work'),
   title: {
-    default: 'Librae AI Labs | Sovereign Intelligence & Deep-Tech Infrastructure',
+    default: 'Librae AI Labs | Advanced Technology for the Real World',
     template: '%s | Librae AI Labs',
   },
   description:
-    'LIBRAE AI LABS SDN. BHD. engineers sovereign artificial intelligence infrastructure for high-consequence national and commercial environments. Integrating air-gapped geospatial intelligence (CAHAYA), persistent environmental digital twin ledgers (LENUDA), drone edge sensor fusion (LEI), and deterministic AI execution firewalls (LIA).',
+    'Librae AI Labs builds advanced technology for safer AI, smarter machines, healthier land, scientific research, energy and secure digital systems. We work with governments, companies and research teams in Malaysia, India and beyond.',
   keywords: [
     // Brand & Legal Entities
     'Librae AI Labs', 'Librae AI Labs Sdn Bhd', 'Librae AI Labs Private Limited',
-    'Theenesan VK Kunjaayappan', 'Sree Balaji Sampath', 'LENUDA', 'CAHAYA', 'LIA', 'LATO', 'LEI', 'BAYU',
+    'Theenesan VK Kunjaayappan', 'Sree Balaji Sampath', 'LENUDA', 'CAHAYA', 'KATHIR', 'LIA', 'LATO', 'LEI', 'Librae Synapse', 'Librae Computer', 'Librae Energy', 'TARA', 'Dr. Ganoderma', 'BAYU',
     // Sovereign & Deep-Tech Keywords
     'sovereign artificial intelligence', 'air-gapped geospatial AI', 'environmental digital twins',
     'autonomous AI execution security', 'deterministic AI firewall', 'low power edge intelligence robotics',
@@ -51,16 +51,16 @@ export const metadata = {
     },
   },
   openGraph: {
-    title: 'Librae AI Labs | Sovereign Intelligence & Deep-Tech Infrastructure',
+    title: 'Librae AI Labs | Advanced Technology for the Real World',
     description:
-      'Translating physical and digital frontiers into deterministic, verifiable intelligence. Sovereign geospatial engines, environmental digital twins, and embedded robotics intelligence.',
+      'Librae AI Labs builds advanced technology for safer AI, smarter machines, healthier land, scientific research, energy and secure digital systems.',
     url: 'https://librae.work',
     siteName: 'Librae AI Labs',
     type: 'website',
     locale: 'en_MY',
     images: [
       {
-        url: 'https://librae.work/og-image.png',
+        url: 'https://librae.work/media/librae_ai_labs_technology_across_frontiers-all_in_one.png',
         width: 1200,
         height: 630,
         alt: 'Librae AI Labs — Sovereign Intelligence Infrastructure',
@@ -69,11 +69,11 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Librae AI Labs | Sovereign Intelligence & Deep-Tech Infrastructure',
+    title: 'Librae AI Labs | Advanced Technology for the Real World',
     description:
-      'Air-gapped spatial intelligence, environmental digital twins, and deterministic autonomous execution security.',
+      'Safer AI, smarter machines, healthier land and new technology built in Malaysia and India.',
     creator: '@LibraeAILabs',
-    images: ['https://librae.work/og-image.png'],
+    images: ['https://librae.work/media/librae_ai_labs_technology_across_frontiers-all_in_one.png'],
   },
   alternates: {
     canonical: 'https://librae.work',

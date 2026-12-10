@@ -132,7 +132,7 @@ export default function SynapseVisualizer() {
   }, [mode]);
 
   return (
-    <div style={{
+    <div className="librae-demo-shell" style={{
       background: 'rgba(0, 10, 26, 0.85)',
       borderRadius: '16px',
       border: '1px solid rgba(212, 175, 55, 0.2)',

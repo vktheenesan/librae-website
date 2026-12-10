@@ -182,7 +182,7 @@ export default function EnergyPage() {
 
       {/* ── 1B. Cinematic Visual Layer ── */}
       <CinematicVisualHero
-        imageSrc="/media/librae-energy-facility.jpg"
+        imageSrc="/media/librae-energy-battery.jpg"
         altText="Librae Solid-State Energy Research and Computational Chemistry Facility"
         badgeText="LIBRAE ENERGY · SOLID-STATE BATTERY RESEARCH"
         telemetryText="ZERO COBALT · NON-FLAMMABLE MINERAL FORMULATION"

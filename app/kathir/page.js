@@ -1,18 +1,20 @@
 import Link from 'next/link';
 import CinematicVisualHero from '@/components/Cinematic/CinematicVisualHero';
 import Breadcrumbs from '@/components/SEO/Breadcrumbs';
+import ProductAEOBlock from '@/components/SEO/ProductAEOBlock';
+import FAQAccordion from '@/components/SEO/FAQAccordion';
 
 export const metadata = {
-  title: 'KATHIR | Sovereign Indian Agricultural Intelligence & Soil Radar',
+  title: 'KATHIR | Planned India Agriculture Intelligence Built on CAHAYA',
   description:
-    "India's soil seen from space. Regional agronomy intelligence engine retrained on Indian agro-climatic zones and native languages.",
+    'KATHIR is the planned India-specific identity and localization of CAHAYA for agriculture, land intelligence and research teams.',
   alternates: {
     canonical: 'https://librae.work/kathir',
   },
   openGraph: {
-    title: 'KATHIR | Sovereign Indian Agricultural Intelligence',
+    title: 'KATHIR | India Agriculture Intelligence Built on CAHAYA',
     description:
-      'Regional agronomy intelligence engine for Indian soil, crop blast forecasting, and moisture telemetry.',
+      'A planned Indian product experience for local agronomy, soil research and institutional land intelligence.',
     url: 'https://librae.work/kathir',
     type: 'website',
   },
@@ -53,7 +55,7 @@ export default function KathirPage() {
           marginBottom: '1.5rem',
         }}>
           <span style={{ width: '8px', height: '8px', borderRadius: '50%', background: '#F59E0B' }} />
-          KATHIR · Sovereign Indian Agronomy · In Deployment Preparation
+          KATHIR · Planned India Localization · Built on CAHAYA
         </div>
 
         <h1 style={{
@@ -74,7 +76,7 @@ export default function KathirPage() {
           margin: '0 auto 2.5rem',
           lineHeight: 1.6,
         }}>
-          KATHIR is the sovereign Indian edition of our CAHAYA space-observation engine. Retrained on Indian soil types and regional crop cycles, it delivers disease forecasts, water alerts, and yield projections directly in native languages like Tamil, Hindi, and Telugu.
+          KATHIR is the planned India-specific product identity of CAHAYA. It will be packaged for Indian soil, crop, language and institutional needs as those workflows are tested with the right partners.
         </p>
 
         <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
@@ -117,7 +119,7 @@ export default function KathirPage() {
         badgeText="KATHIR · SOVEREIGN INDIAN AGRONOMY"
         telemetryText="ICAR SOIL ZONES · 12 REGIONAL LANGUAGES"
         motionType="cahaya"
-        caption="Sovereign Indian agrarian intelligence: Tailored for Indian agro-climatic zones, monsoon patterns, and smallholder farmer empowerment in native regional languages."
+        caption="A planned Indian agrarian intelligence experience built on CAHAYA and shaped around Indian agro-climatic zones, monsoon patterns and institutional needs."
       />
 
       {/* ── 2. Editorial Content Section ── */}
@@ -142,7 +144,7 @@ export default function KathirPage() {
                 Vernacular Language First
               </h3>
               <p style={{ color: '#64748B', lineHeight: 1.6, fontSize: '0.92rem' }}>
-                Alerts and crop management advisories are generated natively in Tamil, Hindi, Telugu, Kannada, and Marathi—allowing farmers and village cooperatives to act without translation barriers.
+                Regional language alerts and crop guidance are part of the planned localization and will be confirmed for each supported Indian use case.
               </p>
             </div>
 
@@ -162,21 +164,62 @@ export default function KathirPage() {
                 Make In India &amp; DPIIT Aligned
               </h3>
               <p style={{ color: '#64748B', lineHeight: 1.6, fontSize: '0.92rem' }}>
-                Developed and deployed under Librae AI Labs Pvt Ltd (Coimbatore, Tamil Nadu), adhering strictly to India’s National Geospatial Policy and local data residency standards.
+                Planned and packaged through Librae AI Labs Private Limited in India, with regional requirements and data handling reviewed for each institutional engagement.
               </p>
             </div>
           </div>
         </div>
       </section>
 
+      <ProductAEOBlock
+        productName="KATHIR"
+        whatIsIt="KATHIR is the planned India-specific product identity and localization of Librae CAHAYA. It is designed for Indian agriculture, land intelligence and research needs."
+        whoDevelopedIt="Librae AI Labs and Librae AI Labs Private Limited, using the existing CAHAYA capabilities as the engineering base."
+        problemSolved="Indian agriculture has many soil types, crops, languages and changing monsoon conditions. A single generic model may not explain local conditions well enough."
+        howItWorks="KATHIR will package and localize CAHAYA for Indian institutional use, including regional agronomy workflows, local reporting and language support as those capabilities are tested and approved."
+        whoNeedsIt="Agricultural universities, research institutions, government agriculture teams, plantations, agri-businesses and technology partners."
+        commercialBenefits={[
+          'Study land and crop conditions with local research teams.',
+          'Turn satellite and field data into clearer regional reports.',
+          'Support Indian agriculture research before expensive physical testing.',
+          'Create a local technology path built on the CAHAYA foundation.',
+        ]}
+        whatMakesItDifferent="KATHIR is not a separate engine today. It is a planned Indian product identity built from CAHAYA and shaped around Indian institutional requirements."
+        currentReadiness="Planned localization and market packaging. Language coverage, regional workflows and institutional evaluation will be finalized with the relevant Indian partners."
+        howToEngage="Contact Librae to discuss an Indian agriculture evaluation, research programme or institutional collaboration."
+        contactHref="/contact"
+      />
+
+      <FAQAccordion
+        title="KATHIR: simple answers"
+        faqs={[
+          {
+            question: 'Is KATHIR a separate engine?',
+            answer: 'No. KATHIR is the planned India-specific product identity and localization of the existing CAHAYA technology.',
+          },
+          {
+            question: 'Who is KATHIR for?',
+            answer: 'KATHIR is being designed for Indian agricultural research, universities, government teams, agricultural businesses and institutional partners.',
+          },
+          {
+            question: 'Does KATHIR already support every Indian language?',
+            answer: 'Language support and regional workflows are planned and must be tested and confirmed for each institutional use case.',
+          },
+          {
+            question: 'Can Librae discuss a KATHIR evaluation?',
+            answer: 'Yes. Organizations can contact Librae to discuss an evaluation or research collaboration based on their region and agricultural question.',
+          },
+        ]}
+      />
+
       {/* ── 3. Bottom CTA ── */}
       <section style={{ padding: '90px 1.5rem', textAlign: 'center', background: '#030816', borderTop: '1px solid rgba(255,255,255,0.08)' }}>
         <div style={{ maxWidth: '700px', margin: '0 auto' }}>
           <h2 style={{ fontSize: '2.2rem', fontWeight: 900, marginBottom: '1rem' }}>
-            Deploy KATHIR in your state or district.
+            Discuss KATHIR for your state or district.
           </h2>
           <p style={{ color: '#94A3B8', fontSize: '1.05rem', marginBottom: '2rem', lineHeight: 1.6 }}>
-            Our Coimbatore team works directly with State Agriculture Departments, Sugar Mills, and Agri-Credit institutions on district-level evaluations.
+            Tell us about your region, crop or research question. We can discuss the right evaluation path with your institution.
           </p>
           <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
             <Link
@@ -191,7 +234,7 @@ export default function KathirPage() {
                 textDecoration: 'none',
               }}
             >
-              Request KATHIR District Pilot
+              Discuss a KATHIR Evaluation
             </Link>
             <a
               href="mailto:theenesanvk@librae.work?subject=KATHIR%20India%20Pilot"

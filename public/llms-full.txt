@@ -53,6 +53,11 @@ Librae rigorously enforces scientific integrity across all public documentation:
 
 ## 3. Technology Portfolio & Verification Status
 
+### 3.0 Librae Scientific Discovery Engine (LSDE)
+- **Role**: Internal computational research capability used by Librae to investigate customer questions, test hypotheses, run simulations, support scientific falsification and develop research or formulation intellectual property.
+- **Commercial model**: Librae accepts defined research programmes and delivers agreed reports or research outcomes. The internal engine itself is not offered as a licensed product.
+- **Public boundary**: Proprietary LSDE architecture, internal methods and confidential research mechanisms are not published. Computational results remain distinct from laboratory validation, regulatory approval and physical deployment.
+
 ### 3.1 Librae LIA (Librae Interdiction Architecture)
 - **Category**: Deterministic AI Execution Guardrails & Autonomous Cyber Defense
 - **Headline**: "The organizations that lead with AI should never lose control of it."
@@ -138,8 +143,8 @@ Librae rigorously enforces scientific integrity across all public documentation:
 - **Category**: Sovereign Indian Agricultural Intelligence & Soil Radar
 - **Headline**: "Preserving the crops that sustain a nation."
 - **Problem**: Indian farmers and state agricultural boards require high-resolution soil moisture and crop blast predictions tailored to local agro-climatic zones and native languages.
-- **Solution**: Specialized Indian adaptation of the CAHAYA spatial agronomy engine, trained on local soil taxonomies and collaborating with Tamil Nadu Agricultural University (TNAU).
-- **Status**: Deployment Preparation / Pilot Trials.
+- **Solution**: Planned Indian product identity and localization of the CAHAYA spatial agronomy engine, shaped around local soil taxonomies, institutional needs and language requirements.
+- **Status**: Planned product packaging and institutional evaluation; KATHIR is not a separate engine at this stage.
 - **URL**: https://librae.work/kathir
 
 ### 3.12 Librae BAYU

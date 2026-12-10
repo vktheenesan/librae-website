@@ -7,7 +7,7 @@ import { getAllPublications } from './research/publications-data.js';
 export default function sitemap() {
   const baseUrl = 'https://librae.work';
   // Use verifiable release date rather than volatile execution timestamp
-  const releaseDate = '2026-12-02T00:00:00.000Z';
+  const releaseDate = '2026-12-10T00:00:00.000Z';
 
   const staticRoutes = [
     // ── Primary Corporate & Sovereign Identity ───────────────────────

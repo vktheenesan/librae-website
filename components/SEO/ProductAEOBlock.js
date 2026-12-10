@@ -20,13 +20,13 @@ export default function ProductAEOBlock({
 }) {
   const points = [
     { num: '01', title: `What is ${productName}?`, content: whatIsIt },
-    { num: '02', title: 'Who developed it?', content: whoDevelopedIt },
+    { num: '02', title: 'Who made it?', content: whoDevelopedIt },
     { num: '03', title: 'What problem does it solve?', content: problemSolved },
     { num: '04', title: 'How does it work?', content: howItWorks },
-    { num: '05', title: 'Who needs it?', content: whoNeedsIt },
+    { num: '05', title: 'Who can use it?', content: whoNeedsIt },
     {
       num: '06',
-      title: 'What commercial benefits does it offer?',
+      title: 'What can it help people do?',
       content: Array.isArray(commercialBenefits) ? (
         <ul style={{ margin: 0, paddingLeft: '1.25rem', lineHeight: 1.7 }}>
           {commercialBenefits.map((b, i) => (
@@ -38,10 +38,10 @@ export default function ProductAEOBlock({
       ),
     },
     { num: '07', title: 'What makes it different?', content: whatMakesItDifferent },
-    { num: '08', title: 'Current development & commercial readiness', content: currentReadiness },
+    { num: '08', title: 'How ready is it?', content: currentReadiness },
     {
       num: '09',
-      title: 'How can an organization engage Librae?',
+      title: 'How can someone work with Librae?',
       content: (
         <div>
           <p style={{ margin: '0 0 12px 0' }}>{howToEngage}</p>
@@ -89,13 +89,13 @@ export default function ProductAEOBlock({
             textTransform: 'uppercase',
             fontWeight: 700,
           }}>
-            EXECUTIVE INTELLIGENCE BRIEFING · 180-SECOND KNOWLEDGE ARCHITECTURE
+            QUICK ANSWERS · START HERE
           </span>
           <h2 style={{ fontSize: 'clamp(1.8rem, 3vw, 2.6rem)', fontWeight: 900, color: '#F8FAFC', marginTop: '8px' }}>
-            {productName}: Executive Summary &amp; Core Capability
+            {productName}: What it does
           </h2>
           <p style={{ color: '#94A3B8', fontSize: '1rem', maxWidth: '720px', marginTop: '8px' }}>
-            Direct, structured answers for leadership teams, procurement executives, and autonomous AI search evaluation.
+            Simple answers first. Technical detail follows when you need it.
           </p>
         </div>
 

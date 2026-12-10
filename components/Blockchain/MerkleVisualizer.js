@@ -128,6 +128,6 @@ export default function MerkleVisualizer() {
   }, []);
 
   return (
-    <svg ref={svgRef} style={{ width:'100%', height:'420px', overflow:'visible' }} />
+    <svg className="librae-demo-shell" ref={svgRef} style={{ width:'100%', height:'420px', overflow:'visible' }} />
   );
 }

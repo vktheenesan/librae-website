@@ -3,7 +3,29 @@ import Link from 'next/link';
 
 export const metadata = {
   title: 'About Librae | Born in Malaysia. Built for the World.',
-  description: 'Librae AI Labs develops sovereign artificial intelligence, edge robotics, and computational biophysics for high-consequence global environments.',
+  description: 'Meet Librae AI Labs, a technology company from Malaysia and India building safer AI, smarter machines, land intelligence, scientific research and energy technology.',
+  keywords: [
+    'about Librae AI Labs',
+    'Malaysian deep technology company',
+    'Librae AI Labs Malaysia',
+    'Librae AI Labs India',
+    'sovereign technology company',
+  ],
+  alternates: {
+    canonical: 'https://librae.work/about',
+  },
+  openGraph: {
+    title: 'About Librae | Born in Malaysia. Built for the World.',
+    description: 'Meet the people and technology behind Librae AI Labs.',
+    url: 'https://librae.work/about',
+    type: 'website',
+    images: [{
+      url: 'https://librae.work/media/librae_ai_labs_technology_across_frontiers-all_in_one.png',
+      width: 1672,
+      height: 941,
+      alt: 'Librae AI Labs technology across multiple frontiers',
+    }],
+  },
 };
 
 export default function AboutPage() {

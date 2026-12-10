@@ -33,11 +33,15 @@ Librae AI Labs is a sovereign artificial intelligence infrastructure and deep-te
 - [Librae Energy](https://librae.work/energy): Computational materials simulation for solid-state battery electrolytes and thermal stability.
 - [Librae TARA](https://librae.work/tara): Sovereign cross-border settlement architecture linking sensor-verified physical milestones to atomic funds release.
 
+### Internal Scientific Discovery Capability
+- **Librae Scientific Discovery Engine (LSDE)**: Librae's internal computational research engine. Librae uses it case by case to investigate questions, test ideas in silico, falsify weak hypotheses, run simulations and develop research or formulation intellectual property. Librae does not license the engine itself; customers engage Librae for defined research outcomes and reports.
+
 ### Research Directorates
 - [Malaysia & ASEAN Precision Agronomy](https://librae.work/research/agricultural): 14 field-ready chemical and bio-stimulant formulations engineered for tropical acid sulfate and peat soils.
 - [Indian Directorate & Academic Research](https://librae.work/india): Collaborations with Tamil Nadu Agricultural University (TNAU) and AVP/ATP Coimbatore running computational biophysics and agronomy simulations.
 - [Formulation & Biophysical Modeling](https://librae.work/research/formulations): Transdermal PBPK simulations, stratum corneum penetration modeling, and botanical synergy mapping.
 - [Research Publications Registry](https://librae.work/research/publications): Technical white papers, mathematical derivations, and preprints currently in disclosure review.
+- [KATHIR](https://librae.work/kathir): Planned India-specific product identity and localization of CAHAYA for Indian agriculture, land intelligence and research requirements. It is not a separate engine at this stage.
 
 ## Public Contact & Commercial Inquiries
 - Executive & Sovereign Inquiries: theenesanvk@librae.work

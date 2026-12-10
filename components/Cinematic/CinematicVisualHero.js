@@ -70,7 +70,7 @@ export default function CinematicVisualHero({
   };
 
   return (
-    <div style={{ maxWidth: '1200px', margin: '0 auto 4rem', padding: '0 1.5rem' }}>
+    <div className="librae-cinematic-stage" style={{ maxWidth: '1200px', margin: '0 auto 4rem', padding: '0 1.5rem' }}>
       <div
         ref={containerRef}
         onMouseMove={handleMouseMove}

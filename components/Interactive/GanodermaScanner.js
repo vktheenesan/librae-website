@@ -5,7 +5,7 @@ export default function GanodermaScanner() {
   const [scanMode, setScanMode] = useState('multispectral'); // 'rgb' | 'multispectral'
 
   return (
-    <div style={{
+    <div className="librae-demo-shell" style={{
       background: 'rgba(0, 10, 26, 0.85)',
       borderRadius: '16px',
       border: `1px solid ${scanMode === 'multispectral' ? 'rgba(234, 88, 12, 0.4)' : 'rgba(16, 185, 129, 0.3)'}`,

@@ -50,7 +50,7 @@ export default function UpgradedLeiMachineDemo() {
   }, [running, mode]);
 
   return (
-    <div style={{
+    <div className="librae-demo-shell" style={{
       background: '#040914',
       borderRadius: '16px',
       border: '1px solid rgba(255, 255, 255, 0.1)',

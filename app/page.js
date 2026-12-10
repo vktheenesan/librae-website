@@ -284,7 +284,7 @@ export default function HomePage() {
                 SEE YOUR SECURITY WEAKNESSES BEFORE ATTACKERS DO.
               </h3>
               <p style={{ fontSize: '1.05rem', color: '#CBD5E1', lineHeight: 1.7, maxWidth: '800px', marginBottom: '1.5rem' }}>
-                LATO is Librae's sovereign cyber threat observatory. It continuously monitors the open web, deep web, and dark web for leaked corporate credentials, exposed cloud servers, and forgotten vulnerabilities—translating threat telemetry into clear executive action before harm occurs.
+                LATO is Librae&apos;s sovereign cyber threat observatory. It continuously monitors the open web, deep web, and dark web for leaked corporate credentials, exposed cloud servers, and forgotten vulnerabilities—translating threat telemetry into clear executive action before harm occurs.
               </p>
               <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
                 <Link

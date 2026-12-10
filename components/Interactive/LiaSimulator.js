@@ -98,7 +98,7 @@ export default function LiaSimulator({ compact = false }) {
   const activeData = activeMode === 'with-lia' ? scenario.withLia : scenario.withoutLia;
 
   return (
-    <div style={{
+    <div className="librae-demo-shell" style={{
       background: 'rgba(0, 10, 26, 0.85)',
       border: `1px solid ${activeMode === 'with-lia' ? 'rgba(16, 185, 129, 0.3)' : 'rgba(239, 68, 68, 0.3)'}`,
       borderRadius: '16px',
