@@ -93,6 +93,7 @@ export const metadata = {
   other: {
     'ai-content-declaration': 'human-authored-verified',
     'content-type-options': 'authoritative',
+    'business-profile-verification': 'JEJj1UyAYK9OaBhPVCCt7LMMYwGt53ggtflexR0aIuw',
   },
 };
 
